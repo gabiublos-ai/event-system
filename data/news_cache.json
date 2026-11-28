@@ -353,6 +353,28 @@
 }
 ]
 },
+"https://timesbrasil.com.br/empresas-e-negocios/energia/fim-de-semana-o-que-sera-discutido-no-forum-tecnico-da-ppsa-sobre-petroleo-e-gas/": {
+"date": "2026-11-28",
+"events": [
+{
+"city": null,
+"date_confirmed": false,
+"description": "Fórum da PPSA reunirá empresas para debater produção de petróleo, expansão do pré-sal e comercialização de gás natural no Brasil",
+"end_date": "2026-11-28",
+"format": "presencial",
+"name": "Fórum Técnico da PPSA",
+"source": "imprensa",
+"start_date": "2026-11-28",
+"state": "SP",
+"themes": [
+"cripto",
+"ia",
+"startups"
+],
+"url": "https://times-exclusivocnbc.rds.land/newsletter"
+}
+]
+},
 "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-cai-013-apos-disparar-no-inicio-do-pregao-com-trabuco-indice-fecha-semana-com-alta-de-613/": {
 "date": "2026-11-27",
 "events": []
@@ -447,8 +469,16 @@
 }
 ]
 },
+"https://www.infomoney.com.br/mercados/como-a-estrategia-de-trump-em-ia-gerou-semana-de-acao-de-gracas-turbulenta-nas-bolsas/": {
+"date": "2026-11-28",
+"events": []
+},
 "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27112026/": {
 "date": "2026-11-27",
+"events": []
+},
+"https://www.infomoney.com.br/mundo/milei-convoca-sessoes-do-congresso-para-tratar-do-orcamento-e-da-reforma-eleitoral/": {
+"date": "2026-11-28",
 "events": []
 },
 "https://www.jornaldocomercio.com/ge2/noticias/2026/01/1232855-lista-30-eventos-de-empreendedorismo-e-inovacao-para-colocar-na-agenda-em-2026.html": {

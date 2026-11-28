@@ -1,10 +1,16 @@
 {
  "meta": {
-  "updated_at": "2026-11-27T21:05-03:00",
-  "total": 366,
+  "updated_at": "2026-11-28T16:57-03:00",
+  "total": 373,
   "sources_raw": {
    "curadoria": 79,
-   "imprensa": 13
+   "sympla": 3302,
+   "eventbrite": 0,
+   "meetup": 2626,
+   "even3": 0,
+   "doity": 0,
+   "imprensa": 14,
+   "busca_web": 0
   },
   "themes": {
    "ia": {
@@ -191,7 +197,7 @@
    "id": "a71aa85faa56",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -225,7 +231,7 @@
    "id": "a4fec86569eb",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -293,7 +299,7 @@
    "id": "06f38fe330a3",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -327,7 +333,7 @@
    "id": "6b9ae765ed85",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -429,7 +435,7 @@
    "id": "cb658c6fed27",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -463,7 +469,7 @@
    "id": "8c450e957d68",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -633,7 +639,7 @@
    "id": "9e819975ec3d",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -1315,7 +1321,7 @@
    "id": "073707595459",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -1796,7 +1802,7 @@
    "id": "39dc54ff3e42",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -2991,7 +2997,7 @@
    "id": "06fc7fb1555e",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -3025,7 +3031,7 @@
    "id": "1202c1a8dbd1",
    "region": "Sudeste",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "imprensa"
    ],
@@ -3059,7 +3065,7 @@
    "id": "cb2f49ba5e7e",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -3093,7 +3099,7 @@
    "id": "978c6afc57db",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -3127,7 +3133,7 @@
    "id": "bf9d1a77720c",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -3161,7 +3167,7 @@
    "id": "a406d9e8c893",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -3170,6 +3176,42 @@
    "geo_precision": "cidade",
    "lat": -22.7368,
    "lon": -45.1071
+  },
+  {
+   "name": "Fórum Técnico da PPSA",
+   "url": "https://times-exclusivocnbc.rds.land/newsletter",
+   "source": "imprensa",
+   "start_date": "2026-11-28",
+   "end_date": "2026-11-28",
+   "description": "Fórum da PPSA reunirá empresas para debater produção de petróleo, expansão do pré-sal e comercialização de gás natural no Brasil",
+   "city": null,
+   "state": "SP",
+   "venue": null,
+   "format": "presencial",
+   "type": "forum",
+   "organizer": null,
+   "image": null,
+   "price": null,
+   "themes": [
+    "cripto",
+    "ia",
+    "startups"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 11,
+   "date_confirmed": false,
+   "id": "fef65e2e2413",
+   "region": "Sudeste",
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "sources": [
+    "imprensa"
+   ],
+   "is_new": true,
+   "summary": "Fórum da PPSA reunirá empresas para debater produção de petróleo, expansão do pré-sal e comercialização de gás natural no Brasil",
+   "geo_precision": "estado",
+   "lat": -23.55,
+   "lon": -46.633
   },
   {
    "name": "Gamelab - Atendimento Inteligente & IA",
@@ -3297,7 +3339,7 @@
    "id": "a465e1be62e6",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -3433,7 +3475,7 @@
    "id": "751a64109c30",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -3501,7 +3543,7 @@
    "id": "cbe1855e5e6c",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -3569,7 +3611,7 @@
    "id": "9dc8fac7ab9a",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -3603,7 +3645,7 @@
    "id": "778bcf0ba8b5",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -3646,6 +3688,40 @@
    "geo_precision": "cidade",
    "lat": null,
    "lon": null
+  },
+  {
+   "name": "WORKSHOP DE COMUNICAÇÃO PARA EMPREENDEDORES - DO CRIADOR À CRIAÇÃO.",
+   "url": "https://www.sympla.com.br/evento/workshop-de-comunicacao-para-empreendedores-do-criador-a-criacao/3658553",
+   "source": "sympla",
+   "start_date": "2026-11-28",
+   "end_date": "2026-11-28",
+   "description": "Seja bem-vindo(a)!Preparamos um momento especial para empreendedores que desejam aprender a utilizar as redes sociais de maneira mais estratégica, criativa e profissional.Neste workshop, vamos conversar sobre comunicação, posicionamento de marca e criação de conteúdo, além de descobrir como transformar ideias em oportunidades e negócios reais.Queremos você com a gente!Sua inscrição já está garantida? Agora, queremos conhecer você um pouco melhor! Preencha o formulário abaixo com algumas informações sobre você e seu negócio. É rapidinho!CLIQUE AQUI E RESPONDA AO FORMULÁRIO.E não se esqueça de e",
+   "city": "Francisco Morato",
+   "state": "SP",
+   "venue": "Igreja Bola de Neve Church - Belém Estação",
+   "format": "presencial",
+   "type": "workshop",
+   "organizer": "Igreja Bola de Neve",
+   "image": "https://images.sympla.com.br/6afcc572b523d.jpg",
+   "price": "Gratuito",
+   "themes": [
+    "startups"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 11,
+   "date_confirmed": true,
+   "id": "85a3765f820d",
+   "region": "Sudeste",
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "Seja bem-vindo(a)!Preparamos um momento especial para empreendedores que desejam aprender a utilizar as redes sociais de maneira mais estratégica, criativa e profissional.Neste workshop, vamos conversar sobre comunicação, posicionamento de…",
+   "geo_precision": "cidade",
+   "lat": -23.2817,
+   "lon": -46.7449
   },
   {
    "name": "Workshop - Inteligência Artificial Descomplicada",
@@ -3739,7 +3815,7 @@
    "id": "dca4cef40cc8",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -3807,7 +3883,7 @@
    "id": "d53076bb100d",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -3841,7 +3917,7 @@
    "id": "5efac8aefd3d",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -3875,7 +3951,7 @@
    "id": "aa778b63d01c",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -3910,7 +3986,7 @@
    "id": "85f3a0bb24b8",
    "region": "Norte",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -4012,7 +4088,7 @@
    "id": "7024a3182618",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4046,7 +4122,7 @@
    "id": "8561f74312bd",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4080,7 +4156,7 @@
    "id": "e098ad974cfc",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4114,7 +4190,7 @@
    "id": "e28765bd90f7",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4148,7 +4224,7 @@
    "id": "ea16c04591b1",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4182,7 +4258,7 @@
    "id": "dfe08d0b6ec8",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4216,7 +4292,7 @@
    "id": "e2275b6300ff",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4250,7 +4326,7 @@
    "id": "3ca777843e4b",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4262,7 +4338,7 @@
   },
   {
    "name": "Bob TV Episode 4: Why generic AI fails at mainframe scale - and what works",
-   "url": "https://www.meetup.com/iniciativaz/events/317470677/",
+   "url": "https://www.meetup.com/technights/events/317470652/",
    "source": "meetup",
    "start_date": "2026-12-01",
    "end_date": "2026-12-01",
@@ -4272,8 +4348,8 @@
    "venue": null,
    "format": "online",
    "type": "meetup",
-   "organizer": "Iniciativa Z",
-   "image": "/images/fallbacks/redesign/group-cover-3-square.webp",
+   "organizer": "Tech Nights",
+   "image": "/images/fallbacks/redesign/group-cover-4-square.webp",
    "price": "Gratuito",
    "themes": [
     "ia"
@@ -4284,7 +4360,7 @@
    "id": "e756e3e1cf5f",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -4317,7 +4393,7 @@
    "id": "d6e13e9cb96e",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4351,7 +4427,7 @@
    "id": "2a2ccd052642",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -4384,7 +4460,7 @@
    "id": "eaa07314a87f",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4401,9 +4477,9 @@
    "start_date": "2026-12-01",
    "end_date": "2026-12-01",
    "description": "Se a IA consegue gerar código, onde está o valor do engenheiro de software? Neste meetup, vamos responder essa pergunta com exemplos práticos e troca de experiências entre professores e profissionais, explorando o caminho entre gerar código e entregar sistemas seguros, confiáveis e capazes de evoluir. Isso envolve compreender problemas, tomar decisões de arquitetura, integrar soluções, validar resultados e operar em produção. O foco será mostrar como combinar fundamentos de engenharia, uso criterioso da IA e visão de negócio para construir uma trajetória profissional consistente. A conversa se",
-   "city": null,
-   "state": null,
-   "venue": null,
+   "city": "São Paulo",
+   "state": "SP",
+   "venue": "FIAP Paulista - 6º andar",
    "format": "online",
    "type": "meetup",
    "organizer": "FIAP",
@@ -4416,17 +4492,17 @@
    "typical_month": 12,
    "date_confirmed": true,
    "id": "1121db447b32",
-   "region": null,
+   "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
    "is_new": true,
    "summary": "Se a IA consegue gerar código, onde está o valor do engenheiro de software? Neste meetup, vamos responder essa pergunta com exemplos práticos e troca de experiências entre professores e profissionais, explorando o caminho entre gerar…",
    "geo_precision": "cidade",
-   "lat": null,
-   "lon": null
+   "lat": -23.5507,
+   "lon": -46.6334
   },
   {
    "name": "From First Idea to First Funding: Global Alumni Stories",
@@ -4453,7 +4529,7 @@
    "id": "4c4ebbd90073",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -4486,7 +4562,7 @@
    "id": "4e69282b29bd",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4520,7 +4596,7 @@
    "id": "9a040e9ae815",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4546,9 +4622,7 @@
    "image": "https://images.sympla.com.br/6a982881dd5be.png",
    "price": "R$ 10",
    "themes": [
-    "demo_day",
-    "escolas_negocio",
-    "startups"
+    "demo_day"
    ],
    "recurrence": "ocasional",
    "typical_month": 12,
@@ -4556,7 +4630,7 @@
    "id": "6b79d388e37c",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4590,7 +4664,7 @@
    "id": "9a297f44fb20",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4624,7 +4698,7 @@
    "id": "bf1218dd226c",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4658,7 +4732,7 @@
    "id": "6a309484f1b8",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4692,7 +4766,7 @@
    "id": "479dded532bd",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4726,7 +4800,7 @@
    "id": "c1630848dcbf",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4760,7 +4834,7 @@
    "id": "4b93e0c6fcaf",
    "region": "Sul",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4794,7 +4868,7 @@
    "id": "c99779dee66a",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4828,7 +4902,7 @@
    "id": "dbdedbc30356",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4862,7 +4936,7 @@
    "id": "59bd92700d2d",
    "region": "Nordeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4896,7 +4970,7 @@
    "id": "b80875764e08",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4930,7 +5004,7 @@
    "id": "819a179bc8d0",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4964,7 +5038,7 @@
    "id": "62dc9e1b1c58",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -4998,7 +5072,7 @@
    "id": "3bb8d520fee9",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5032,7 +5106,7 @@
    "id": "67dd86239931",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5058,8 +5132,7 @@
    "image": "https://images.sympla.com.br/6af62c9e221c0.png",
    "price": "Gratuito",
    "themes": [
-    "escolas_negocio",
-    "startups"
+    "escolas_negocio"
    ],
    "recurrence": "ocasional",
    "typical_month": 12,
@@ -5067,7 +5140,7 @@
    "id": "a133fee406a2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5101,7 +5174,7 @@
    "id": "df73905b7ca6",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5135,7 +5208,7 @@
    "id": "df1724daa4f8",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5170,7 +5243,7 @@
    "id": "dff280a49570",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -5204,7 +5277,7 @@
    "id": "ab4037d8e76a",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -5237,7 +5310,7 @@
    "id": "699830626b65",
    "region": "Nordeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5271,7 +5344,7 @@
    "id": "8ca639798432",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5305,7 +5378,7 @@
    "id": "f30802fcaae7",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5341,7 +5414,7 @@
    "id": "d2764d245a28",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -5375,7 +5448,7 @@
    "id": "0f44415f8396",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5409,7 +5482,7 @@
    "id": "28de73e71461",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5443,7 +5516,7 @@
    "id": "1ed4b7462774",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -5468,7 +5541,6 @@
    "image": "https://images.sympla.com.br/6afd046032760.jpg",
    "price": "Gratuito",
    "themes": [
-    "aceleradoras",
     "demo_day",
     "startups"
    ],
@@ -5478,7 +5550,7 @@
    "id": "a55795a9b094",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5513,7 +5585,7 @@
    "id": "f21f3cc80428",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5547,7 +5619,7 @@
    "id": "14c9646f42b7",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5581,7 +5653,7 @@
    "id": "8ff3ab0d34e7",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5598,9 +5670,9 @@
    "start_date": "2026-12-03",
    "end_date": "2026-12-03",
    "description": "A inteligência artificial já mudou a dinâmica da cibersegurança. Enquanto atacantes usam IA generativa para escalar phishing, malware e novas formas de exploração, os times de defesa precisam automatizar detecção, threat hunting e resposta a incidentes na mesma velocidade. Neste meetup, especialistas discutem como aplicar LLMs, Machine Learning e agentes autônomos à Engenharia de Segurança e também como proteger os próprios sistemas de IA contra ameaças como Prompt Injection, Data Poisoning e ataques adversariais. Uma conversa sobre o que já está acontecendo no mercado e os novos desafios para",
-   "city": null,
-   "state": null,
-   "venue": null,
+   "city": "São Paulo",
+   "state": "SP",
+   "venue": "FIAP Paulista - 6º andar",
    "format": "online",
    "type": "meetup",
    "organizer": "FIAP",
@@ -5613,17 +5685,17 @@
    "typical_month": 12,
    "date_confirmed": true,
    "id": "d24e49a4cfcf",
-   "region": null,
+   "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
    "is_new": true,
    "summary": "A inteligência artificial já mudou a dinâmica da cibersegurança. Enquanto atacantes usam IA generativa para escalar phishing, malware e novas formas de exploração, os times de defesa precisam automatizar detecção, threat hunting e resposta…",
    "geo_precision": "cidade",
-   "lat": null,
-   "lon": null
+   "lat": -23.5507,
+   "lon": -46.6334
   },
   {
    "name": "Fórum de Startups",
@@ -5649,7 +5721,7 @@
    "id": "a77716027ebe",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5675,8 +5747,7 @@
    "image": "https://images.sympla.com.br/6ae37fb4d36dd.png",
    "price": "Gratuito",
    "themes": [
-    "demo_day",
-    "startups"
+    "demo_day"
    ],
    "recurrence": "ocasional",
    "typical_month": 12,
@@ -5684,7 +5755,7 @@
    "id": "aeb153ad0be6",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5718,7 +5789,7 @@
    "id": "7952d681d594",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5752,7 +5823,7 @@
    "id": "217807b6f46c",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5786,7 +5857,7 @@
    "id": "77b4d22a1ed1",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5820,7 +5891,7 @@
    "id": "9e51b760fb78",
    "region": "Norte",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5854,7 +5925,7 @@
    "id": "24b0b9cb96ad",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5888,7 +5959,7 @@
    "id": "91e0436ed927",
    "region": "Sudeste",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5922,7 +5993,7 @@
    "id": "cd977f6fdf27",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5956,7 +6027,7 @@
    "id": "81e0d63fdaa8",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -5990,7 +6061,7 @@
    "id": "3c1cf741154f",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6024,7 +6095,7 @@
    "id": "1dcd02ef5144",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6058,7 +6129,7 @@
    "id": "e7ed8c6e6473",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6092,7 +6163,7 @@
    "id": "fc0a4bdea391",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6126,7 +6197,7 @@
    "id": "c2b8ab4d7237",
    "region": "Sudeste",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6160,7 +6231,7 @@
    "id": "2311c6a3e481",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6195,7 +6266,7 @@
    "id": "6cc0c5bb424f",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6229,7 +6300,7 @@
    "id": "8a02242127ac",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6263,7 +6334,7 @@
    "id": "a3576f3500ea",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6297,7 +6368,7 @@
    "id": "1cf8918bc6c3",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6331,7 +6402,7 @@
    "id": "fda9e8808385",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -6364,7 +6435,7 @@
    "id": "5d82dfe42e0c",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6399,7 +6470,7 @@
    "id": "f73f07e77bef",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6433,7 +6504,7 @@
    "id": "074542ea3656",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6467,7 +6538,7 @@
    "id": "2f1e7577a940",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -6501,7 +6572,7 @@
    "id": "08252e7a91be",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6536,7 +6607,7 @@
    "id": "a27adee1aeaf",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -6570,7 +6641,7 @@
    "id": "b72c4994dbee",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6605,7 +6676,7 @@
    "id": "1146c117f22a",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6639,7 +6710,7 @@
    "id": "5ec4c97446d3",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6673,7 +6744,7 @@
    "id": "760feaea10a7",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6707,7 +6778,7 @@
    "id": "2500a7915136",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6741,7 +6812,7 @@
    "id": "2239b8fea6b5",
    "region": "Nordeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6775,7 +6846,7 @@
    "id": "5ed1b839a0dc",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6809,7 +6880,7 @@
    "id": "d01c0f6ecf5c",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6843,7 +6914,7 @@
    "id": "c9089970ea27",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6877,7 +6948,7 @@
    "id": "2a7cad61e3a0",
    "region": "Sul",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6911,7 +6982,7 @@
    "id": "dd2e31c31f1e",
    "region": "Sul",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6945,7 +7016,7 @@
    "id": "d3c6cc4acc31",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -6979,7 +7050,7 @@
    "id": "60c3906b60ce",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7013,7 +7084,7 @@
    "id": "0b899a23a4d6",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7047,7 +7118,7 @@
    "id": "81bfa50b4bea",
    "region": "Sudeste",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7081,7 +7152,7 @@
    "id": "7bda9f780c41",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -7114,7 +7185,7 @@
    "id": "2241dc048d31",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7149,7 +7220,7 @@
    "id": "e625c2a46c8a",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -7182,7 +7253,7 @@
    "id": "aed7b855c346",
    "region": "Sul",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7216,7 +7287,7 @@
    "id": "e7004255a98f",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7250,7 +7321,7 @@
    "id": "a43d33e5f5c4",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7284,7 +7355,7 @@
    "id": "2524133af11c",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -7318,7 +7389,7 @@
    "id": "9ad0ffb01f91",
    "region": "Sudeste",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7352,7 +7423,7 @@
    "id": "c00bdec0c6a8",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7386,7 +7457,7 @@
    "id": "cea49624de88",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -7419,7 +7490,7 @@
    "id": "abe808a3aec7",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7453,7 +7524,7 @@
    "id": "7b9917fbbe88",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7487,7 +7558,7 @@
    "id": "fa24ce201317",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7521,7 +7592,7 @@
    "id": "70a37dc96fcb",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -7554,7 +7625,7 @@
    "id": "d3a8b90c4bdc",
    "region": "Norte",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7588,7 +7659,7 @@
    "id": "9221f98ae605",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7622,7 +7693,7 @@
    "id": "09bfe3a62caf",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7657,7 +7728,7 @@
    "id": "089123f511a8",
    "region": "Sul",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7691,7 +7762,7 @@
    "id": "7ac3314f5e0a",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7725,7 +7796,7 @@
    "id": "d7f5c5d41c0f",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7759,7 +7830,7 @@
    "id": "b3bc67e36a6e",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7794,7 +7865,7 @@
    "id": "52fad0d04dc2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7828,7 +7899,7 @@
    "id": "b8d9aefe5041",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7862,7 +7933,7 @@
    "id": "e9471e32f296",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -7896,7 +7967,7 @@
    "id": "b6df3f320496",
    "region": null,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -7904,6 +7975,40 @@
    "summary": "Toda transação no Ethereum depende de uma assinatura digital que um computador quântico criptograficamente relevante poderá falsificar, e os dados registrados hoje continuarão na blockchain quando ele chegar.",
    "lat": null,
    "lon": null
+  },
+  {
+   "name": "Fórum de Educação Empreendedora e Políticas Públicas 2026 - Territórios que aprendem.",
+   "url": "https://www.sympla.com.br/evento/forum-de-educacao-empreendedora-e-politicas-publicas-2026-territorios-que-aprendem/3602961",
+   "source": "sympla",
+   "start_date": "2026-12-10",
+   "end_date": "2026-12-10",
+   "description": "O Fórum de Educação Empreendedora e Políticas Públicas tem como objetivo contribuir para o desenvolvimento sustentável da Paraíba, este ano com a temática: Territórios que aprendem, conectando professores, gestores escolares e lideranças do poder público envolvidos no ecossistema educacional. O Fórum acontecerá no dia 10 de Dezembro de 2026, no Garden Hotel em Campina Grande.PROGRAMAÇÃO:08H30 - Credenciamento;09H - Abertura Institucional;09H15 - Apresentação Cultural;09H30 - Painel: Conectar Inteligências, Desenvolver Territórios, com Fábio Nudge e Marcus Suassuna;10H45 - Palestra: Transformaç",
+   "city": "Campina Grande",
+   "state": "PB",
+   "venue": "Garden Hotel",
+   "format": "presencial",
+   "type": "forum",
+   "organizer": "Educação Empreendedora SEBRAE/PB",
+   "image": "https://images.sympla.com.br/6abf9f17b8198.jpg",
+   "price": "Gratuito",
+   "themes": [
+    "startups"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "ebee3a100a27",
+   "region": "Nordeste",
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "O Fórum de Educação Empreendedora e Políticas Públicas tem como objetivo contribuir para o desenvolvimento sustentável da Paraíba, este ano com a temática: Territórios que aprendem, conectando professores, gestores escolares e lideranças…",
+   "geo_precision": "cidade",
+   "lat": -7.23,
+   "lon": -35.881
   },
   {
    "name": "How to Build an eBay Reselling Side Hustle with AI in One Weekend",
@@ -7929,7 +8034,7 @@
    "id": "e110f31b002f",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -7962,7 +8067,7 @@
    "id": "179c96579c93",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -7995,7 +8100,7 @@
    "id": "201ce7550073",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8029,7 +8134,7 @@
    "id": "b686da72cc84",
    "region": "Sudeste",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8063,7 +8168,7 @@
    "id": "c55f966fdf38",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8097,7 +8202,7 @@
    "id": "cf2f7444e4d1",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8131,7 +8236,7 @@
    "id": "dc0df39087a6",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -8164,7 +8269,7 @@
    "id": "869e7d1ac8e0",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -8197,7 +8302,7 @@
    "id": "fbeb353c5e7f",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8231,7 +8336,7 @@
    "id": "faba03797538",
    "region": "Sudeste",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8265,7 +8370,7 @@
    "id": "8ec396353f85",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8299,7 +8404,7 @@
    "id": "f5ef6b184cf3",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8333,7 +8438,7 @@
    "id": "694ddd429e2e",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8367,7 +8472,7 @@
    "id": "d8f882071530",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8401,7 +8506,7 @@
    "id": "294e035f9bc5",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8436,7 +8541,7 @@
    "id": "03b8f797bc7a",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8470,7 +8575,7 @@
    "id": "e47864d5a81f",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8504,7 +8609,7 @@
    "id": "2b9252cca407",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8538,7 +8643,7 @@
    "id": "852706703409",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8572,7 +8677,7 @@
    "id": "8ddd8f9d36b1",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8606,7 +8711,7 @@
    "id": "e58755a8e642",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8640,7 +8745,7 @@
    "id": "336db71d03f4",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8674,7 +8779,7 @@
    "id": "d0fea8c4a7c9",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8700,7 +8805,6 @@
    "image": "https://images.sympla.com.br/6aff96f55632a.jpg",
    "price": "Gratuito",
    "themes": [
-    "ia",
     "startups"
    ],
    "recurrence": "ocasional",
@@ -8709,7 +8813,7 @@
    "id": "dd7417f1a22c",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8743,7 +8847,7 @@
    "id": "36e9ba50fb33",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8777,7 +8881,7 @@
    "id": "8b3ae330fc3a",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8811,7 +8915,7 @@
    "id": "00abad925799",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8820,6 +8924,39 @@
    "geo_precision": "cidade",
    "lat": -25.4296,
    "lon": -49.2713
+  },
+  {
+   "name": "Azure Functions en el mundo agentico",
+   "url": "https://www.meetup.com/microsoft-reactor-sao-paulo/events/317287614/",
+   "source": "meetup",
+   "start_date": "2026-12-15",
+   "end_date": "2026-12-15",
+   "description": "Los agentes de IA han llegado para quedarse, pero ¿sabías que con Azure Functions puedes llevarlos al siguiente nivel? Descubre cómo crear y desplegar capacidades que tus agentes pueden usar bajo demanda, aprovechando la escalabilidad, la seguridad y el modelo serverless de Azure. Únete a esta sesión de Reactor y aprende cómo Azure Functions te ayuda a construir agentes más potentes sin preocuparte por la infraestructura.",
+   "city": null,
+   "state": null,
+   "venue": null,
+   "format": "online",
+   "type": "meetup",
+   "organizer": "Microsoft Reactor São Paulo",
+   "image": "/images/fallbacks/redesign/group-cover-2-square.webp",
+   "price": "Gratuito",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "1a97acc65ebf",
+   "region": null,
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "sources": [
+    "meetup"
+   ],
+   "is_new": true,
+   "summary": "Los agentes de IA han llegado para quedarse, pero ¿sabías que con Azure Functions puedes llevarlos al siguiente nivel?",
+   "lat": null,
+   "lon": null
   },
   {
    "name": "Espaço UX | Qual Design vai sobreviver à IA?",
@@ -8845,7 +8982,7 @@
    "id": "0602a7dd539e",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -8878,7 +9015,7 @@
    "id": "5cfab406157d",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -8912,7 +9049,7 @@
    "id": "eb70462a2d1e",
    "region": null,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -8945,12 +9082,45 @@
    "id": "bc4e62859967",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
    "is_new": true,
    "summary": "​**JOINING LINK: [https://streamyard.com/watch/PStkgu9KY5h9](https://streamyard.com/watch/PStkgu9KY5h9?utm_source=luma)** **What happens when a caller starts with a real voice, and switches to a synthetic one halfway through the…",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "name": "Encontro de IA empresarial em dezembro",
+   "url": "https://www.meetup.com/aidev-saopaulo/events/317616654/",
+   "source": "meetup",
+   "start_date": "2026-12-17",
+   "end_date": "2026-12-17",
+   "description": "Bem-vindo ao encontro de IA em São Paulo. Junte-se a nós para palestras técnicas fundamentais e aprofundadas sobre IA, IA generativa, LLMs e machine learning, além de comida, bebida e oportunidades de networking com palestrantes, gestores e outros desenvolvedores. Se você tem interesse em palestrar para a nossa comunidade, convidamos você a enviar sugestões de tópicos para análise: [heitor@massimus.com](mailto:heitor@massimus.com) **Agenda:** ​**18:30 Abertura AICamp** ​**18:35 Oracle Innovators Club - 10 min** ​**18:45 Palestra #1 - 40 min** ​**19:25 Palestra #2 - 40 min** ​**20:05 Palestra #",
+   "city": null,
+   "state": null,
+   "venue": null,
+   "format": "online",
+   "type": "conferencia",
+   "organizer": "São Paulo AI Developer Group",
+   "image": "/images/fallbacks/redesign/group-cover-3-square.webp",
+   "price": "Gratuito",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "3c270a4d958e",
+   "region": null,
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "sources": [
+    "meetup"
+   ],
+   "is_new": true,
+   "summary": "Bem-vindo ao encontro de IA em São Paulo. Junte-se a nós para palestras técnicas fundamentais e aprofundadas sobre IA, IA generativa, LLMs e machine learning, além de comida, bebida e oportunidades de networking com palestrantes, gestores…",
    "lat": null,
    "lon": null
   },
@@ -8978,7 +9148,7 @@
    "id": "ff90ab98bffa",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "meetup"
    ],
@@ -9011,7 +9181,7 @@
    "id": "cd4c84065c55",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9045,7 +9215,7 @@
    "id": "8515e98b3783",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9079,7 +9249,7 @@
    "id": "28d19f6b5840",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9113,7 +9283,7 @@
    "id": "991c63500384",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9146,7 +9316,7 @@
    "id": "5c9d0bbff364",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9180,7 +9350,7 @@
    "id": "ab423a090c9a",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9214,7 +9384,7 @@
    "id": "3e306863d457",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9248,7 +9418,7 @@
    "id": "b049c79cf11d",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9257,6 +9427,40 @@
    "geo_precision": "cidade",
    "lat": -22.911,
    "lon": -43.2094
+  },
+  {
+   "name": "Mentalidade de Gigante: Entenda a Jornada do Empreendedorismo",
+   "url": "https://www.sympla.com.br/evento/mentalidade-de-gigante-entenda-a-jornada-do-empreendedorismo/3667475",
+   "source": "sympla",
+   "start_date": "2027-01-18",
+   "end_date": "2027-01-19",
+   "description": "A Apêpê Farmácias em Condomínios apresenta a Convocação Nacional dos Farmacêuticos, um encontro presencial exclusivo em Fortaleza voltado para farmacêuticos, empresários e empreendedores que buscam escalar resultados, fortalecer a mentalidade de negócios e dominar as oportunidades do mercado farmacêutico e do varejo. Nesta imersão noturna, vais mergulhar nos bastidores reais da vida empreendedora, gestão, inteligência emocional e inovação no setor farmacêutico, aprendendo diretamente com líderes que transformaram os seus mercados .O que vai se encontrar : Visão estratégica sobre os desafios e ",
+   "city": "Fortaleza",
+   "state": "CE",
+   "venue": "Torre Comercial Del Paseo",
+   "format": "presencial",
+   "type": "congresso",
+   "organizer": "Italo Mendes Montenegro",
+   "image": "https://images.sympla.com.br/6b08303cc3760.jpg",
+   "price": "R$ 97",
+   "themes": [
+    "startups"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 1,
+   "date_confirmed": true,
+   "id": "b8cef047e659",
+   "region": "Nordeste",
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "A Apêpê Farmácias em Condomínios apresenta a Convocação Nacional dos Farmacêuticos, um encontro presencial exclusivo em Fortaleza voltado para farmacêuticos, empresários e empreendedores que buscam escalar resultados, fortalecer a…",
+   "geo_precision": "cidade",
+   "lat": -3.7932,
+   "lon": -38.528
   },
   {
    "name": "IA além do discurso: descubra onde ela pode gerar valor para o seu negócio.",
@@ -9282,7 +9486,7 @@
    "id": "27e9331094f4",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9316,7 +9520,7 @@
    "id": "3a34125b7032",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9350,7 +9554,7 @@
    "id": "43bf5305917f",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9384,7 +9588,7 @@
    "id": "69bdb31448d2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9418,7 +9622,7 @@
    "id": "8315359133e8",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9452,7 +9656,7 @@
    "id": "042554c7f046",
    "region": null,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9485,7 +9689,7 @@
    "id": "80afa9c23a38",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9519,7 +9723,7 @@
    "id": "799ceef2311c",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9553,7 +9757,7 @@
    "id": "c650108d39e0",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9562,6 +9766,40 @@
    "geo_precision": "cidade",
    "lat": -22.911,
    "lon": -43.2094
+  },
+  {
+   "name": "OFICINA DE IA PARA NEGÓCIOS",
+   "url": "https://www.sympla.com.br/evento/oficina-de-ia-para-negocios/3669607",
+   "source": "sympla",
+   "start_date": "2027-02-27",
+   "end_date": "2027-02-28",
+   "description": "Em breve!.......",
+   "city": "São Paulo",
+   "state": "SP",
+   "venue": "Av. Engenheiro Luís Carlos Berrini, 936",
+   "format": "presencial",
+   "type": "workshop",
+   "organizer": "Leads For You",
+   "image": "https://images.sympla.com.br/6b0b1096c90bc.png",
+   "price": "Pago (valor no site)",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 2,
+   "date_confirmed": true,
+   "id": "048af632fad1",
+   "region": "Sudeste",
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "Em breve!.......",
+   "geo_precision": "cidade",
+   "lat": -23.5507,
+   "lon": -46.6334
   },
   {
    "name": "Workshop de IA na prática: Seu Próximo Colaborador Não Custa Salário",
@@ -9587,7 +9825,7 @@
    "id": "d9ba26ec0531",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9621,7 +9859,7 @@
    "id": "69e6ff2cc400",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9656,7 +9894,7 @@
    "id": "56105c2a7f0f",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "imprensa"
    ],
@@ -9691,7 +9929,7 @@
    "id": "3e39274d8a6d",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -9725,7 +9963,7 @@
    "id": "b2b3f7da504a",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9793,7 +10031,7 @@
    "id": "3638cf49f5ac",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9829,7 +10067,7 @@
    "id": "e8bdcb702973",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria",
     "imprensa"
@@ -9864,7 +10102,7 @@
    "id": "0d9935761308",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -9899,7 +10137,7 @@
    "id": "b91168ceb321",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -9934,7 +10172,7 @@
    "id": "d3c4e1ad101b",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria",
     "imprensa"
@@ -9969,7 +10207,7 @@
    "id": "f79c3f3d0c84",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10003,7 +10241,7 @@
    "id": "9f5d14384679",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10038,7 +10276,7 @@
    "id": "43f0cc0debb2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10106,7 +10344,7 @@
    "id": "c7bde5f0962e",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -10175,7 +10413,7 @@
    "id": "d3e25fbeb4e0",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria",
     "imprensa"
@@ -10210,7 +10448,7 @@
    "id": "f421eee799fb",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10244,7 +10482,7 @@
    "id": "8edea95fb0d3",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -10280,7 +10518,7 @@
    "id": "359181f67060",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10316,7 +10554,7 @@
    "id": "80b15a7b756a",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10351,7 +10589,7 @@
    "id": "20b4ac508718",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10385,7 +10623,7 @@
    "id": "769dd7ee9a89",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "sympla"
    ],
@@ -10487,7 +10725,7 @@
    "id": "127bcd9e6aa8",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10521,7 +10759,7 @@
    "id": "cbbc7784f498",
    "region": null,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "imprensa"
    ],
@@ -10555,7 +10793,7 @@
    "id": "6259601533c8",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10590,7 +10828,7 @@
    "id": "81e4b1e9db51",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10624,7 +10862,7 @@
    "id": "918de5c1c57c",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10658,7 +10896,7 @@
    "id": "f15f45b0f1a4",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10692,7 +10930,7 @@
    "id": "cdea682c6c78",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10726,7 +10964,7 @@
    "id": "8a6614891a88",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10760,7 +10998,7 @@
    "id": "4e41c7fdc2b4",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10794,7 +11032,7 @@
    "id": "997e3a77d2c9",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10828,7 +11066,7 @@
    "id": "9e01641154a5",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10864,7 +11102,7 @@
    "id": "ad3d7151ebfc",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10900,7 +11138,7 @@
    "id": "93b822395560",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10934,7 +11172,7 @@
    "id": "96c319db0e3f",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -10969,7 +11207,7 @@
    "id": "bea20472466c",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11004,7 +11242,7 @@
    "id": "c900b32d424b",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11038,7 +11276,7 @@
    "id": "1b44c79cf36d",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11073,7 +11311,7 @@
    "id": "c86b22e3a5d3",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11108,7 +11346,7 @@
    "id": "a65e06a97758",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11142,7 +11380,7 @@
    "id": "bfd65412d2fc",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11178,7 +11416,7 @@
    "id": "1b538bcbc787",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11212,7 +11450,7 @@
    "id": "6c9d49086968",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11246,7 +11484,7 @@
    "id": "4996224b767b",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11280,7 +11518,7 @@
    "id": "4124384d8e9b",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11314,7 +11552,7 @@
    "id": "e39d7f2cc771",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11350,7 +11588,7 @@
    "id": "c749c28539f6",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11384,7 +11622,7 @@
    "id": "85d1536f25df",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11418,7 +11656,7 @@
    "id": "0b9dddef0abd",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11454,7 +11692,7 @@
    "id": "7985dfdd5f52",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11488,7 +11726,7 @@
    "id": "3119fdc0fd01",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11522,7 +11760,7 @@
    "id": "6df5c60c7a51",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11558,7 +11796,7 @@
    "id": "f90fec156584",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11592,7 +11830,7 @@
    "id": "6c70289acdda",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11629,7 +11867,7 @@
    "id": "fefb711f0959",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11664,7 +11902,7 @@
    "id": "30e99c087058",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11699,7 +11937,7 @@
    "id": "d25230420016",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11733,7 +11971,7 @@
    "id": "c29219edf5c2",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11769,7 +12007,7 @@
    "id": "7214de4c4aa9",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11803,7 +12041,7 @@
    "id": "e2c8ac6c0ac2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11838,7 +12076,7 @@
    "id": "445cfcb9456a",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11873,7 +12111,7 @@
    "id": "3943cf9e54c9",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11909,7 +12147,7 @@
    "id": "4d7040da79c6",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11945,7 +12183,7 @@
    "id": "ed9bc740f0d3",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -11980,7 +12218,7 @@
    "id": "79f0ed0a0f1c",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12015,7 +12253,7 @@
    "id": "0ad5e4c6f260",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12049,7 +12287,7 @@
    "id": "f817c69774bf",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12084,7 +12322,7 @@
    "id": "ecde2d1d8ebf",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12119,7 +12357,7 @@
    "id": "50b18ff6cfd4",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12154,7 +12392,7 @@
    "id": "e1c2398f4903",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12189,7 +12427,7 @@
    "id": "a7f9e3444301",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12224,7 +12462,7 @@
    "id": "388c91043f6a",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12259,7 +12497,7 @@
    "id": "c97c086aea55",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12293,7 +12531,7 @@
    "id": "a04ac460ac35",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12328,7 +12566,7 @@
    "id": "a01117a671d6",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12363,7 +12601,7 @@
    "id": "0dae93b6a890",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12398,7 +12636,7 @@
    "id": "bc157509ced0",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12432,7 +12670,7 @@
    "id": "515ca25dee60",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12466,7 +12704,7 @@
    "id": "fb3db41e1e16",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12502,7 +12740,7 @@
    "id": "dbe495f5e0d5",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12536,7 +12774,7 @@
    "id": "11d4eef38a0f",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12571,7 +12809,7 @@
    "id": "d3e146e73ffd",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12606,7 +12844,7 @@
    "id": "9cbe847e46ef",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12640,7 +12878,7 @@
    "id": "5b6e4dcf15af",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
@@ -12675,7 +12913,7 @@
    "id": "517474ae93e8",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "sources": [
     "curadoria"
    ],
