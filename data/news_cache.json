@@ -21,12 +21,20 @@
 }
 ]
 },
+"https://exame.com/brasil/fim-da-6x1-governo-vai-publicar-novas-portarias-nesta-semana-que-incluem-regras-para-telemarketing/": {
+"date": "2026-12-01",
+"events": []
+},
 "https://exame.com/negocios/empresas-tem-ate-esta-segunda-feira-para-pagar-a-primeira-parcela-do-13o-salario/": {
 "date": "2026-11-29",
 "events": []
 },
 "https://exame.com/pop/5-eventos-gratuitos-em-sao-paulo-para-curtir-neste-fim-de-semana/": {
 "date": "2026-11-27",
+"events": []
+},
+"https://exame.com/pop/andrea-bocelli-no-brasil-em-2027-veja-como-comprar-ingressos-para-os-shows/": {
+"date": "2026-12-01",
 "events": []
 },
 "https://finsidersbrasil.com.br/eventos-fintechs-inovacao-2026/": {
@@ -67,6 +75,10 @@
 },
 "https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics/": {
 "date": "2026-11-27",
+"events": []
+},
+"https://portaldobitcoin.uol.com.br/criptomoeda-ligada-a-trump-despenca-50-no-fim-de-semana-o-que-aconteceu/": {
+"date": "2026-12-01",
 "events": []
 },
 "https://querobolsa.com.br/revista/eventos-de-tecnologia-brasil-2027": {
@@ -136,6 +148,10 @@
 "url": "https://rio.websummit.com/pt-br/web-summit-rio-2027/"
 }
 ]
+},
+"https://startupi.com.br/depois-do-efeito-trabuco-a-semana-do-teste-de-realidade-em-brasilia-e-no-pib/": {
+"date": "2026-12-01",
+"events": []
 },
 "https://startupi.com.br/especial-web-summit-lisboa-o-proximo-cliente-pode-nem-visitar-sua-empresa/": {
 "date": "2026-11-27",
@@ -277,6 +293,26 @@
 "date": "2026-11-27",
 "events": []
 },
+"https://startups.com.br/eventos/startups-e-eleito-veiculo-de-comunicacao-do-ano-no-startup-awards/": {
+"date": "2026-12-01",
+"events": [
+{
+"city": null,
+"date_confirmed": false,
+"description": "O portal Startups foi eleito Veículo de Comunicação de Startups do Ano no Startup Awards 2026, e o fundador Gustavo Brigatto levou o prêmio de Jornalista de Startups – Sudeste, em evento na USP.",
+"end_date": "2027-11-27",
+"format": "presencial",
+"name": "Startup Awards",
+"source": "imprensa",
+"start_date": "2027-11-26",
+"state": "SP",
+"themes": [
+"startups"
+],
+"url": "https://threads.net/intent/post?text=Startups%20%C3%A9%20eleito%20ve%C3%ADculo%20de%20comunica%C3%A7%C3%A3o%20do%20ano%20no%20Startup%20Awards%20https%3A%2F%2Fstartups.com.br%2Feventos%2Fstartups-e-eleito-veiculo-de-comunicacao-do-ano-no-startup-awards%2F%3Futm_source%3Dthreads%26utm_medium%3Dreferral%26utm_campaign%3Dshare_alongside"
+}
+]
+},
 "https://startups.com.br/negocios/100-open-startups/por-que-sua-startup-precisa-estar-no-ranking-100-open-startups/": {
 "date": "2026-11-27",
 "events": []
@@ -323,6 +359,10 @@
 },
 "https://techcrunch.com/2026/11/04/techcrunch-founder-summit-2026-todays-the-day/": {
 "date": "2026-11-27",
+"events": []
+},
+"https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/": {
+"date": "2026-12-01",
 "events": []
 },
 "https://techcrunch.com/events/strictlyvc-2027-events/": {
@@ -477,6 +517,10 @@
 }
 ]
 },
+"https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3005-sorteado-nesta-segunda-feira-30/": {
+"date": "2026-12-01",
+"events": []
+},
 "https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/": {
 "date": "2026-11-29",
 "events": []
@@ -497,8 +541,16 @@
 "date": "2026-11-27",
 "events": []
 },
+"https://www.mobiletime.com.br/noticias/30/11/2026/free-flow-imigrantes-2/": {
+"date": "2026-12-01",
+"events": []
+},
 "https://www.nuvemshop.com.br/blog/eventos-de-inovacao/": {
 "date": "2026-11-27",
+"events": []
+},
+"https://www.theinformation.com/articles/jensen-huangs-congressional-testimony-dominates-busy-week": {
+"date": "2026-12-01",
 "events": []
 }
 }
