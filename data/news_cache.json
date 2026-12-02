@@ -1,4 +1,24 @@
 {
+"https://agenciasebrae.com.br/cultura-empreendedora/festival-afrofuturismo-rodada-de-negocios-gera-expectativa-de-r-255-milhoes-em-vendas/": {
+"date": "2026-12-02",
+"events": [
+{
+"city": null,
+"date_confirmed": false,
+"description": "Iniciativa do MOVE+ Sebrae promoveu 110 reuniões comerciais em Salvador, ampliando oportunidades de acesso a mercados para empreendedores negros da economia criativa",
+"end_date": "2027-11-21",
+"format": "presencial",
+"name": "Festival Afrofuturismo",
+"source": "imprensa",
+"start_date": "2027-11-20",
+"state": "BA",
+"themes": [
+"startups"
+],
+"url": "https://sebrae.com.br/subsites/afroempreendedorismo"
+}
+]
+},
 "https://agenciasebrae.com.br/inovacao-e-tecnologia/da-rocinha-a-amazonia-ecossistemas-mostram-caminhos-para-a-inovacao-e-o-desenvolvimento-no-eli-summit/": {
 "date": "2026-11-27",
 "events": []
@@ -25,6 +45,14 @@
 "date": "2026-12-01",
 "events": []
 },
+"https://exame.com/invest/minhas-financas/inss-libera-novos-pagamentos-nesta-quarta-feira-2-consulte-o-calendario/": {
+"date": "2026-12-02",
+"events": []
+},
+"https://exame.com/negocios/ela-chegou-a-ficar-uma-semana-sem-pacientes-agora-sua-rede-de-estetica-vai-faturar-r-24-milhoes/": {
+"date": "2026-12-02",
+"events": []
+},
 "https://exame.com/negocios/empresas-tem-ate-esta-segunda-feira-para-pagar-a-primeira-parcela-do-13o-salario/": {
 "date": "2026-11-29",
 "events": []
@@ -35,6 +63,10 @@
 },
 "https://exame.com/pop/andrea-bocelli-no-brasil-em-2027-veja-como-comprar-ingressos-para-os-shows/": {
 "date": "2026-12-01",
+"events": []
+},
+"https://exame.com/pop/sandy-e-junior-ingressos-da-pre-venda-esgotam-veja-quando-abre-a-venda-geral/": {
+"date": "2026-12-02",
 "events": []
 },
 "https://finsidersbrasil.com.br/eventos-fintechs-inovacao-2026/": {
@@ -65,6 +97,10 @@
 "date": "2026-11-29",
 "events": []
 },
+"https://lp.distrito.me/eventos/chro-ia-2027/?utm_source=site&utm_medium=banner-pag-eventos&utm_campaign=chro-ia-2027": {
+"date": "2026-12-02",
+"events": []
+},
 "https://lp.distrito.me/eventos/the-ai-payoff-series-001/?utm_source=site&utm_medium=banner-pag-eventos&utm_campaign=the-ai-payoff-series-001": {
 "date": "2026-11-27",
 "events": []
@@ -75,6 +111,10 @@
 },
 "https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics/": {
 "date": "2026-11-27",
+"events": []
+},
+"https://pipelinevalor.globo.com/mercado/noticia/lemann-tentou-ver-buffett-na-semana-passada-aprendi-muito-com-ele-escolhia-gente-leal.ghtml": {
+"date": "2026-12-02",
 "events": []
 },
 "https://portaldobitcoin.uol.com.br/criptomoeda-ligada-a-trump-despenca-50-no-fim-de-semana-o-que-aconteceu/": {
@@ -257,6 +297,14 @@
 "date": "2026-11-27",
 "events": []
 },
+"https://startups.com.br/eventos/aws-america-latina-pode-criar-solucoes-globais-a-partir-de-desafios-locais/": {
+"date": "2026-12-02",
+"events": []
+},
+"https://startups.com.br/eventos/aws-aposta-na-confianca-como-proxima-fronteira-dos-agentes-de-ia/": {
+"date": "2026-12-02",
+"events": []
+},
 "https://startups.com.br/eventos/brazil-at-silicon-valley/": {
 "date": "2026-11-27",
 "events": []
@@ -422,6 +470,14 @@
 "url": "https://times-exclusivocnbc.rds.land/newsletter"
 }
 ]
+},
+"https://timesbrasil.com.br/empresas-e-negocios/premio-empresarial-times-brasil-cnbc-recebe-o-premio-de-melhor-midia-do-ano-nesta-quarta-feira-2/": {
+"date": "2026-12-02",
+"events": []
+},
+"https://timesbrasil.com.br/esportes/ingressos-da-copa-feminina-conheca-os-pacotes-selecao-arena-e-flex/": {
+"date": "2026-12-02",
+"events": []
 },
 "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-cai-013-apos-disparar-no-inicio-do-pregao-com-trabuco-indice-fecha-semana-com-alta-de-613/": {
 "date": "2026-11-27",
