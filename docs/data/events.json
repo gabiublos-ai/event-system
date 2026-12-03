@@ -1,15 +1,15 @@
 {
  "meta": {
-  "updated_at": "2026-12-02T07:46-03:00",
-  "total": 402,
+  "updated_at": "2026-12-03T12:03-03:00",
+  "total": 414,
   "sources_raw": {
    "curadoria": 79,
-   "sympla": 3216,
+   "sympla": 3205,
    "eventbrite": 0,
-   "meetup": 2604,
+   "meetup": 2564,
    "even3": 0,
    "doity": 0,
-   "imprensa": 15,
+   "imprensa": 16,
    "busca_web": 0
   },
   "themes": {
@@ -197,11 +197,11 @@
    "id": "a4fec86569eb",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "São 5 aulas aos sábados de 18h às 20.Inteligência Artificial na Prática para Negócios.O mercado não vai esperar você estar pronto. Quem domina a IA hoje, lidera o amanhã.Você sente que o mundo está mudando rápido demais?",
    "geo_precision": "cidade",
    "lat": -22.883,
@@ -235,7 +235,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "A SEE - Sociedade Espirito Santense De Engenheiros com patrocínio da Mútua e apoio do CREA E CONFEA, convida os profissionais dos sistema para o Curso de Tecnologias da Construção Civil e Inteligência Artificial Aplicada à Engenharia, uma…",
    "geo_precision": "cidade",
    "lat": -20.2796,
@@ -265,11 +265,11 @@
    "id": "06f38fe330a3",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Quem você quer conquistar em 2027 — e como vai se organizar para chegar até essas pessoas?Entre atender, entregar e administrar, encontrar tempo para conquistar novos clientes pode acabar ficando para depois.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -299,11 +299,11 @@
    "id": "6b9ae765ed85",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "PROGRAMAÇÃO: DATA / HORÁRIO ATIVIDADE LOCAL 17.11 TER. 8h Palestra Empreendedorismo na Escola Estadual Iracema Rodrigues Machado-MG 18.11 QUA. 19h Palestra Empreendedorismo na Escola Estadual Iracema Rodrigues Machado-MG 19.11 QUI.",
    "geo_precision": "cidade",
    "lat": -21.6763,
@@ -337,7 +337,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Este curso é para quemCompreende que a Inteligência Artificial está moldando o amanhãQuer entender os fundamentos da IAQuer Impulsionar resultados reais com tecnologias emergentesO que você vai aprenderConceitos e tipos de IA com aplicação…",
    "geo_precision": "cidade",
    "lat": null,
@@ -371,7 +371,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O INAED convida você para o Encontro de Presidentes & Dirigentes FDC, que acontece em 11 de dezembro de 2026, sexta-feira, das 13h às 16h, no Vignoli, em São Luís.O encontro contará com a palestra “Aprendabilidade: Como criar novos…",
    "geo_precision": "cidade",
    "lat": -2.5295,
@@ -401,11 +401,11 @@
    "id": "cb658c6fed27",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "*VAGAS LIMITADAS. A PRÉ INSCRIÇÃO NÃO É GARANTIA DE VAGA*APÓS A PRÉ INSCRIÇÃO, O ALUNO DEVERÁ AGUARDAR A PUBLICAÇÃO DA LISTA COM OS CANDIDATOS APROVADOS E OS QUE FICARAM NA LISTA DE ESPERA, QUE SERÁ DISPONIBILIZADA NO LINK…",
    "geo_precision": "cidade",
    "lat": -25.4443,
@@ -435,11 +435,11 @@
    "id": "8c450e957d68",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "DOCE FUTURO UNIÃO | MONITORIA DE EXTENSÃO Em parceria com o Instituto Capim Santo e Açúcar União Estão abertas as inscrições para alunos de Gastronomia da Anhembi Morumbi atuarem como monitores no projeto Doce Futuro União, no campus Vila…",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -473,7 +473,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Jornada Empreendedora IPPE CapacitaçãoProjeto YES JUVENTUDE PROLONGADADesperte o melhor empreendedor que existe dentro de você!",
    "geo_precision": "cidade",
    "lat": -19.9227,
@@ -507,7 +507,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Jornada Empreendedora IPPE CapacitaçãoProjeto YES JUVENTUDE PROLONGADADesperte o melhor empreendedor que existe dentro de você!",
    "geo_precision": "cidade",
    "lat": -19.9227,
@@ -541,7 +541,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "A inteligência artificial já faz parte do nosso dia a dia. Entender suas possibilidades e seus limites é um passo importante para utilizá-la com autonomia, responsabilidade e senso crítico.O Parque Tecnológico de Santos, o Sebrae e a COJUV…",
    "geo_precision": "cidade",
    "lat": -23.961,
@@ -575,7 +575,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Imersão IA: da sua rotina à soluçãoConstrua a sua IA em 8h de Imersão, na prática. Sua rotina hoje, executada em 5, 6 ou 8 horas, pode ser executada em 10 minutos!Um método para criar soluções de IA.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -605,11 +605,11 @@
    "id": "9e819975ec3d",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Excel Intermediário em IA (20 horas)09/11/2026 – 13h30 às 17h3013/11/2026 – 13h30 às 17h3016/11/2026 – 13h30 às 17h3018/11/2026 – 13h30 às 17h3023/11/2026 – 13h30 às 17h30Excel Avançado (20 horas)25/11/2026 – 13h30 às 17h3027/11/2026 –…",
    "geo_precision": "cidade",
    "lat": -28.4715,
@@ -643,7 +643,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O FIND é mais do que um festival de inovação: é um guia prático para transformar ideias em oportunidades e oportunidades em resultados.",
    "geo_precision": "cidade",
    "lat": -22.4419,
@@ -677,7 +677,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -711,7 +711,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "HIC Investimentos e Solver Flow apresentam a Semana do Empreendedor ACIAS 2026Três noites de conteúdo, networking e reconhecimento para quem empreende em Conselheiro Lafaiete.",
    "geo_precision": "cidade",
    "lat": -20.6596,
@@ -745,7 +745,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -779,7 +779,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "BitDevs é uma comunidade para aqueles interessados em discutir e participar na pesquisa e desenvolvimento do Bitcoin e de protocolos relacionados. Apesar de as discussões serem técnicas, são abertas a interessados de todos os níveis.",
    "geo_precision": "cidade",
    "lat": -19.9227,
@@ -814,7 +814,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "ACELERA STARTUPEstratégia, inteligência artificial e vendas para quem decide o futuro da sua startup.No dia 25 de novembro, a Moliner Law abre as portas da sua sede para reunir fundadores, CEOs e líderes de startups de Uberlândia em uma…",
    "geo_precision": "cidade",
    "lat": -18.919,
@@ -848,7 +848,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "CFTV IP com Inteligência Artificial – Instalação e ConfiguraçãoCapacite-se para trabalhar com Inteligência Artificial (IA) e Inteligência de Vídeo (IV) aplicadas às câmeras IP!",
    "geo_precision": "cidade",
    "lat": -23.533,
@@ -882,7 +882,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "English version below.Junte-se à comunidade de IA de São Paulo para uma noite de aprendizado prático e novas conexões.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -916,7 +916,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Pensando nas comunidades de startups de todo Brasil, vamos tratar a importância dos ecossistemas de inovação que fomentam a conexão entre startups, comunidades, empresas, investidores e oportunidades; também iremos olhar um pouco do…",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -950,7 +950,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Comemoração aos 10 anos do Núcleo de Mulheres Empreendedoras da Aciscs.Um mês dedicado a Comemoração do empreendedorismo femino, conquistas e desafios.Homenagem ha 10 empreendedoras que fizeram e fazem historia em nossa cidade.Esperamos…",
    "geo_precision": "cidade",
    "lat": -23.6196,
@@ -984,7 +984,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Reserve a agenda para dia 25/11/26, quarta-feira a partir das 14h.Venha participar do último “Encontro para Empreendedores Utilità” comemorativo dos 30 anos da marca!",
    "geo_precision": "cidade",
    "lat": -22.911,
@@ -1018,7 +1018,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "HAPPY HOUR DE OPORTUNIDADES | WEB SUMMIT LISBOA Um encontro no formato happy hour para os empreendedores que participaram e para os que se inscreveram na missão paraibana ao Web Summit Lisboa. NÃO SERÁ MAIS UM EVENTO DE PALESTRA!",
    "geo_precision": "cidade",
    "lat": -7.1216,
@@ -1052,7 +1052,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Compre ingressos para Founders Talk #03 - LTEI Unifan em Feira de Santana dia 25/11. Confira os melhores eventos da Sympla!",
    "geo_precision": "cidade",
    "lat": -12.2579,
@@ -1086,7 +1086,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Organizado pela Innovation Business Media e promovido pelo Portal Cosmetic Innovation, o seminário é um evento gratuito e exclusivo para profissionais da indústria fabricante de produtos acabados de higiene pessoal, perfumaria e…",
    "geo_precision": "cidade",
    "lat": -30.0325,
@@ -1121,7 +1121,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Inteligência Artificial na Prática: EmpreendedorismoO Sicoob Credimepi convida você para uma palestra sobre como a inteligência artificial pode transformar o dia a dia e contribuir para o desenvolvimento dos negócios.O encontro apresentará…",
    "geo_precision": "cidade",
    "lat": -19.8094,
@@ -1155,7 +1155,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Sobre a formaçãoA Integra Campinas promoverá uma formação prática sobre o uso da Inteligência Artificial no cotidiano das Organizações da Sociedade Civil (OSCs).O encontro será conduzido pela Mais Impacto e terá como foco apresentar…",
    "geo_precision": "cidade",
    "lat": -22.906,
@@ -1189,7 +1189,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "💰 Microsoft AI Challenge · Desafio 01: AI Finance 📅 Quarta, 25/11 · online e gratuito Seja desafiado. Construa com IA. Conquiste seu badge.",
    "geo_precision": "cidade",
    "lat": null,
@@ -1223,7 +1223,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "OLA EDUCADOR(A)!!! A Inteligência Artificial está transformando a educação e ampliando as possibilidades de ensinar e aprender!Convidamos você para a palestra Inteligência Artificial na Educação, com Jony Lan, especialista em inovação e…",
    "geo_precision": "cidade",
    "lat": -14.423,
@@ -1257,7 +1257,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "A nova parceria da Fecomércio MG e do SINDVALE com Alexandre Calmon traz uma por meio de uma PALESTRA, acesso a estratégias que vão mudar o jeito como você utiliza a IA no seu negócio!Os empresários que participarem das palestras também…",
    "geo_precision": "cidade",
    "lat": -22.2344,
@@ -1287,11 +1287,11 @@
    "id": "073707595459",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "ATENÇÃO - ESTE CURSO SERÁ REALIZADO ONLINEAprenda a usar ferramentas de IA, criar prompts eficientes, automatizar tarefas e aumentar sua produtividade de forma estratégica e profissional.Informações do cursoInício: 18/11Duração: 2…",
    "geo_precision": "cidade",
    "lat": -24.9555,
@@ -1326,7 +1326,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Pitch Night + Connect Day SC|AngelsInovação aplicada. Negócios reais. Conexões que geram oportunidades.",
    "geo_precision": "cidade",
    "lat": -27.5973,
@@ -1360,7 +1360,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Décima sétima edição do Porto Alegre BitDev, no Senge (Av. Érico Veríssimo, 960 - Menino Deus). Agradecemos à [Vinteum](https://vinteum.org/) e à [GoBTC](https://gobtc.com.br/) pelo apoio na organização do meetup.",
    "geo_precision": "cidade",
    "lat": -30.0325,
@@ -1394,7 +1394,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "A faculdade te ensina a ser médico. Ninguém te ensina a ter um consultório.Você vai passar anos estudando para cuidar de pessoas.",
    "geo_precision": "cidade",
    "lat": -28.679,
@@ -1428,7 +1428,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "10ª REUNIÃO DO ECOSSISTEMA DE IA E CIBERSEGURANÇA DO RNAnfitrião: ASSEMBLEIA LEGISLATIVA DO RN - ALRNData: 26 de novembro - Quinta-feira*Local: Sede da ALRN - Auditório Cortez Pereira (Plenarinho) - Cidade Alta - Natal/RNHorário: Manhã…",
    "geo_precision": "cidade",
    "lat": -5.8054,
@@ -1462,7 +1462,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "2º Encontro da Rede Dr. EmpreendedorCiência, conexão e oportunidades para transformar o futuro.O 2º Encontro da Rede Dr.",
    "geo_precision": "cidade",
    "lat": -22.911,
@@ -1497,7 +1497,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "AI Executive Summit Curitiba 2026 - SITE OFICIAL: https://aiexecutivesummit.com/curitiba(apenas 100 participantes)O AI Executive Summit Curitiba será realizado em formato exclusivo para um grupo seleto de 100 executivos, líderes de…",
    "geo_precision": "cidade",
    "lat": -25.4296,
@@ -1531,7 +1531,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "AI EXPERIENCE DAY 2026Uma experiência prática sobre Inteligência Artificial, Segurança, Governança e InovaçãoA Inteligência Artificial já está transformando os negócios.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -1565,7 +1565,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Escalar IA envolve estratégia, infraestrutura, governança e decisões sobre investimento. E essas conversas se encontram no AI ao Cubo!",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -1600,7 +1600,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Are you working in artificial intelligence, data science, or machine learning? Whether you're a developer, researcher, startup founder, or aspiring tech enthusiast — **AIDataTech Connect** is your go-to **AI networking event online**…",
    "geo_precision": "cidade",
    "lat": null,
@@ -1634,7 +1634,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Ativação CASE 26 Santa Inês | Conectando o ecossistema de inovação do Vale do PindaréSobre a ConferênciaA Conferência Anual de Startups e Empreendedorismo é um evento realizado pela ABStartups (Associação Brasileira de Startups), que…",
    "geo_precision": "cidade",
    "lat": -3.6648,
@@ -1668,7 +1668,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "TREINAMENTO SOLUÇÕES DE IA PARA A ÁREA RURAL A Plugmais, em parceria com a Intelbras, convida você para um treinamento especial voltado às soluções de Inteligência Artificial aplicadas a ÁREA RURAL.",
    "geo_precision": "cidade",
    "lat": -15.8916,
@@ -1702,7 +1702,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "WORKSHOP BIOHACKINGSÃO PAULO, ZONA NORTEVAGAS LIMITADAS.Uma noite para ampliar conhecimentos, descobrir novas possibilidades e criar conexões que transformam!Em comemoração ao aniversário de 1 ano da Clínica Kavanah, convidamos você para…",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -1736,7 +1736,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "BOM DIA ASSOCIADO | BRANDING E EMPREENDEDORISMOO que faz uma empresa ser lembrada, reconhecida e escolhida?Em um mercado cada vez mais competitivo, ter um bom produto ou serviço já não é suficiente.",
    "geo_precision": "cidade",
    "lat": -30.0325,
@@ -1768,11 +1768,11 @@
    "id": "39dc54ff3e42",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "CASE26 é o epicentro das startups do Brasil: plataforma multi-eventos reunindo o ecossistema de inovação, empreendedorismo e investimento em 26 e 27 de novembro de 2026.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -1806,7 +1806,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "CASE 2026 | Conferência Anual de Startups e Empreendedorismo O CASE é um dos principais eventos de startups e inovação do Brasil.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -1840,7 +1840,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "A Inteligência Artificial veio para ficar. Mas como integrá-la ao ambiente de trabalho? Como aplicar essa nova tecnologia ao dia a dia dos profissionais da Administração?",
    "geo_precision": "cidade",
    "lat": -25.4296,
@@ -1875,7 +1875,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O CrittHour é um evento - meetup - de interação, networking em que acontece também treinamentos e mentorias, é organizado pelo Critt, Hub de Inovação e Empreendedorismo da UFJF.",
    "geo_precision": "cidade",
    "lat": -21.764,
@@ -1909,7 +1909,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Delas para Elas: um encontro para celebrar, conectar e inspirar mulheres!Em comemoração ao Dia do Empreendedorismo Feminino, a Casa do Empreendedor, em parceria com o Sebrae, convida você para uma noite especial de troca de experiências…",
    "geo_precision": "cidade",
    "lat": -26.2484,
@@ -1943,7 +1943,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Devvo Future TalksA advocacia do futuro: quem não será substituído pela IA?A Inteligência Artificial já é capaz de pesquisar, analisar documentos, revisar contratos e executar em minutos atividades que antes consumiam horas de…",
    "geo_precision": "cidade",
    "lat": -15.794,
@@ -1977,7 +1977,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "A Formação DiretorIA é um programa imersivo voltado para líderes que querem integrar a Inteligência Artificial como parte estratégica dos seus negócios.",
    "geo_precision": "cidade",
    "lat": -30.0325,
@@ -2012,7 +2012,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "EXPRESSO COM CIÊNCIA | UPF PARQUETelemedicina, inteligência artificial, proteção de dados e direito à saúdeCom Profa. Dra.",
    "geo_precision": "cidade",
    "lat": -28.2551,
@@ -2046,7 +2046,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -2080,7 +2080,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Entre o Algoritmo e a EmoçãoComo a IA está Transformando o Consumo, o Marketing e os NegóciosUma provocação sobre o futuro: estamos delegando demais à IA ou aprendendo a pensar melhor com ela?Na era da hiperautomação e da inteligência…",
    "geo_precision": "cidade",
    "lat": -3.1316,
@@ -2114,7 +2114,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Em um ambiente corporativo a Inteligência Artificial se tornou fonte de oportunidades e de desafios estratégicos e ainda há muita discussão sobre os melhores métodos e aplicações.",
    "geo_precision": "cidade",
    "lat": -30.0325,
@@ -2148,7 +2148,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Compre ingressos para IA NA ADVOCACIA: Entre a eficiência, a ética, a responsabilidade e a transparência em Cabo Frio dia 26/11. Confira os melhores eventos da Sympla!",
    "geo_precision": "cidade",
    "lat": -22.7378,
@@ -2182,7 +2182,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O calendário de aulas da Comunidade Casa Baanko funciona como uma programação contínua de capacitação e troca prática para empreendedores, profissionais autônomos e membros do ecossistema de impacto que são membros do coworking da Casa…",
    "geo_precision": "cidade",
    "lat": -19.9227,
@@ -2216,7 +2216,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Compre ingressos para Ideathon Agr-IA: Inteligência Articial para transformar territórios - Novembro em Parnaíba dia 26/11. Confira os melhores eventos da Sympla!",
    "geo_precision": "cidade",
    "lat": -2.9148,
@@ -2250,7 +2250,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Conectando o Presente ao FuturoAutomação de TI, Identidade Digital e Inteligência Artificial na transformação dos negóciosA tecnologia está transformando a forma como as empresas trabalham, se protegem e otimizam seus processos…",
    "geo_precision": "cidade",
    "lat": -30.0325,
@@ -2284,7 +2284,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "INOVA PRIMAVERASummit de Inovação e Desenvolvimento Data: 26 de novembro de 2026 (quinta-feira)Horário: 18hLocal: Tezla Hotel — Primavera do Leste/MTInscrição gratuita pelo SymplaSobre o eventoO Inova Primavera é um encontro voltado ao…",
    "geo_precision": "cidade",
    "lat": -15.5614,
@@ -2318,7 +2318,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Lançamento da Inteligência Artificial da PGE e Treinamento geralData: 26 de novembro de 2026Horário: 9h:30 às 12hPúblico-alvo: procuradoras e procuradores do Estado, integrantes da PCAF, analistas de direito e estagiárias e estagiários de…",
    "geo_precision": "cidade",
    "lat": -1.4506,
@@ -2386,7 +2386,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "⚙️ Microsoft AI Challenge · Desafio 02: AI Operations 📅 Quinta, 26/11 · online e gratuito Seja desafiado. Construa com IA. Conquiste seu badge.",
    "geo_precision": "cidade",
    "lat": null,
@@ -2420,7 +2420,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Convidamos você para uma palestra especial comWalter Longo sobre o impacto da inteligência artificialnos negócios e seu potencial para gerar novasoportunidades profissionais.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -2454,7 +2454,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Pitch & WineO Grupo Temático Mulheres ACATE convida você a fazer parte do próximo Pitch & Wine, um encontro exclusivo para empreendedoras, empresárias e lideranças que estão moldando o futuro da tecnologia.",
    "geo_precision": "cidade",
    "lat": -28.679,
@@ -2488,7 +2488,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Neste evento exclusivo e presencial, a Fortinet e a YOU IT vão mostrar como sua organização pode obter visibilidade total sobre o uso de IA no ambiente corporativo: identificar riscos, estabelecer controles e aproveitar os benefícios da…",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -2522,7 +2522,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Feira de Negócios CASE 26 · Stand para startups early stage - COTA EARLYO CASE é um dos principais encontros de startups, inovação e empreendedorismo do Brasil, realizado pela Associação Brasileira de Startups (ABStartups).",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -2557,7 +2557,7 @@
     "meetup",
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "TXP Tech Meetup – FortalezaJoin us for an evening of technology, networking and great conversations!Discover what we do, meet our team and learn more about working on international projects with colleagues around the world.What’s onThe…",
    "geo_precision": "cidade",
    "lat": -3.7932,
@@ -2591,7 +2591,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "UNINASSAU On Tech 2026Palestras, Feira de Sistemas e mesas-redondas25, 26 e 27 de novembro de 2026 · UNINASSAU Parnaíba – PIGARANTA SUA VAGAO evento é gratuito.",
    "geo_precision": "cidade",
    "lat": -2.9148,
@@ -2625,7 +2625,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Toda vez que você pede algo para uma IA, existe um mundo inteiro por trás da resposta: data centers que consomem energia em escala global, milhares de pessoas treinando e corrigindo sistemas, e decisões de poder que quase nunca aparecem na…",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -2660,7 +2660,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Investor Day tecnoPARQ Conectando startups e investidores para impulsionar inovação!O Investor Day tecnoPARQ é uma oportunidade única para empreendedores apresentarem suas soluções inovadoras a grandes fundos de investimento e potenciais…",
    "geo_precision": "cidade",
    "lat": -20.7539,
@@ -2694,7 +2694,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Veja a pauta em: https://bitdevs.bsb.br/ \\-\\-\\- Bem vindos ao Bitdevs em Brasília. Agradecemos a Vinteum pelo apoio na organização do meetup e fornecimento de pizzas.",
    "geo_precision": "cidade",
    "lat": -15.794,
@@ -2728,7 +2728,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "A Universidade Federal de Viçosa (UFV), em parceria com a PerfilGlobal, NVIDIA e Intel, apresenta:1º WORKSHOP RESEARCH HPC & IA – UFVComputação de Alto Desempenho e Inteligência Artificial para PesquisaUm encontro científico e acadêmico…",
    "geo_precision": "cidade",
    "lat": -20.7539,
@@ -2762,7 +2762,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Mulheres, conexões, conhecimento e oportunidades! No dia 27 de novembro de 2026, o Museu do Carvão será palco de uma noite especial dedicada ao fortalecimento do empreendedorismo feminino, à troca de experiências e à valorização das…",
    "geo_precision": "cidade",
    "lat": -30.0892,
@@ -2796,7 +2796,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Como os conhecimentos ancestrais podem dialogar com a ciência, a inovação e as novas tecnologias para construir futuros mais sustentáveis na Amazônia?O Amazônia Tech chega à sua terceira edição com o tema \"Tecnologias Sociais, Inteligência…",
    "geo_precision": "cidade",
    "lat": -1.4506,
@@ -2830,7 +2830,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O 3º Workshop de Empreendedorismo, promovido pelo Núcleo Jurídico da AMPE Metropolitana, é uma oportunidade para empresários, advogados e profissionais que desejam ampliar conhecimentos, fortalecer conexões e desenvolver negócios mais…",
    "geo_precision": "cidade",
    "lat": -27.5973,
@@ -2864,7 +2864,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "AGRO TECH TALKS – 16ª EDIÇÃOVem aí mais uma edição do Agro Tech Talks! Desta vez, receberemos Álvaro Medina de Aguiar Rangel, RTV da Syngenta Biológico, para a palestra “O Que Agrega: atitudes, perspectivas e o que aprendi errando.",
    "geo_precision": "cidade",
    "lat": -11.8577,
@@ -2899,7 +2899,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Apresentar à comunidade os resultados do programa Hackacity Guará 2026 por meio de uma competição de pitches entre as startups incubadas, com avaliação por banca e premiação.",
    "geo_precision": "cidade",
    "lat": -15.794,
@@ -2933,7 +2933,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "**Aprenda a ir muito além do \"vibe coding\" e leve suas aplicações direto para a produção!** Já aconteceu de você gerar um aplicativo inteiro usando IA com vários prompts, mas na hora de colocar em produção perceber que falta documentação…",
    "geo_precision": "cidade",
    "lat": -1.4363,
@@ -2967,7 +2967,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Tem uma ideia inovadora ou já identificou um desafio na área da saúde e bem-estar que poderia ser resolvido de um jeito diferente?O Startup Experience Health é a oportunidade de transformar ideias e problemas reais em soluções.",
    "geo_precision": "cidade",
    "lat": -19.6035,
@@ -2997,7 +2997,7 @@
    "id": "1202c1a8dbd1",
    "region": "Sudeste",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "imprensa"
    ],
@@ -3031,11 +3031,11 @@
    "id": "cb2f49ba5e7e",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "CURSO DE VÍDEO ARTE COM INTELIGÊNCIA ARTIFICIALExplore novas possibilidades de criação audiovisual!A inteligência artificial está transformando a maneira como criamos, produzimos e experimentamos imagens.",
    "geo_precision": "cidade",
    "lat": -22.9089,
@@ -3069,7 +3069,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "# **REGISTER OVER IN LUMA: link to follow soon** # **Follow our new Calendar in Luma: [luma.com/mug-brasilia](https://luma.com/mug-brasilia)** \\*\\*\\*\\*\\* Depois de explorar os fundamentos do MongoDB em nossos últimos encontros, chegou a…",
    "geo_precision": "cidade",
    "lat": -15.794,
@@ -3103,7 +3103,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Descrição do eventoESPIRAL DE NEGÓCIOS – NETWORKINGEvento de Networking com treinamento de Autoconhecimento para empreendedoresData: 28 de novembro de 2026Horário: 8:30 às 19:00Local: UNIALFA - Av. T-1, 363 - St.",
    "geo_precision": "cidade",
    "lat": -16.6809,
@@ -3137,7 +3137,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Transforme dados em informações, ganhe produtividade e amplie suas oportunidades profissionais!Você quer aprender Excel, aprimorar suas habilidades ou descobrir como a Inteligência Artificial pode facilitar seu trabalho no dia a dia?Neste…",
    "geo_precision": "cidade",
    "lat": -22.7368,
@@ -3171,7 +3171,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "A tecnologia está transformando a forma como as empresas se relacionam com seus clientes.",
    "geo_precision": "cidade",
    "lat": -12.9822,
@@ -3205,7 +3205,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "IA NO TRABALHO Palestra presencial e prática · Só 20 vagas Aprenda a usar inteligência artificial no seu negócio e no seu trabalho, a partir do dia seguinte. Sem termos técnicos e sem precisar entender de tecnologia.",
    "geo_precision": "cidade",
    "lat": -19.9227,
@@ -3239,7 +3239,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O Seminário Desafios Emergentes da Inteligência Artificial, promovido pelo Instituto de Pesquisa em Direito e Tecnologia do Recife, o IP.rec, chega em sua 4ª edição com uma programação completa que discute temas pertinentes a respeito do…",
    "geo_precision": "cidade",
    "lat": -8.0585,
@@ -3269,11 +3269,11 @@
    "id": "a465e1be62e6",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O Porto Digital, em parceria com a Secretaria de Estado de Ciência, Tecnologia e Inovação de Goiás (SECTI/GO) e com o apoio estratégico do Hub Goiás, torna público o edital do Ideathon TerritórIA, uma maratona de cocriação para desenvolver…",
    "geo_precision": "cidade",
    "lat": -16.6809,
@@ -3307,7 +3307,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "IMERSÃO FLUÊNCIA EM IA Um dia para deixar de apenas usar Inteligência Artificial. E começar a trabalhar com ela.Você já utiliza o ChatGPT ou outras ferramentas de Inteligência Artificial, mas sente que está explorando apenas uma pequena…",
    "geo_precision": "cidade",
    "lat": -19.9227,
@@ -3341,7 +3341,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Imersão de I.A. Para Negócios Data: 28 de Novembro de 2026Horário: 09h às 16hLocal: Edfício Essenciale Premier - Alto da Glória / Goiânia - GODescubra como aplicar Inteligência Artificial no dia a dia da sua empresa, aumentar sua…",
    "geo_precision": "cidade",
    "lat": -16.6809,
@@ -3375,7 +3375,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "​Seja muito bem-vindo(a) à nossa Feira Tecnológica da Fatec Ferraz de Vasconcelos! Preparamos um espaço super dinâmico e interativo para você conhecer de perto tudo o que a nossa faculdade pública e gratuita tem a oferecer.",
    "geo_precision": "cidade",
    "lat": -23.5411,
@@ -3409,7 +3409,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Você e a IA fazem a tarefa inteira a quatro mãos. Você acompanha o trabalho acontecendo, corrige no meio do caminho, e a autoria continua sua. Nessa imersão, você tem tempo de qualidade para aprender com a mão na massa.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -3443,7 +3443,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Raízes Fortes: Mulheres, Propósito e Empreendedorismo 2ª Edição da Roda de Conversa ERA – Empreendedores Raízes da Amazônia Mulheres que inspiram, conectam e transformam!",
    "geo_precision": "cidade",
    "lat": -1.4506,
@@ -3477,7 +3477,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Um dia inteiro, presencial, no Centro de Curitiba, para Product Owners e Product Managers usarem IA na prática no trabalho de produto.",
    "geo_precision": "cidade",
    "lat": -25.4296,
@@ -3511,7 +3511,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Entrada: 1kg de alimento não perecível",
    "geo_precision": "cidade",
    "lat": -12.9822,
@@ -3545,7 +3545,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Cultura, Educação e EmpreendedorismoRAÍZES & CONEXÕES – 1ª EDIÇÃOCultura, arte, ancestralidade e empreendedorismo!O Raízes & Conexões é um encontro dedicado à valorização da cultura afro-brasileira, da identidade nordestina, da arte e do…",
    "geo_precision": "cidade",
    "lat": -12.2579,
@@ -3579,7 +3579,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Seu filho ficou de recuperação ou tem prova final pela frente? Ainda dá tempo. Em uma aula de 3 horas, ele sai com o plano de estudo pronto e todo o material de revisão das matérias que vão cair, feito com IA a partir do conteúdo da…",
    "geo_precision": "cidade",
    "lat": -15.794,
@@ -3613,7 +3613,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Agenda of Webinar: Free Session: SCRUM MASTER INTERVIEW TIPS & Scrum Master Resume 👉🏼 How can i become an exceptional SM ❓ 👉🏼 How can i crack Scrum master interview ❓ 👉🏼 What is the career path of a scrum master ❓ 👉🏼 How much I can earn as…",
    "geo_precision": "cidade",
    "lat": null,
@@ -3681,7 +3681,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "INTELIGÊNCIA ARTIFICIAL DESCOMPLICADAFaça seu WhatsApp trabalhar por você!Aprenda a profissionalizar seu atendimento, automatizar tarefas e utilizar o novo Agente de IA nativo da Meta para ganhar tempo, organizar seus clientes e vender…",
    "geo_precision": "cidade",
    "lat": -22.911,
@@ -3715,7 +3715,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "IA em Produção com o JEV: decisões por 1/10 do custo Todo mundo já usou IA para conversar. Pouca gente sabe colocar IA para decidir. Triar um ticket, qualificar um lead, aprovar uma resposta de chatbot ou revisar uma cláusula.",
    "geo_precision": "cidade",
    "lat": -19.9227,
@@ -3749,7 +3749,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Seu negócio ainda não tem site? Em uma tarde, ele sai do papel e vai para o ar.No Workshop Meu.Primeiro.Site, você aprende a criar o site da sua empresa usando inteligência artificial, de forma prática e guiada, sem precisar saber…",
    "geo_precision": "cidade",
    "lat": -23.1888,
@@ -3783,7 +3783,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Evento PRESENCIAL e GRATUITO na FIAP Campus Avenida Paulista! *Grafana Weekend 2a edição: novidades em Observabilidade, DevOps, IA...* Você quer saber mais sobre **implementação de práticas de Observabilidade e Monitoramento** em…",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -3817,7 +3817,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "COMO GANHAR DINHEIRO E NÃO SER SUBSTITUÍDO PELA IA?A inteligência artificial está transformando o mercado de trabalho e criando novas oportunidades.",
    "geo_precision": "cidade",
    "lat": -23.708,
@@ -3851,7 +3851,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "A próxima revolução da mobilidade não está apenas nos veículos. Está na inteligência que movimenta toda uma nova economia.Estamos diante de uma mudança estrutural na forma como pessoas, empresas, produtos e serviços se conectam.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -3881,11 +3881,11 @@
    "id": "aa778b63d01c",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "AMAZON IA SUMMIT 2026INTELIGÊNCIA ARTIFICIAL APLICADA PARA VENDER MAIS E MELHORAR A OPERAÇÃO DA SUA EMPRESAÚLTIMO LOTE DISPONÍVEL.",
    "geo_precision": "cidade",
    "lat": -3.1316,
@@ -3954,7 +3954,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Curso de Inteligência Artificial do Zero — Turma da ManhãSobre o cursoQuer aprender a usar inteligência artificial, mas ainda não sabe por onde começar?",
    "geo_precision": "cidade",
    "lat": -30.0325,
@@ -3988,7 +3988,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Curso de Inteligência Artificial do Zero — Turma da ManhãSobre o cursoQuer aprender a usar inteligência artificial, mas ainda não sabe por onde começar?",
    "geo_precision": "cidade",
    "lat": -30.0325,
@@ -4090,7 +4090,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Estratégia para 2027: O Novo Cenário de Projetos, Reforma Tributária, Captação e IAPrepare sua operação cultural, social e criativa antes da virada do ano.No dia 30 de novembro, às 8h, realizaremos um encontro estratégico fechado —…",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -4124,7 +4124,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O Instituto Cruzeiro do Sul, em parceria com a Universidade Positivo e apoio da Fundação Araucária, convida estudantes, egressos, professores, pesquisadores, profissionais e comunidade externa para uma noite de palestras e discussões com…",
    "geo_precision": "cidade",
    "lat": -25.4296,
@@ -4192,7 +4192,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "SEMINÁRIO DE INTELIGÊNCIA ARTIFICIAL GENERATIVA APLICADA AO CONTROLE E À ADMINISTRAÇÃO PÚBLICA Local: Auditório Vivaldi, Tribunal de Contas do Estado de Minas GeraisData: 30/118h | Credenciamento – Café de boas vindas!9h00 – 9h30 |…",
    "geo_precision": "cidade",
    "lat": -19.9227,
@@ -4226,7 +4226,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Olá! Quero te fazer um convite especial para participar do próximo encontro do Movimento Elo Empreendedor – Workshop.Nesta edição, vamos conversar sobre “A Sutil Arte do Pitch que Converte”, um bate-papo prático sobre como comunicar valor…",
    "geo_precision": "cidade",
    "lat": -29.4686,
@@ -4328,7 +4328,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Join us for the fourth episode of Bob TV, the monthly digital event series hosted by Max Jesch, IBM Bob’s outbound product manager.",
    "lat": null,
    "lon": null
@@ -4361,7 +4361,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Diálogo Socrático | Bitcoin: O Primeiro Contato e Assuntos AtuaisNosso último encontro de 2026!Você já ouviu falar de Bitcoin, mas ainda tem dúvidas sobre como ele funciona, por que foi criado ou como começar a utilizá-lo?Ou já conhece o…",
    "geo_precision": "cidade",
    "lat": -19.9227,
@@ -4395,7 +4395,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "A IA só é útil quando os dados por trás dela também são. Nesta sessão, vamos usar Spark no Fabric para pegar dados brutos, limpar e transformar esses dados e criar uma base que uma solução de IA ou analytics possa realmente usar.",
    "lat": null,
    "lon": null
@@ -4428,7 +4428,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Estratégias digitais com a IA para aumentar seus resultadosWorkshop presencial | Safro DigitalA inteligência artificial já mudou a forma como as empresas se comunicam, vendem e se posicionam.",
    "geo_precision": "cidade",
    "lat": -12.1988,
@@ -4462,7 +4462,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Se a IA consegue gerar código, onde está o valor do engenheiro de software? Neste meetup, vamos responder essa pergunta com exemplos práticos e troca de experiências entre professores e profissionais, explorando o caminho entre gerar…",
    "geo_precision": "cidade",
    "lat": null,
@@ -4492,7 +4492,7 @@
    "id": "7d7548951b19",
    "region": "Sudeste",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -4531,7 +4531,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "**Founder Institute alumni have raised $2B+ and built some of the world's fastest-growing tech companies.** Join our **live Q&A** to get real insights on launching and scaling a startup, hear what the FI accelerator is really like, and…",
    "lat": null,
    "lon": null
@@ -4564,7 +4564,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Imersão em IA | Um workshop para facilitar seu dia a dia 1º de dezembro de 2026 (terça-feira), das 8h às 12hWorkshop presencial da Abrasel-MTJá pensou em fazer uma pergunta à sua planilha e descobrir onde você mais gastou no mês?",
    "geo_precision": "cidade",
    "lat": -15.5987,
@@ -4598,7 +4598,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Palestra de IA | Inteligência Artificial em Gestão e Marketing100% adaptada a você e ao seu negócio!A Inteligência Artificial já está transformando a maneira como trabalhamos,gerenciamos negócios e nos comunicamos com nossos clientes.",
    "geo_precision": "cidade",
    "lat": -22.505,
@@ -4634,7 +4634,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Onde o futuro das startups ganha palco O Demo Day Link é o principal evento do semestre da Link School of Business.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -4668,7 +4668,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Pare de só pedir respostas. Comece a criar soluções reais com IA.O Matriz Delta é um treinamento para quem já percebeu que usar IA não é sobre “fazer perguntas”, mas sobre pensar melhor.Aqui, você sai do uso reativo da Inteligência…",
    "geo_precision": "cidade",
    "lat": -26.919,
@@ -4702,7 +4702,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "MULHERES QUE INSPIRAM! | EMPREENDEDORISMO, GERAÇÃO DE RENDA E AUTONOMIA EM TODAS AS IDADES!Toda mulher tem potencial para transformar sua história, conquistar sua independência e realizar seus sonhos!O Sebrae convida você para um encontro…",
    "geo_precision": "cidade",
    "lat": -13.8604,
@@ -4736,7 +4736,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Conhecimento, conexões e novas possibilidades para transformar ideias em negócios!Você tem uma ideia, já empreende ou quer descobrir novos caminhos para gerar renda?O Potência PcD: Empreendedorismo e Geração de Renda é um encontro para…",
    "geo_precision": "cidade",
    "lat": -12.6998,
@@ -4770,7 +4770,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "IA na Vida Real 2026: descubra quem somos na era da inteligência artificialA inteligência artificial já faz parte da rotina de milhões de brasileiros.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -4804,7 +4804,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "UNIC INNOVATION DAY 2026Tecnologia, criatividade e inovação para transformar a gestão pública!O UNIC INNOVATION DAY é um evento acadêmico de inovação e tecnologia que reúne estudantes dos cursos de Engenharia, Ciência da Computação e…",
    "geo_precision": "cidade",
    "lat": -15.5987,
@@ -4872,45 +4872,11 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "AMAZON IA SUMMIT 2026INTELIGÊNCIA ARTIFICIAL APLICADA PARA VENDER MAIS E MELHORAR A OPERAÇÃO DA SUA EMPRESAÚLTIMO LOTE DISPONÍVEL.",
    "geo_precision": "cidade",
    "lat": -3.1316,
    "lon": -59.9825
-  },
-  {
-   "name": "Aprenda a Usar IA para Atrair Clientes e Vender Todos os Dias (Recife)",
-   "url": "https://www.sympla.com.br/evento/aprenda-a-usar-ia-para-atrair-clientes-e-vender-todos-os-dias-recife/3666188",
-   "source": "sympla",
-   "start_date": "2026-12-02",
-   "end_date": "2026-12-03",
-   "description": "Descubra como usar a IA para criar conteúdo, campanhas e estratégias que vendem todos os dias, mesmo sem se você não domina tecnologia.Você sente que o Instagram não traz os resultados que deveria?Talvez você:A verdade é: você não precisa ser expert em tecnologia.O que falta é aprender como usar a Inteligência Artificial de forma prática para vender mais.Imagine um mês inteiro de conteúdo para o Instagram pronto em minutosEssa é a nossa proposta!Nesse Curso Expresso você vai aprender, na prática, como usar as ferramentas que estão revolucionando o marketing digital, e aplicá-las no seu negócio",
-   "city": "Recife",
-   "state": "PE",
-   "venue": "Sebrae - Recife",
-   "format": "presencial",
-   "type": "curso",
-   "organizer": "Felipe Pereira",
-   "image": "https://images.sympla.com.br/6b06d718e53d0.png",
-   "price": "Pago (valor no site)",
-   "themes": [
-    "ia"
-   ],
-   "recurrence": "ocasional",
-   "typical_month": 12,
-   "date_confirmed": true,
-   "id": "dbdedbc30356",
-   "region": "Nordeste",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
-   "sources": [
-    "sympla"
-   ],
-   "is_new": true,
-   "summary": "Descubra como usar a IA para criar conteúdo, campanhas e estratégias que vendem todos os dias, mesmo sem se você não domina tecnologia.Você sente que o Instagram não traz os resultados que deveria?Talvez você:A verdade é: você não precisa…",
-   "geo_precision": "cidade",
-   "lat": -8.0585,
-   "lon": -34.8848
   },
   {
    "name": "Copia, só não faz igual: IA e o plágio na Universidade",
@@ -4974,7 +4940,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "CRIE SEU SITE COM IAAprenda, na prática, como transformar uma ideia em um site profissional usando Inteligência Artificial.A Inteligência Artificial mudou a forma de criar sites.Mas saber usar uma ferramenta de IA não significa…",
    "geo_precision": "cidade",
    "lat": -17.7921,
@@ -5008,7 +4974,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Não valem horas complementares. As vagas são muito limitadas, então se inscreva se tiver certeza de que comparecerá!Esta oficina tem como objetivo preparar pessoas empreendedoras para o processo seletivo da pré-incubadora e da incubadora…",
    "geo_precision": "cidade",
    "lat": -25.4296,
@@ -5042,7 +5008,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Semana Científica IBMR Movimenta 2026. O Projeto de Extensão EnGen AI democratiza o acesso ao conhecimento em Inteligência Artificial, formando jovens capacitados para atuar em um mercado cada vez mais tecnológico.",
    "geo_precision": "cidade",
    "lat": -22.911,
@@ -5110,7 +5076,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O Sindimaco e o Sindlav, em parceria com a Fecomércio MG e a Acomac, promovem duas palestras voltadas aos empresários do setor.Uma delas vai apresentar estratégias práticas para transformar a forma como a Inteligência Artificial pode ser…",
    "geo_precision": "cidade",
    "lat": -19.9227,
@@ -5132,7 +5098,8 @@
    "image": "https://images.sympla.com.br/6af62c9e221c0.png",
    "price": "Gratuito",
    "themes": [
-    "escolas_negocio"
+    "escolas_negocio",
+    "startups"
    ],
    "recurrence": "ocasional",
    "typical_month": 12,
@@ -5144,7 +5111,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O PIC Day é o evento de encerramento do PIC, o programa de formação de trainees da Liga de Empreendedorismo da FGV.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -5178,7 +5145,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Conhecimento, conexões e novas possibilidades para transformar ideias em negócios!Você tem uma ideia, já empreende ou quer descobrir novos caminhos para gerar renda?O Potência PcD: Empreendedorismo e Geração de Renda é um encontro para…",
    "geo_precision": "cidade",
    "lat": -12.8924,
@@ -5212,7 +5179,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Inovação. Conexão. Impacto.O Tech Valley 2026 chega para mais uma edição conectando pessoas, ideias e experiências que estão transformando negócios e territórios.No dia 02 de dezembro de 2026, o Centro de Inovação Norberto Frahm (CINF), em…",
    "geo_precision": "cidade",
    "lat": -27.2163,
@@ -5247,7 +5214,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Calling all developers, AI engineers, software architects, data scientists, DevOps professionals, and tech enthusiasts — **TechConnect** is your ultimate destination for career growth, project showcasing, and global peer networking in the…",
    "lat": null,
    "lon": null
@@ -5281,7 +5248,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Join us for a webinar with Brickken, an LFDT general member, on building Agentic Capital Markets. Tokenization has made financial assets programmable.",
    "lat": null,
    "lon": null
@@ -5344,11 +5311,11 @@
    "id": "8ca639798432",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "POWER MEETING JUIZ DE FORA 2026REFORMA TRIBUTÁRIA & INTELIGÊNCIA ARTIFICIALO futuro da contabilidade está em transformação.",
    "geo_precision": "cidade",
    "lat": -21.764,
@@ -5378,11 +5345,11 @@
    "id": "f30802fcaae7",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "DO CHAT AO AGENTE: A REVOLUÇÃO DA IA NÃO É DOS MAIS JOVENS. É DE QUEM TEM REPERTÓRIO.A Inteligência Artificial está transformando a maneira de fazer negócios.",
    "geo_precision": "cidade",
    "lat": -7.1216,
@@ -5448,15 +5415,49 @@
    "id": "d2764d245a28",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "BRDE Labs Summit 2026: O Encontro do Ecossistema de Inovação da Região SulO BRDE Labs Summit é uma iniciativa estratégica do Banco Regional de Desenvolvimento do Extremo Sul (BRDE) em correalização com a ACATE, criada para ser o ponto…",
    "geo_precision": "cidade",
    "lat": -27.5973,
    "lon": -48.5496
+  },
+  {
+   "name": "CISO e os CIBERATAQUES COM IA",
+   "url": "https://www.sympla.com.br/evento/ciso-e-os-ciberataques-com-ia/3673732",
+   "source": "sympla",
+   "start_date": "2026-12-03",
+   "end_date": "2026-12-04",
+   "description": "CISO e os CIBERATAQUES COM IAAtaques evoluem. Sua defesa acompanha?Dia: 03 de Dezembro (quinta - feira)Horário: 19:00 ás 21h00 Horário Local (Mato Grosso do Sul)Convite Aberto à Comunidade de TI e Cibersegurança SUCURI HACKER CLUB CONVIDA: A CARREIRA DO CISO NA ERA DOS CIBERATAQUES COM IAOs ciberataques evoluíram com a IA. As defesas do negócio precisam evoluir na mesma velocidade.A Inteligência Artificial está transformando o cenário da cibersegurança, ampliando a capacidade dos atacantes e exigindo novas competências de quem lidera a defesa das organizações.Mas, diante dessa transformação, c",
+   "city": "Campo Grande",
+   "state": "MS",
+   "venue": "LIVING LAB MS",
+   "format": "presencial",
+   "type": "evento",
+   "organizer": "DiretoriaSHC",
+   "image": "https://images.sympla.com.br/6b10619f3285e.png",
+   "price": "Gratuito",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "11904ab2afd4",
+   "region": "Centro-Oeste",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "CISO e os CIBERATAQUES COM IAAtaques evoluem. Sua defesa acompanha?Dia: 03 de Dezembro (quinta - feira)Horário: 19:00 ás 21h00 Horário Local (Mato Grosso do Sul)Convite Aberto à Comunidade de TI e Cibersegurança SUCURI HACKER CLUB CONVIDA…",
+   "geo_precision": "cidade",
+   "lat": -20.464,
+   "lon": -54.6163
   },
   {
    "name": "Como emular ameaças APTs e preparar seu blue team para identificá-las | ASG TECH",
@@ -5482,15 +5483,49 @@
    "id": "0f44415f8396",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Como emular ameaças APT e preparar seu Blue Team para identificá-lasNeste encontro exclusivo promovido pela ASG Tech, com apoio da Adistec, vamos apresentar, na prática, como grupos APT (Advanced Persistent Threats) operam, quais técnicas…",
    "geo_precision": "cidade",
    "lat": -30.0325,
    "lon": -51.2304
+  },
+  {
+   "name": "Conexão Empreendedora 2ª edição",
+   "url": "https://www.sympla.com.br/evento/conexao-empreendedora-2a-edicao/3643169",
+   "source": "sympla",
+   "start_date": "2026-12-03",
+   "end_date": "2026-12-04",
+   "description": "Uma noite de conhecimento, networking e reconhecimento para quem faz a economia de Cianorte acontecer. Depois de uma primeira edição que reuniu empresários, líderes e empreendedores da cidade, o Conexão Empreendedora volta maior, com uma palestra prática e conexões que podem virar negócios. Palestra: “Transforme seu varejo”, com Thiago Varejo Empresário e fundador de redes de varejo, Thiago vive o dia a dia de operações reais e já atendeu mais de mil empresas. Na palestra, ele mostra por que o segredo não é ser o mais barato, e sim o mais relevante para o seu cliente. Você vai ver como: sair d",
+   "city": "Cianorte",
+   "state": "PR",
+   "venue": "Av. Santa Catarina, 683",
+   "format": "presencial",
+   "type": "evento",
+   "organizer": "VALMIR FLÁVIO",
+   "image": "https://images.sympla.com.br/6aeb363d8503d.jpg",
+   "price": "R$ 25",
+   "themes": [
+    "startups"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "9aedfee4526e",
+   "region": "Sul",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "Uma noite de conhecimento, networking e reconhecimento para quem faz a economia de Cianorte acontecer.",
+   "geo_precision": "cidade",
+   "lat": -23.662,
+   "lon": -52.6104
   },
   {
    "name": "D2C: como escalar marcas no digital na era da inteligência artificial",
@@ -5516,11 +5551,11 @@
    "id": "28de73e71461",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "D2C: como escalar marcas no digital na era da inteligência artificial Como usar dados, automação e IA para conquistar, converter e fidelizar clientes em escala, sem depender de intermediários.Sobre o eventoVender direto ao consumidor…",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -5550,11 +5585,11 @@
    "id": "1ed4b7462774",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Você faz bem o que faz. Tem cliente, tem produto. Mas quando alguém pergunta, você ainda diz que é um projeto. O Felipe dizia também. Ele vinha da fotografia de moda, um mundo que não tem nada a ver com startup, e em 2019 fundou a MERUS.",
    "lat": null,
    "lon": null
@@ -5584,11 +5619,11 @@
    "id": "a55795a9b094",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O Demo Day PUCTEC Startups 2026 marca o encerramento de mais uma edição do programa de aceleração de startups da PUC Minas.O evento reunirá empreendedores, representantes da comunidade acadêmica, parceiros e profissionais do ecossistema de…",
    "geo_precision": "cidade",
    "lat": -19.9227,
@@ -5619,11 +5654,11 @@
    "id": "f21f3cc80428",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Uma oportunidade para conhecer soluções inovadoras, descobrir novos negócios e acompanhar de perto ideias que estão transformando realidades!O evento Do Storytelling ao Palco: Pitch Day & Negócios de Impacto será um encontro dedicado à…",
    "geo_precision": "cidade",
    "lat": -30.0325,
@@ -5653,11 +5688,11 @@
    "id": "14c9646f42b7",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "EMEP – Encontro Municipalista do Empreendedorismo ParaibanoO Ministério do Empreendedorismo escuta quem governa e quem empreende.",
    "geo_precision": "cidade",
    "lat": -7.1216,
@@ -5691,7 +5726,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Este curso tem como objetivo capacitar profissionais da área de segurança eletrônica a utilizar estrategicamente as inteligências de vídeo embarcadas nas câmeras IP Intelbras.Durante o treinamento, serão apresentadas as principais…",
    "geo_precision": "cidade",
    "lat": -15.794,
@@ -5721,11 +5756,11 @@
    "id": "d24e49a4cfcf",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "A inteligência artificial já mudou a dinâmica da cibersegurança. Enquanto atacantes usam IA generativa para escalar phishing, malware e novas formas de exploração, os times de defesa precisam automatizar detecção, threat hunting e resposta…",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -5755,11 +5790,11 @@
    "id": "a77716027ebe",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "# Fórum de Startups ABRH-RJ | Inovação, Conexão e FuturoA inovação está transformando a gestão, e acompanhar esse movimento é essencial para quem lidera!",
    "geo_precision": "cidade",
    "lat": -22.911,
@@ -5789,12 +5824,80 @@
    "id": "aeb153ad0be6",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": false,
+   "summary": "Granioter Meeting 2026 O Granioter Meeting é o encontro anual do Projeto Granioter, Hub Tecnológico de Materiais Avançados e Minerais Estratégicos, realizado no CDTN/CNEN.",
+   "geo_precision": "cidade",
+   "lat": -19.9227,
+   "lon": -43.9451
+  },
+  {
+   "name": "Gramado Summit",
+   "url": "https://forms.clickup.com/43221529/f/1970gt-93171/REZ42SUWDV9JXF2U96",
+   "source": "imprensa",
+   "start_date": "2026-12-03",
+   "end_date": "2026-12-03",
+   "description": "Sob o conceito “Made in Brasil”, conferência pretende conectar tecnologia, criatividade, cultura e negócios em sua edição comemorativa de 10 anos",
+   "city": null,
+   "state": "RS",
+   "venue": null,
+   "format": "presencial",
+   "type": "summit",
+   "organizer": null,
+   "image": null,
+   "price": null,
+   "themes": [
+    "startups"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": false,
+   "id": "88f6a102e571",
+   "region": "Sul",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sources": [
+    "imprensa"
+   ],
+   "is_new": true,
+   "summary": "Sob o conceito “Made in Brasil”, conferência pretende conectar tecnologia, criatividade, cultura e negócios em sua edição comemorativa de 10 anos",
+   "geo_precision": "estado",
+   "lat": -30.035,
+   "lon": -51.218
+  },
+  {
+   "name": "IA aplicada a vendas: da prospecção à automação com ChatGPT | Aula Comunidade Casa Baanko",
+   "url": "https://www.sympla.com.br/evento/ia-aplicada-a-vendas-da-prospeccao-a-automacao-com-chatgpt-aula-comunidade-casa-baanko/3673290",
+   "source": "sympla",
+   "start_date": "2026-12-03",
+   "end_date": "2026-12-03",
+   "description": "O calendário de aulas da Comunidade Casa Baanko funciona como uma programação contínua de capacitação e troca prática para empreendedores, profissionais autônomos e membros do ecossistema de impacto que são membros do coworking da Casa Baanko. Essa grade reúne encontros periódicos, palestras e dinâmicas voltadas ao desenvolvimento de habilidades essenciais para a sustentabilidade de negócios cobrindo áreas como gestão, inovação, estratégias comerciais e fortalecimento de redes de contato.Dentro desse cronograma, esta aula vai sair da teoria e colocar a inteligência artificial para trabalhar em",
+   "city": "Belo Horizonte",
+   "state": "MG",
+   "venue": "Casa Baanko BH",
+   "format": "presencial",
+   "type": "meetup",
+   "organizer": "Baanko",
+   "image": "https://images.sympla.com.br/5f282a0c6a2d9.png",
+   "price": "Pago (valor no site)",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "30233e439409",
+   "region": "Sudeste",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
    "is_new": true,
-   "summary": "Granioter Meeting 2026 O Granioter Meeting é o encontro anual do Projeto Granioter, Hub Tecnológico de Materiais Avançados e Minerais Estratégicos, realizado no CDTN/CNEN.",
+   "summary": "O calendário de aulas da Comunidade Casa Baanko funciona como uma programação contínua de capacitação e troca prática para empreendedores, profissionais autônomos e membros do ecossistema de impacto que são membros do coworking da Casa…",
    "geo_precision": "cidade",
    "lat": -19.9227,
    "lon": -43.9451
@@ -5823,11 +5926,11 @@
    "id": "7952d681d594",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "A Inteligência Artificial já está transformando a maneira como empresas fazem negócios, se comunicam com clientes e conduzem suas operações.",
    "geo_precision": "cidade",
    "lat": -26.919,
@@ -5857,11 +5960,11 @@
    "id": "217807b6f46c",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O que é o INSTED Lab IAUma noite para aprender fazendo: criar, testar e melhorar soluções com Inteligência Artificial.",
    "geo_precision": "cidade",
    "lat": -20.464,
@@ -5891,11 +5994,11 @@
    "id": "77b4d22a1ed1",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "A ISA Rio de Janeiro Section tem o prazer de anunciar a edição 2026 do ISA Tech Meeting, evento presencial que se consolidou como um dos mais emblemáticos da comunidade de automação no estado.",
    "geo_precision": "cidade",
    "lat": -22.911,
@@ -5925,7 +6028,7 @@
    "id": "9e51b760fb78",
    "region": "Norte",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -5959,11 +6062,11 @@
    "id": "24b0b9cb96ad",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O evento abordará as oportunidades oferecidas pela Lei do Bem e pela Lei de Informática para o incentivo à inovação, à pesquisa e ao desenvolvimento tecnológico no Brasil, com a participação de representantes do Ministério da Ciência…",
    "geo_precision": "cidade",
    "lat": -21.764,
@@ -6027,7 +6130,7 @@
    "id": "bd28e657ad98",
    "region": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
@@ -6060,11 +6163,11 @@
    "id": "cd977f6fdf27",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "PALESTRA GRATUITA | A NOVA ERA DA GESTÃO JURÍDICA COM IAA OABRJ – 1ª Subseção de Nova Iguaçu, por meio da Comissão Especial de Gestão Jurídica de Pequenos e Médios Escritórios, promove a palestra “A Nova Era da Gestão Jurídica com IA: do…",
    "geo_precision": "cidade",
    "lat": -22.6956,
@@ -6094,11 +6197,11 @@
    "id": "81e0d63fdaa8",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Eixo 8 · Financiamento da Transição | Como viabilizamos financeiramente essa transição?Apresentação das cinco soluções selecionadas pelo Edital de Chamamento do Pitch do I Fórum Norte de Economia Circular, com propostas que conectam…",
    "geo_precision": "cidade",
    "lat": -1.4506,
@@ -6132,7 +6235,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Compre ingressos para Potência PCD - Empreendedorismo e geração de renda | Santo Estêvão em Santo Estêvão dia 03/12. Confira os melhores eventos da Sympla!",
    "geo_precision": "cidade",
    "lat": -12.4329,
@@ -6147,7 +6250,7 @@
    "description": "Conhecimento, conexões e novas possibilidades para transformar ideias em negócios!Você tem uma ideia, já empreende ou quer descobrir novos caminhos para gerar renda?O Potência PcD: Empreendedorismo e Geração de Renda é um encontro para pessoas com deficiência que querem ampliar conhecimentos, conhecer experiências inspiradoras e encontrar novas possibilidades para empreender.Promovido pelo Programa Sebrae Plural, o evento valoriza o protagonismo, a autonomia financeira e a inclusão produtiva, conectando pessoas, ideias e oportunidades.Palestra principal com Breno Oliveira Breno Oliveira é empr",
    "city": "Salvador",
    "state": "BA",
-   "venue": "Agência Costa Azul / Térreo - Civil Tower, Torre Cirrus - Rua Arthur de Azevêdo Machado",
+   "venue": "SEBRAE Costa Azul - Civil Towers, Torre Cirrus - SALA INOVAÇÃO, no 19º andar",
    "format": "presencial",
    "type": "evento",
    "organizer": "Sebrae - UR 01",
@@ -6162,11 +6265,11 @@
    "id": "1dcd02ef5144",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Conhecimento, conexões e novas possibilidades para transformar ideias em negócios!Você tem uma ideia, já empreende ou quer descobrir novos caminhos para gerar renda?O Potência PcD: Empreendedorismo e Geração de Renda é um encontro para…",
    "geo_precision": "cidade",
    "lat": -12.9822,
@@ -6200,7 +6303,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Eixo 8 · Financiamento da Transição | Como viabilizamos financeiramente essa transição?Venha assistir às apresentações dos negócios finalistas do Programa de Mentoria para Negócios de Impacto do Fórum Norte de Economia Circular.",
    "geo_precision": "cidade",
    "lat": -1.4506,
@@ -6234,7 +6337,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "ATENÇÃO, VOCÊ EMPRESÁRIO É UM CONVIDADO ESPECIAL PARA ESSE EVENTO! Imagine transformar desconhecidos em clientes fiéis automaticamente, usando Inteligência Artificial no seu marketing — sem depender de agência, sem anúncios caros e sem…",
    "geo_precision": "cidade",
    "lat": -23.179,
@@ -6264,7 +6367,7 @@
    "id": "c2b8ab4d7237",
    "region": "Sudeste",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -6298,11 +6401,11 @@
    "id": "2311c6a3e481",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Onde? Sebrae Recife – Rua Tabaiares, 360 – Ilha do Retiro Quando? 03 de Dezembro, das 19h às 21h Com quem?",
    "geo_precision": "cidade",
    "lat": -8.0585,
@@ -6333,11 +6436,11 @@
    "id": "6cc0c5bb424f",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Meetup de capacitação e conexão no contexto de Plataformas de Hardware e Software Inteligente realizado pelo Centro de Competência EMBRAPII VIRTUS (VIRTUS-CC)O Conect.AI Startup é um ciclo de capacitações realizadas em todo o Brasil.",
    "geo_precision": "cidade",
    "lat": -5.8054,
@@ -6367,7 +6470,7 @@
    "id": "8a02242127ac",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -6401,11 +6504,11 @@
    "id": "a3576f3500ea",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Ferramentas de IA para o Cirurgião VascularCurso on-line e ao vivo | Promoção: SBACV – Sociedade Brasileira de Angiologia e de Cirurgia VascularA inteligência artificial já faz parte da rotina médica, e quem sabe usá-la bem ganha tempo…",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -6435,11 +6538,11 @@
    "id": "1cf8918bc6c3",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Ferramentas Práticas de IA para o Cirurgião Vascular Workshop promovido pela SBACV A inteligência artificial já faz parte da rotina médica, e quem souber usá-la bem ganha tempo, precisão e qualidade no trabalho.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -6469,11 +6572,11 @@
    "id": "fda9e8808385",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "**Important**: Register on the [event website](https://www.aicamp.ai/event/eventdetails/W2026120409) to receive the joining link. (rsvp on meetup will NOT receive anything).",
    "lat": null,
    "lon": null
@@ -6502,11 +6605,11 @@
    "id": "5d82dfe42e0c",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "PALESTRA - A IA RASCUNHA, VOCÊ ASSINA O Instituto de Engenharia do Paraná (IEP) e a Associação Brasileira dos Escritórios de Arquitetura (AsBEA) convidam para a palestra \"A IA rascunha, você assina: guia prático de agentes de IA para…",
    "geo_precision": "cidade",
    "lat": -25.4296,
@@ -6537,11 +6640,11 @@
    "id": "f73f07e77bef",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Prepare seu pitch, desafie-se e venha fazer parte de uma noite onde grandes ideias encontram grandes oportunidades. Serão até 3 minutos para cada startup mostrar seu potencial. E se passar do tempo?",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -6571,11 +6674,11 @@
    "id": "074542ea3656",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "3 minutos que podem mudar o rumo da sua empresa!Imagine ter apenas 180 segundos para mostrar ao mercado por que o seu negócio é único.",
    "geo_precision": "cidade",
    "lat": -28.2551,
@@ -6605,11 +6708,11 @@
    "id": "2f1e7577a940",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O **AWS Women User Group Goiânia** é uma das **comunidades apoiadores** desse evento. ***\"O maior encontro de líderes de comunidades de startups do Brasil.\"*** **O que é o Summit?** O Summit não é um Startup Weekend.",
    "geo_precision": "cidade",
    "lat": -16.6809,
@@ -6639,11 +6742,11 @@
    "id": "08252e7a91be",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Evento criado para estudantes e profissionais que buscam atualização, inovação, conexões estratégicas e crescimento profissional.Ao longo de um dia de imersão, reuniremos especialistas de diversas áreas da saúde e do campo digital para…",
    "geo_precision": "cidade",
    "lat": -12.6998,
@@ -6674,11 +6777,11 @@
    "id": "a27adee1aeaf",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Programa estadual de inovação amplia interiorização de tecnologia e prevê encontros, startups e eventos até dezembro em Salvador",
    "geo_precision": "cidade",
    "lat": -12.9822,
@@ -6708,11 +6811,11 @@
    "id": "b72c4994dbee",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Bahia Tech Experience 2026 Data: 05 a 07 de dezembro Local: Centro de Convenções de Salvador Prepare-se para viver a revolução da tecnologia e inovação no coração do Nordeste!",
    "geo_precision": "cidade",
    "lat": -12.9822,
@@ -6743,11 +6846,11 @@
    "id": "1146c117f22a",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O convite chegou? Então se prepara para decolar.A Conquer abriu as portas, e você é o nosso convidado especial.No dia 05 de Dezembro, abrimos as portas da nossa sede para o Conquer Open, um evento com workshops de Inteligência Artificial…",
    "geo_precision": "cidade",
    "lat": -25.4296,
@@ -6777,15 +6880,49 @@
    "id": "5ec4c97446d3",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Vivemos uma época em que empreender deixou de ser apenas sobre crescer financeiramente. Tornou-se também uma questão de equilíbrio, propósito e saúde emocional.Por trás de cada empresa existe uma história.",
    "geo_precision": "cidade",
    "lat": -27.5973,
    "lon": -48.5496
+  },
+  {
+   "name": "FIAP MBA | Future vision",
+   "url": "https://www.meetup.com/fiapmeetups/events/317672488/",
+   "source": "meetup",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-05",
+   "description": "VOCÊ NÃO PRECISA DE MAIS UMA REUNIÃO. PRECISA DE NOVAS IDEIAS. Que tal dedicar uma manhã para explorar novas ideias e ampliar sua visão sobre os desafios do mercado? No Open Day Business, você participa de uma experiência presencial com coordenadores dos MBAs FIAP e especialistas do mercado, em encontros que conectam conhecimento, prática e diferentes perspectivas profissionais. **CONHEÇA OS TEMAS DOS ENCONTROS:** **DA LIDERANÇA ANALÍTICA À IA** Como transformar dados em decisões estratégicas e repensar a liderança na era da inteligência artificial. **CONSTRUÇÃO DE EQUIPES DE ALTO DESEMPENHO**",
+   "city": "Sao Paulo",
+   "state": "SP",
+   "venue": null,
+   "format": "presencial",
+   "type": "curso",
+   "organizer": "FIAP",
+   "image": "/images/fallbacks/redesign/group-cover-4-square.webp",
+   "price": "Gratuito",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "8c13975a975e",
+   "region": "Sudeste",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sources": [
+    "meetup"
+   ],
+   "is_new": true,
+   "summary": "VOCÊ NÃO PRECISA DE MAIS UMA REUNIÃO. PRECISA DE NOVAS IDEIAS. Que tal dedicar uma manhã para explorar novas ideias e ampliar sua visão sobre os desafios do mercado?",
+   "geo_precision": "cidade",
+   "lat": -23.5507,
+   "lon": -46.6334
   },
   {
    "name": "IA 4Business : Pontos de Atenção x Desafios & Oportunidades.",
@@ -6811,11 +6948,11 @@
    "id": "760feaea10a7",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "IA 4Business _Pontos de Atenção.Desafios. Oportunidades.Uma experiência EZIG × EZIG.EVOLURE®IA não é só tecnologia.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -6845,11 +6982,11 @@
    "id": "2500a7915136",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "II COLOQUIUM MORE UP \"EDUCAÇÃO BILÍNGUE NA ERA DA INTELIGÊNCIA ARTIFICIAL: Inovação, Criatividade e Protagonismo Docente.\"“Quando a inteligência humana encontra a inteligência artificial, nasce uma nova forma de ensinar.” O II Colloquium…",
    "geo_precision": "cidade",
    "lat": -2.5295,
@@ -6879,7 +7016,7 @@
    "id": "2239b8fea6b5",
    "region": "Nordeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -6917,7 +7054,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O Ideathon é um evento presencial que acontecerá no dia 05 de Dezembro de 2026, das 8h00 às 17h00, com foco na cidade de Campinas, e tem a finalidade de promover cultura empreendedora, desenvolvendo neles a capacidade de ideação e…",
    "geo_precision": "cidade",
    "lat": -22.906,
@@ -6947,11 +7084,11 @@
    "id": "d01c0f6ecf5c",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Operação IA | Imersão em Londrina Execução, clareza e aplicação real de IA para empresários. Um dia inteiro, presencial, para empresários e líderes aplicarem Inteligência Artificial com critério e foco no próprio negócio.",
    "geo_precision": "cidade",
    "lat": -23.31,
@@ -6981,11 +7118,11 @@
    "id": "c9089970ea27",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Workshop prático voltado para profissionais da moda e criativos que desejam utilizar a inteligência artificial de forma profissional.",
    "geo_precision": "cidade",
    "lat": -26.919,
@@ -7015,7 +7152,7 @@
    "id": "36a877e8c2ca",
    "region": "Sul",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -7049,7 +7186,7 @@
    "id": "2a7cad61e3a0",
    "region": "Sul",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -7083,7 +7220,7 @@
    "id": "dd2e31c31f1e",
    "region": "Sul",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -7117,11 +7254,11 @@
    "id": "d3c6cc4acc31",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Compre ingressos para Potência PCD - Empreendedorismo e geração de renda | Cromossomos 21 - Feira de Santana em Feira de Santana dia 07/12. Confira os melhores eventos da Sympla!",
    "geo_precision": "cidade",
    "lat": -12.2579,
@@ -7151,11 +7288,11 @@
    "id": "60c3906b60ce",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Oportunidades de Fomento para Startups e EmpresasComo transformar ideias e projetos inovadores em oportunidades de captação de recursos?Neste encontro da 2ª edição do Startup Link, Marcos Alfred Brehm compartilhará conhecimentos…",
    "geo_precision": "cidade",
    "lat": -25.4296,
@@ -7185,11 +7322,11 @@
    "id": "0b899a23a4d6",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O Parque Tecnológico da Universidade Federal do Ceará realiza a VI Mostra de Startups & Spin-Offs Apoiadas pela UFC, um momento de celebração do empreendedorismo que se desenvolve no ambiente acadêmico.O evento reúne empreendedores(as)…",
    "geo_precision": "cidade",
    "lat": -3.7932,
@@ -7242,7 +7379,7 @@
    "format": "presencial",
    "type": "evento",
    "organizer": "Brain Group",
-   "image": "https://images.sympla.com.br/6b0f289a3f5bf.png",
+   "image": "https://images.sympla.com.br/6b101cafac15e.png",
    "price": "Gratuito",
    "themes": [
     "ia"
@@ -7253,7 +7390,7 @@
    "id": "94f63681fe78",
    "region": "Sudeste",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -7262,6 +7399,40 @@
    "geo_precision": "cidade",
    "lat": -20.2796,
    "lon": -40.315
+  },
+  {
+   "name": "CURSO DE CAPACITAÇÃO DA JOVEM ADVOCACIA: GESTÃO DE ESCRITÓRIO E EMPREENDEDORISMO",
+   "url": "https://www.sympla.com.br/evento/curso-de-capacitacao-da-jovem-advocacia-gestao-de-escritorio-e-empreendedorismo/3674613",
+   "source": "sympla",
+   "start_date": "2026-12-08",
+   "end_date": "2026-12-08",
+   "description": "Compre ingressos para CURSO DE CAPACITAÇÃO DA JOVEM ADVOCACIA: GESTÃO DE ESCRITÓRIO E EMPREENDEDORISMO em Codó dia 08/12. Confira os melhores eventos da Sympla!",
+   "city": "Codó",
+   "state": "MA",
+   "venue": "OAB CODÓ",
+   "format": "presencial",
+   "type": "curso",
+   "organizer": "OAB SECCIONAL DO MARANHÃO",
+   "image": "https://images.sympla.com.br/6b11808db3553.jpg",
+   "price": "Gratuito",
+   "themes": [
+    "startups"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "4a055220c281",
+   "region": "Nordeste",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "Compre ingressos para CURSO DE CAPACITAÇÃO DA JOVEM ADVOCACIA: GESTÃO DE ESCRITÓRIO E EMPREENDEDORISMO em Codó dia 08/12. Confira os melhores eventos da Sympla!",
+   "geo_precision": "cidade",
+   "lat": -4.4556,
+   "lon": -43.8924
   },
   {
    "name": "Everything you need to know about AI SRE: Cost down, and value up",
@@ -7291,7 +7462,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "AI coding has made an AI SRE something any team can build in a hackathon, while making incidents harder to understand. The hard part comes later, when the agent has to run in production, give repeatable answers and justify what it costs.",
    "lat": null,
    "lon": null
@@ -7320,11 +7491,11 @@
    "id": "2241dc048d31",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O projeto Fábrica de Programadores 2026 chega ao seu momento final com uma programação especial dedicada à criatividade, à tecnologia e ao potencial de transformação da educação.",
    "geo_precision": "cidade",
    "lat": -3.7932,
@@ -7355,11 +7526,11 @@
    "id": "e625c2a46c8a",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Raising money for an AI startup looks different in 2026. When anyone can build a product in weeks, investors want to know what makes yours worth backing.",
    "lat": null,
    "lon": null
@@ -7388,7 +7559,7 @@
    "id": "aed7b855c346",
    "region": "Sul",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -7422,11 +7593,11 @@
    "id": "e7004255a98f",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "IA que vendeIA no mundo dos negócios, especialmente no comercial.Venha ver, na prática, como uma empresa colocou a inteligência artificial para captar clientes, atender, qualificar e vender.",
    "geo_precision": "cidade",
    "lat": -23.2638,
@@ -7456,7 +7627,7 @@
    "id": "10e749ec31fa",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -7490,7 +7661,7 @@
    "id": "fb396dbbf008",
    "region": "Sudeste",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -7524,7 +7695,7 @@
    "id": "8177415ab670",
    "region": "Sudeste",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -7558,11 +7729,11 @@
    "id": "a43d33e5f5c4",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O AI Festival é uma experiência imersiva e prática, criada para mostrar como a IA pode ser usada no seu dia a dia, nos negócios e na vida real.A revolução já começou e você pode liderá-la.A inteligência artificial não é mais coisa do…",
    "geo_precision": "cidade",
    "lat": -18.919,
@@ -7592,11 +7763,11 @@
    "id": "2524133af11c",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "**Important**: Register on the [event website](https://www.aicamp.ai/event/eventdetails/W2026120910) to receive the joining link. (rsvp on meetup will NOT receive anything).",
    "lat": null,
    "lon": null
@@ -7626,7 +7797,7 @@
    "id": "9ad0ffb01f91",
    "region": "Sudeste",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -7660,15 +7831,50 @@
    "id": "c00bdec0c6a8",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Dealer Innovation Summit 2026Inovação, tecnologia e conexões para o futuro da distribuição automotiva.09 de dezembro de 2026 | São Paulo – SPA distribuição automotiva está mudando.",
    "geo_precision": "cidade",
    "lat": -23.5507,
    "lon": -46.6334
+  },
+  {
+   "name": "Demo Day do Fintech Factory Develop",
+   "url": "https://www.sympla.com.br/evento/demo-day-do-fintech-factory-develop/3673512",
+   "source": "sympla",
+   "start_date": "2026-12-09",
+   "end_date": "2026-12-09",
+   "description": "Participe do Demo Day do Fintech Factory – Develop!O Fintech Factory – Develop é um programa do Tecnopuc Capital Hub, vertical de inovação em finanças do Tecnopuc, em parceria com o Badesul. A iniciativa apoia fintechs e negócios inovadores do mercado financeiro que já possuem propostas estruturadas e estão prontos para avançar na validação de suas soluções.No Demo Day, você terá a oportunidade de acompanhar as apresentações de 10 negócios participantes do programa e ver de perto a evolução das soluções desenvolvidas ao longo dessa jornada.Participe desse momento de troca, conexões e reconheci",
+   "city": "Porto Alegre",
+   "state": "RS",
+   "venue": "Tecnopuc",
+   "format": "presencial",
+   "type": "demo_day",
+   "organizer": "Tecnopuc",
+   "image": "https://images.sympla.com.br/6b10282a82b84.jpg",
+   "price": "Gratuito",
+   "themes": [
+    "demo_day",
+    "fintech"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "d06bba97e9bd",
+   "region": "Sul",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "Participe do Demo Day do Fintech Factory – Develop!O Fintech Factory – Develop é um programa do Tecnopuc Capital Hub, vertical de inovação em finanças do Tecnopuc, em parceria com o Badesul.",
+   "geo_precision": "cidade",
+   "lat": -30.0325,
+   "lon": -51.2304
   },
   {
    "name": "Fintopics ABFintechs| Perspectivas do Mercado Financeiro para 2027",
@@ -7694,7 +7900,7 @@
    "id": "bff702b17db2",
    "region": "Sudeste",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -7728,11 +7934,11 @@
    "id": "cea49624de88",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "La IA llegado no solo para cambiar como programamos nuestras APIS, si no también como las exponemos en nuestro Gateway.",
    "lat": null,
    "lon": null
@@ -7761,11 +7967,11 @@
    "id": "abe808a3aec7",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Fórum de Empreendedorismo – Energia #DelasEmpreender no ramo da alimentação exige muito mais do que uma boa ideia.",
    "geo_precision": "cidade",
    "lat": -1.4506,
@@ -7795,11 +8001,11 @@
    "id": "7b9917fbbe88",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Grand finale da série \"IA Agêntica — com segurança e governança\", realizada no inovabra habitat.Você entendeu os fundamentos (Ep. 1), mapeou a arquitetura (Ep. 2) e definiu os guardrails (Ep. 3).",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -7829,11 +8035,11 @@
    "id": "fa24ce201317",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Seminário INOVA IA 2026 - Fomento ao desenvolvimento e ao uso de Inteligência ArtificialNos dias 9 e 10 de dezembro, o INOVA IA reúne, no Rio de Janeiro, empresas, governo e especialistas para debater investimentos, soluções e aplicações…",
    "geo_precision": "cidade",
    "lat": -22.911,
@@ -7863,11 +8069,11 @@
    "id": "70a37dc96fcb",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Microsoft AI Agents Hack: 3 novas datas em dezembro! aihack.com.br Em cada Hack, sua equipe constrói agentes de IA no Azure de ponta a ponta, do dado bruto à solução funcionando, em um único dia.",
    "lat": null,
    "lon": null
@@ -7896,7 +8102,7 @@
    "id": "d3a8b90c4bdc",
    "region": "Norte",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -7930,11 +8136,11 @@
    "id": "9221f98ae605",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Compre ingressos para Potência PCD - Empreendedorismo e Geração de Renda em Feira de Santana dia 09/12. Confira os melhores eventos da Sympla!",
    "geo_precision": "cidade",
    "lat": -12.2579,
@@ -7964,7 +8170,7 @@
    "id": "7a5ef7348542",
    "region": "Sul",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -7998,11 +8204,11 @@
    "id": "09bfe3a62caf",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "",
    "geo_precision": "cidade",
    "lat": -19.9227,
@@ -8033,7 +8239,7 @@
    "id": "089123f511a8",
    "region": "Sul",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -8067,7 +8273,7 @@
    "id": "b19448f6231b",
    "region": "Sul",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -8076,6 +8282,40 @@
    "geo_precision": "cidade",
    "lat": -29.9976,
    "lon": -51.3064
+  },
+  {
+   "name": "Aprenda a Usar IA para Atrair Clientes e Vender Todos os Dias (Recife)",
+   "url": "https://www.sympla.com.br/evento/aprenda-a-usar-ia-para-atrair-clientes-e-vender-todos-os-dias-recife/3674387",
+   "source": "sympla",
+   "start_date": "2026-12-10",
+   "end_date": "2026-12-11",
+   "description": "Descubra como usar a IA para criar conteúdo, campanhas e estratégias que vendem todos os dias, mesmo sem se você não domina tecnologia.Você sente que o Instagram não traz os resultados que deveria?Talvez você:A verdade é: você não precisa ser expert em tecnologia.O que falta é aprender como usar a Inteligência Artificial de forma prática para vender mais.Imagine um mês inteiro de conteúdo para o Instagram pronto em minutosEssa é a nossa proposta!Nesse Curso Expresso você vai aprender, na prática, como usar as ferramentas que estão revolucionando o marketing digital, e aplicá-las no seu negócio",
+   "city": "Recife",
+   "state": "PE",
+   "venue": "INSTITUTO PAIVA - RECIFE (PÓS-GRADUAÇÕES, CURSOS E FORMAÇÕES)",
+   "format": "presencial",
+   "type": "curso",
+   "organizer": "Felipe Pereira",
+   "image": "https://images.sympla.com.br/6b11561b5f316.png",
+   "price": "Pago (valor no site)",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "dbdedbc30356",
+   "region": "Nordeste",
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-03",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": false,
+   "summary": "Descubra como usar a IA para criar conteúdo, campanhas e estratégias que vendem todos os dias, mesmo sem se você não domina tecnologia.Você sente que o Instagram não traz os resultados que deveria?Talvez você:A verdade é: você não precisa…",
+   "geo_precision": "cidade",
+   "lat": -8.0585,
+   "lon": -34.8848
   },
   {
    "name": "Automação na era da Inteligência Artificial Industrial",
@@ -8101,11 +8341,11 @@
    "id": "7ac3314f5e0a",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Automação na era da Inteligência Artificial IndustrialO Capítulo Estudantil IEEE SMC UFPB, em parceria com o Laboratório de Automação e Instrumentação Inteligente (LAII) e o Programa de Pós-Graduação em Engenharia Elétrica (PPGEE) da UFPB…",
    "geo_precision": "cidade",
    "lat": -7.1216,
@@ -8135,11 +8375,11 @@
    "id": "d7f5c5d41c0f",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O real oscila, o cenário externo muda rápido, e quem tem todo o patrimônio em uma só moeda fica mais exposto.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -8169,11 +8409,11 @@
    "id": "b3bc67e36a6e",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "COMO PLANEJAR SEU 2027 COM IA Painel para Corretores | Inteligência Artificial e Liderança no Mercado ImobiliárioO mercado imobiliário está em constante transformação.",
    "geo_precision": "cidade",
    "lat": -21.178,
@@ -8204,11 +8444,11 @@
    "id": "52fad0d04dc2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Meetup de capacitação e conexão no contexto de Plataformas de Hardware e Software Inteligente realizado pelo Centro de Competência EMBRAPII VIRTUS (VIRTUS-CC)O Conect.AI Startup é um ciclo de capacitações realizadas em todo o Brasil.",
    "geo_precision": "cidade",
    "lat": -22.911,
@@ -8238,11 +8478,11 @@
    "id": "b8d9aefe5041",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "CONSULTÓRIO INTELIGENTEMais eficiência na gestão. Mais capacidade de atrair pacientes.",
    "geo_precision": "cidade",
    "lat": -20.2796,
@@ -8272,11 +8512,11 @@
    "id": "e9471e32f296",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Prompts para Copys: Copywriting e Inteligência ArtificialVocê já parou para pensar em como utilizar a Inteligência Artificial para criar textos mais persuasivos e focados em conversão?Neste workshop, Sofia Constance, jornalista e…",
    "geo_precision": "cidade",
    "lat": -3.7932,
@@ -8306,7 +8546,7 @@
    "id": "b6df3f320496",
    "region": null,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
@@ -8339,7 +8579,7 @@
    "id": "ebee3a100a27",
    "region": "Nordeste",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -8373,11 +8613,11 @@
    "id": "e110f31b002f",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "This event is being promoted by many groups. Our meetup group is participating by promoting this event. This event is organized by Albert's List. Our meetup group is collaborating by promoting this event. This is an online event.",
    "lat": null,
    "lon": null
@@ -8406,7 +8646,7 @@
    "id": "af2613cd8489",
    "region": "Nordeste",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -8440,11 +8680,11 @@
    "id": "179c96579c93",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "ThunderID ([https://github.com/thunder-id](https://github.com/thunder-id)) is an open source identity and access management project, hosted by LF Decentralized Trust as an incubation project.",
    "lat": null,
    "lon": null
@@ -8473,11 +8713,11 @@
    "id": "201ce7550073",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "LABORATÓRIO DE ADVOCACIA COM IA Da gestão à prática jurídica: conteúdo prático, demonstrações e ferramentas A Inteligência Artificial já está transformando a advocacia.",
    "geo_precision": "cidade",
    "lat": -22.9089,
@@ -8507,7 +8747,7 @@
    "id": "b686da72cc84",
    "region": "Sudeste",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -8542,7 +8782,7 @@
    "id": "609ae9dc605e",
    "region": "Sudeste",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
@@ -8576,11 +8816,11 @@
    "id": "c55f966fdf38",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "A nova parceria da Fecomércio MG e do SindIcomércio Governador Valadares com Alexandre Calmon traz uma por meio de uma PALESTRA, acesso a estratégias que vão mudar o jeito como você utiliza a IA no seu negócio!Os empresários que…",
    "geo_precision": "cidade",
    "lat": -18.8574,
@@ -8610,11 +8850,11 @@
    "id": "cf2f7444e4d1",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "BRASÍLIA 2026 | UMA NOITE. GRANDES NOMES. CONEXÕES QUE TRANSFORMAM O FUTURO. PRÊMIO É DO EMPREENDEDORISMO COM PROPÓSITO 2026 Mais do que uma premiação, uma experiência de reconhecimento, representatividade e conexão entre pessoas que fazem…",
    "geo_precision": "cidade",
    "lat": -15.794,
@@ -8644,11 +8884,11 @@
    "id": "dc0df39087a6",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "If your leads live in spreadsheets, your deals live in your inbox and every sale depends on you, your startup has a bottleneck: the founder.",
    "lat": null,
    "lon": null
@@ -8677,11 +8917,11 @@
    "id": "869e7d1ac8e0",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Venture Trailblazers is an exclusive event series that connects leading investors, founders, and ecosystem leaders from across the globe to discuss the latest trends in startups and venture capital.",
    "lat": null,
    "lon": null
@@ -8710,11 +8950,11 @@
    "id": "fbeb353c5e7f",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Onde? Rua Severino Linhares Pordeus, 93, HOUSECOWORK, OCEANIA Quando? 03 de Dezembro, das 19h às 22h Com quem?",
    "geo_precision": "cidade",
    "lat": -7.1216,
@@ -8744,11 +8984,11 @@
    "id": "8ec396353f85",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O DemoDay do Hackathon do Programa +Devs2Blu é o momento em que toda a maratona de inovação ganha palco.",
    "geo_precision": "cidade",
    "lat": -26.919,
@@ -8778,11 +9018,11 @@
    "id": "f5ef6b184cf3",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "",
    "geo_precision": "cidade",
    "lat": -19.9227,
@@ -8812,11 +9052,11 @@
    "id": "694ddd429e2e",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Operação IA | Imersão em Curitiba Execução, clareza e aplicação real de IA para empresários. Um dia inteiro, presencial, para empresários e líderes aplicarem Inteligência Artificial com critério, direção e foco no próprio negócio.",
    "geo_precision": "cidade",
    "lat": -25.4296,
@@ -8846,11 +9086,11 @@
    "id": "d8f882071530",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "TECH LAW EXPERIENCE 2026Encontro Imersivo de Tecnologia e Inovação JurídicaINSCRIÇÕES GRATUITAS · VAGAS LIMITADASPrezado(a) advogado(a),É com grande satisfação que convidamos você para o Tech Law Experience 2026, um dia inteiro dedicado à…",
    "geo_precision": "cidade",
    "lat": -20.5382,
@@ -8880,11 +9120,11 @@
    "id": "294e035f9bc5",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "CATEGORIAS DE INSCRIÇÃOVocê pode escolher entre três áreas conforme seu perfil:Sou da área Criativa: Sei criar artes, peças gráficas, apresentações, protótipos e interfaces.",
    "geo_precision": "cidade",
    "lat": -29.6861,
@@ -8949,11 +9189,11 @@
    "id": "03b8f797bc7a",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Como líderes de diferentes áreas estão aplicando inteligência artificial em suas operações?O Café com IA | Talk Tech reúne profissionais de posicionamento, finanças, processos, comunicação, transporte, logística e arquitetura de…",
    "geo_precision": "cidade",
    "lat": -23.1888,
@@ -8983,7 +9223,7 @@
    "id": "e47864d5a81f",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -9017,11 +9257,11 @@
    "id": "2b9252cca407",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Nova Lima em código: da ideia à aplicação com IAO DevFest Nova Lima 2026, organizado pelo GDG Nova Lima, é um encontro presencial para desenvolvedores com experiência que querem aprofundar a construção de aplicações com inteligência…",
    "geo_precision": "cidade",
    "lat": -19.9854,
@@ -9051,7 +9291,7 @@
    "id": "852706703409",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -9085,11 +9325,11 @@
    "id": "8ddd8f9d36b1",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "E se você pudesse usar a Inteligência Artificial para trabalhar melhor, automatizar tarefas e ganhar mais tempo para fazer seu negócio crescer?O Sebrae Bahia convida você para participar do GameLab – Agentes de IA e Produtividade, uma…",
    "geo_precision": "cidade",
    "lat": -12.9822,
@@ -9119,11 +9359,11 @@
    "id": "e58755a8e642",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O Ideathon é um evento presencial que acontecerá no dia 12 de dezembro de 2026, das 08h00 às 17h00, com foco na cidade de Osasco, e tem a finalidade de promover cultura empreendedora, desenvolvendo neles a capacidade de ideação e validação…",
    "geo_precision": "cidade",
    "lat": -23.533,
@@ -9153,11 +9393,11 @@
    "id": "336db71d03f4",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Heliópolis recebe evento gratuito que une empreendedorismo, tecnologia e inovação para jovens e empreendedoresIniciativa da Federação Paulista de Esportes & Fitness - FPEFIT em parceria com a CUFA – Central Única das Favelas, promoverá…",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -9187,11 +9427,11 @@
    "id": "d0fea8c4a7c9",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Você e a IA fazem a tarefa inteira a quatro mãos. Você acompanha o trabalho acontecendo, corrige no meio do caminho, e a autoria continua sua. Nessa imersão, você tem tempo de qualidade para aprender com a mão na massa.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -9221,7 +9461,7 @@
    "id": "d6049ba4f912",
    "region": "Sudeste",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -9255,11 +9495,11 @@
    "id": "dd7417f1a22c",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Brasil Startups Summit 2026 · A nova arquitetura da economia. Inteligência artificial, capital e novos modelos de negócio que estão redesenhando mercados, empresas e o próprio Estado.",
    "geo_precision": "cidade",
    "lat": -15.794,
@@ -9289,11 +9529,11 @@
    "id": "36e9ba50fb33",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Conheça o Intelbras Defense IA Lite, software profissional que permite centralizar o gerenciamento de diferentes soluções de segurança eletrônica Intelbras.",
    "geo_precision": "cidade",
    "lat": -16.6809,
@@ -9323,7 +9563,7 @@
    "id": "a41fc93a85bf",
    "region": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
@@ -9356,11 +9596,11 @@
    "id": "8b3ae330fc3a",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Parintins se prepara para uma virada de chave na inovação com o 1º Meetup Ilha Tech e oportunidades.Evento será realizado no dia 24 de novembro, reunindo empreendedores, lideranças e representantes da sociedade para discutir o futuro da…",
    "geo_precision": "cidade",
    "lat": -2.6345,
@@ -9390,11 +9630,11 @@
    "id": "00abad925799",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O AI Festival é uma experiência imersiva e prática, criada para mostrar como a IA pode ser usada no seu dia a dia, nos negócios e na vida real.A revolução já começou e você pode liderá-la.A inteligência artificial não é mais coisa do…",
    "geo_precision": "cidade",
    "lat": -25.4296,
@@ -9424,7 +9664,7 @@
    "id": "f1c0bb920f34",
    "region": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
@@ -9457,7 +9697,7 @@
    "id": "1a97acc65ebf",
    "region": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
@@ -9490,11 +9730,11 @@
    "id": "0602a7dd539e",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Nosso palestrante de hoje é David Arty. Ele é Product Designer, formado em Design Gráfico e pós-graduado em UX Design.",
    "lat": null,
    "lon": null
@@ -9523,7 +9763,7 @@
    "id": "a25e8b9a1039",
    "region": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
@@ -9531,6 +9771,40 @@
    "summary": "This event is being promoted by many groups. Our meetup group is participating by promoting this event. This event is organized by Albert's List. Our meetup group is collaborating by promoting this event. This is an online event.",
    "lat": null,
    "lon": null
+  },
+  {
+   "name": "Imersão IA para Negócios",
+   "url": "https://www.sympla.com.br/evento/imersao-ia-para-negocios/3673697",
+   "source": "sympla",
+   "start_date": "2026-12-15",
+   "end_date": "2026-12-16",
+   "description": "Dois dias presenciais e práticos com Tiago Leal para empresários que querem reduzir custos, automatizar tarefas e começar 2027 à frente da concorrência.Dia 1: Assistentes de IA. Dia 2: Agentes autônomos. Das 8h às 18h nos dois dias. Notebook obrigatório: são dois dias de prática.Você vai aprender a criar assistentes de IA para ajudar você e a sua equipe no dia a dia da empresa, e agentes autônomos que executam tarefas da operação por você. Você sai com os primeiros assistentes configurados e o seu primeiro agente criado.Você também vai conhecer ferramentas e sistemas com IA usados na prática, ",
+   "city": "Salvador",
+   "state": "BA",
+   "venue": "Boulevard Side Empresarial",
+   "format": "presencial",
+   "type": "imersao",
+   "organizer": "LEDUC EDUCACAO E TREINAMENTO LTDA",
+   "image": "https://images.sympla.com.br/6b107b480c800.jpg",
+   "price": "Pago (valor no site)",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "31ac935359fe",
+   "region": "Nordeste",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "Dois dias presenciais e práticos com Tiago Leal para empresários que querem reduzir custos, automatizar tarefas e começar 2027 à frente da concorrência.Dia 1: Assistentes de IA. Dia 2: Agentes autônomos. Das 8h às 18h nos dois dias.",
+   "geo_precision": "cidade",
+   "lat": -12.9822,
+   "lon": -38.4813
   },
   {
    "name": "Momento Gerencial Especial - Living Hub | Conteúdo que Conecta: Redes Sociais e IA na Prática",
@@ -9556,7 +9830,7 @@
    "id": "f18fc91b4a26",
    "region": "Sudeste",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -9590,15 +9864,49 @@
    "id": "5cfab406157d",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Ementa resumida: Serão discutidos aspectos essenciais da estrutura societária, incluindo a organização da relação entre sócios, os principais pontos de atenção na definição de participações e responsabilidades, a proteção de dados pessoais…",
    "geo_precision": "cidade",
    "lat": -21.764,
    "lon": -43.35
+  },
+  {
+   "name": "Meu chatzinho: o que (ou quem) é a IA para uma criança?",
+   "url": "https://www.sympla.com.br/evento/meu-chatzinho-o-que-ou-quem-e-a-ia-para-uma-crianca/3673561",
+   "source": "sympla",
+   "start_date": "2026-12-16",
+   "end_date": "2026-12-16",
+   "description": "O que uma criança quer dizer quando chama uma inteligência artificial de “meu chatzinho”? Como ela compreende essa tecnologia e que sentidos constrói para sua relação com ela?A Casa Fundamental abre ao público sua formação de professores, em parceria com o Clube Cutia, com a primeira apresentação, no Brasil, de pesquisa sobre como as crianças compreendem a IA. O corpus da pesquisa foi produzido na Casa Fundamental.A investigação parte de textos produzidos por crianças entre 8 e 11 anos e propõe uma discussão ontológica e pedagógica a partir da análise semiótica social multimodal dessas produçõ",
+   "city": "Belo Horizonte",
+   "state": "MG",
+   "venue": "Casa Fundamental - Educação Infantil e Fundamental",
+   "format": "presencial",
+   "type": "evento",
+   "organizer": "Casa Fundamental",
+   "image": "https://images.sympla.com.br/6b102ee77d899.jpg",
+   "price": "Gratuito",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "72acedbfd109",
+   "region": "Sudeste",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "O que uma criança quer dizer quando chama uma inteligência artificial de “meu chatzinho”?",
+   "geo_precision": "cidade",
+   "lat": -19.9227,
+   "lon": -43.9451
   },
   {
    "name": "Novidades do Microsoft Ignite 2026: A Era dos Agentes de IA",
@@ -9624,7 +9932,7 @@
    "id": "eb70462a2d1e",
    "region": null,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
@@ -9657,14 +9965,48 @@
    "id": "bc4e62859967",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "​**JOINING LINK: [https://streamyard.com/watch/PStkgu9KY5h9](https://streamyard.com/watch/PStkgu9KY5h9?utm_source=luma)** **What happens when a caller starts with a real voice, and switches to a synthetic one halfway through the…",
    "lat": null,
    "lon": null
+  },
+  {
+   "name": "3º Adapt Labs - Redimensionamento de Quadro com IA",
+   "url": "https://www.sympla.com.br/evento/3o-adapt-labs-redimensionamento-de-quadro-com-ia/3673325",
+   "source": "sympla",
+   "start_date": "2026-12-17",
+   "end_date": "2026-12-18",
+   "description": "Prepare-se para a oficina sobre Redimensionamento de Quadro com IA do terceiro Adapt Labs, realizado pela Adapt Inovação!Neste encontro exclusivo, o tema será \"Redimensionamento de Quadro com IA\" sendo ministrado por Daniel Araújo, CEO da Adapt Inovação e Marcel Heset, Consultor de Inovação e IA da Adapt Inovação.Para garantir uma experiência transformadora, as vagas são limitadas! Garanta sua inscrição e prepare-se para uma imersão mão na massa e com muitas ferramentas de IA para ajudar na construção de um dimensionamento de quadro voltado para resultados, além do desenvolvimento de análises ",
+   "city": "Fortaleza",
+   "state": "CE",
+   "venue": "Digital College Fortaleza - Aldeota",
+   "format": "presencial",
+   "type": "evento",
+   "organizer": "Adapt Inovação",
+   "image": "https://images.sympla.com.br/6b10239e8947a.png",
+   "price": "Pago (valor no site)",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "286721c82295",
+   "region": "Nordeste",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "Prepare-se para a oficina sobre Redimensionamento de Quadro com IA do terceiro Adapt Labs, realizado pela Adapt Inovação!Neste encontro exclusivo, o tema será \"Redimensionamento de Quadro com IA\" sendo ministrado por Daniel Araújo, CEO da…",
+   "geo_precision": "cidade",
+   "lat": -3.7932,
+   "lon": -38.528
   },
   {
    "name": "Encontro de IA empresarial em dezembro",
@@ -9690,7 +10032,7 @@
    "id": "3c270a4d958e",
    "region": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
@@ -9723,11 +10065,11 @@
    "id": "ff90ab98bffa",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "[The agent brings the intelligence. Oracle Integration brings the enterprise.](https://go.oracle.com/LP=155574?elqCampaignId=687101) Agentic AI requires more than powerful models.",
    "lat": null,
    "lon": null
@@ -9756,15 +10098,49 @@
    "id": "cd4c84065c55",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "PRÊMIO EMPREENDEDOR E INOVADOR DA EDUCAÇÃO FÍSICA 2026Dê visibilidade ao seu trabalho, conquiste o reconhecimento que sua trajetória merece e amplie suas oportunidades profissionais.",
    "geo_precision": "cidade",
    "lat": -23.5507,
    "lon": -46.6334
+  },
+  {
+   "name": "Café com Empreendedoras Belo Horizonte (MG) - RME",
+   "url": "https://www.sympla.com.br/evento/cafe-com-empreendedoras-belo-horizonte-mg-rme/3673348",
+   "source": "sympla",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-19",
+   "description": "Café com Empreendedoras RME em Belo Horizonte (MG)2027 COMEÇA AGORA!Conexões, prioridades e próximos passos.Encontro de encerramento do ano da RME BHO que você quer priorizar na sua vida e no seu negócio em 2027?A Rede Mulher Empreendedora em Belo Horizonte (RME BH) convida você para um encontro de encerramento do ano. Vamos celebrar as conquistas de 2026, trocar experiências com outras empreendedoras e reservar um tempo para planejar o próximo ciclo.Na roda de conversa Prioridades para 2027, você vai refletir sobre o que merece mais atenção na sua vida e no seu negócio, escolher uma prioridad",
+   "city": "Belo Horizonte",
+   "state": "MG",
+   "venue": "Casa CriaAtiva BH",
+   "format": "presencial",
+   "type": "networking",
+   "organizer": "Rede Mulher Empreendedora",
+   "image": "https://images.sympla.com.br/5f282a0c6a2d9.png",
+   "price": "Pago (valor no site)",
+   "themes": [
+    "startups"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "5a6f4b7680ba",
+   "region": "Sudeste",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "Café com Empreendedoras RME em Belo Horizonte (MG)2027 COMEÇA AGORA!Conexões, prioridades e próximos passos.Encontro de encerramento do ano da RME BHO que você quer priorizar na sua vida e no seu negócio em 2027?A Rede Mulher Empreendedora…",
+   "geo_precision": "cidade",
+   "lat": -19.9227,
+   "lon": -43.9451
   },
   {
    "name": "Construye tu forma de trabajar con Copilot: integra la IA en tu día a día",
@@ -9790,7 +10166,7 @@
    "id": "d9bf6ece0032",
    "region": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "meetup"
    ],
@@ -9823,7 +10199,7 @@
    "id": "f5971b549a88",
    "region": "Sudeste",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -9857,11 +10233,11 @@
    "id": "8515e98b3783",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Curso Extensão: Inteligência Artificial Generativa com RAG, Fine Tuning e Agentes de IA Generativa AVANÇADA.Este curso tem como objetivo..: Conteúdo Programático: O curso abrange temas como LLM, RAG, Fine Tuning, Sistemas Multiagentes…",
    "geo_precision": "cidade",
    "lat": -7.1216,
@@ -9891,11 +10267,11 @@
    "id": "28d19f6b5840",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Digital Camp | Desenvolvedor de Produto com IATransforme um problema real em um produto digital publicado na web Toda ideia de produto começa com uma pergunta: que problema vale a pena resolver?",
    "geo_precision": "cidade",
    "lat": -3.7932,
@@ -9925,11 +10301,11 @@
    "id": "991c63500384",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Treinamento com sessões de 04 horas on-line/ao vivo com nossos consultores certificados internacionalmente com Black Belt pela EXIN/LSS Academy.A metodologia Modelo Híbrido – Lean Six Sigma + Agile + Design Thinking + AI é uma abordagem…",
    "lat": null,
    "lon": null
@@ -9958,7 +10334,7 @@
    "id": "9cae5c570f0d",
    "region": "Sudeste",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -9992,11 +10368,11 @@
    "id": "5c9d0bbff364",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "“Esta sinergia vai melhorar a Comunicação, o Engajamento e os Resultados Chave de Sua Equipe.”-------------------------------Presencial em Brasilia!",
    "geo_precision": "cidade",
    "lat": -15.794,
@@ -10026,11 +10402,11 @@
    "id": "ab423a090c9a",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Workshop de Inteligência Artificial & Sucessão Rural O futuro do agro começa com você!Você já imaginou como a Inteligência Artificial pode transformar a rotina de uma propriedade rural?O AgriHub, em parceria com o Sindicato Rural de…",
    "geo_precision": "cidade",
    "lat": -11.5057,
@@ -10060,11 +10436,11 @@
    "id": "3e306863d457",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Implantação de IA na PráticaImersão presencial para donos, CEOs e líderes. 1ª turma. Vamos juntos construir o plano de 90 dias para implantar IA na sua empresa.",
    "geo_precision": "cidade",
    "lat": -19.9227,
@@ -10094,11 +10470,11 @@
    "id": "b049c79cf11d",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O LUFARI Summit, Pulso do Empreendedor é uma experiência empresarial criada para reunir empresários, líderes e profissionais que estão construindo, transformando e fazendo negócios acontecerem todos os dias.Com o conceito “Do PROCESSO ao…",
    "geo_precision": "cidade",
    "lat": -22.911,
@@ -10128,7 +10504,7 @@
    "id": "b8cef047e659",
    "region": "Nordeste",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -10162,7 +10538,7 @@
    "id": "32e0ea992ad0",
    "region": "Sudeste",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -10196,11 +10572,11 @@
    "id": "27e9331094f4",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Imersão IA para Negócios: da oportunidade à aplicaçãoIA além do discurso. Descubra onde ela pode gerar valor para o seu negócio.A inteligência artificial já faz parte das conversas sobre o futuro das empresas.",
    "geo_precision": "cidade",
    "lat": -3.7932,
@@ -10230,7 +10606,7 @@
    "id": "6224b32fc6c7",
    "region": "Sudeste",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -10264,7 +10640,7 @@
    "id": "62ab3f2864fe",
    "region": "Sudeste",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -10298,7 +10674,7 @@
    "id": "116841b290cf",
    "region": "Sul",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -10307,6 +10683,40 @@
    "geo_precision": "cidade",
    "lat": -27.2312,
    "lon": -52.0231
+  },
+  {
+   "name": "DiretorIA - Formação em IA para Diretores e Gestores | Presencial | Porto Alegre-RS",
+   "url": "https://www.sympla.com.br/evento/diretoria-formacao-em-ia-para-diretores-e-gestores-presencial-porto-alegre-rs/3673900",
+   "source": "sympla",
+   "start_date": "2027-01-26",
+   "end_date": "2027-01-26",
+   "description": "A Formação DiretorIA é um programa imersivo voltado para líderes que querem integrar a Inteligência Artificial como parte estratégica dos seus negócios. A jornada capacita executivos a usar IA para tomar decisões mais assertivas, explorar soluções inovadoras em análise de dados e gerar resultados concretos.Você vai aprender como a inteligência artificial está transformando modelos de negócio e como aplicar essa tecnologia de forma estratégica na tomada de decisão. O programa apresenta ferramentas e conceitos que ajudam líderes a interpretar dados com mais profundidade, identificar oportunidade",
+   "city": "Porto Alegre",
+   "state": "RS",
+   "venue": "Escola do Share",
+   "format": "presencial",
+   "type": "curso",
+   "organizer": "Share o/",
+   "image": "https://images.sympla.com.br/6ad67fc8ed446.png",
+   "price": "Pago (valor no site)",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 1,
+   "date_confirmed": true,
+   "id": "3d3596118f31",
+   "region": "Sul",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "A Formação DiretorIA é um programa imersivo voltado para líderes que querem integrar a Inteligência Artificial como parte estratégica dos seus negócios.",
+   "geo_precision": "cidade",
+   "lat": -30.0325,
+   "lon": -51.2304
   },
   {
    "name": "DPOday 2027: Governança de Dados na Era dos Agentes de IA",
@@ -10332,11 +10742,11 @@
    "id": "3a34125b7032",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Prepare-se para a edição mais ambiciosa do maior evento de proteção de dados do Brasil!O DPOday 2027 chega no dia 28 de janeiro de 2027, no Cubo Itaú, em São Paulo, reunindo em um único dia tudo o que há de mais relevante no universo da…",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -10366,11 +10776,11 @@
    "id": "43bf5305917f",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "“Esta sinergia vai melhorar a Comunicação, o Engajamento e os Resultados Chave de Sua Equipe.”---------------------------------------Presencial no Rio de Janeiro - 28/1 8h30 às 17h30Para melhorar qualidade e aproveitamento,trabalhamos com…",
    "geo_precision": "cidade",
    "lat": -22.911,
@@ -10400,11 +10810,11 @@
    "id": "69bdb31448d2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "IA LASER CONGRESS INTERNATIONAL Site do Evento com todas informações: https://ialasercongress.com.br/O futuro do laser começa agora. A ciência, a tecnologia e a inteligência artificial estão transformando a maneira como cuidamos da saúde.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -10434,7 +10844,7 @@
    "id": "299446b6dc26",
    "region": "Sudeste",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -10468,7 +10878,7 @@
    "id": "caede19f080e",
    "region": "Norte",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -10502,11 +10912,11 @@
    "id": "8315359133e8",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Bem-vindo ao Tech Experience, o ponto de encontro onde a estratégia encontra a experiência.Este não é apenas mais um evento corporativo.",
    "geo_precision": "cidade",
    "lat": -24.9555,
@@ -10536,7 +10946,7 @@
    "id": "042554c7f046",
    "region": null,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -10603,11 +11013,11 @@
    "id": "80afa9c23a38",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Health Summit Latin America 2027O maior encontro de inovação em saúde da América Latina chega a Goiânia nos dias 25 e 26 de fevereiro de 2027, no Espaço Dois Ipês.",
    "geo_precision": "cidade",
    "lat": -16.6809,
@@ -10637,11 +11047,11 @@
    "id": "799ceef2311c",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Pare de perder tempo com o operacional: coloque a Inteligência Artificial para trabalhar por você e pelo seu time.Quanto do seu dia vai embora em tarefas que se repetem? Relatório, planilha, e-mail, conferência, retrabalho.",
    "geo_precision": "cidade",
    "lat": -21.5566,
@@ -10671,7 +11081,7 @@
    "id": "c650108d39e0",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -10705,7 +11115,7 @@
    "id": "048af632fad1",
    "region": "Sudeste",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -10739,7 +11149,7 @@
    "id": "d9ba26ec0531",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -10773,11 +11183,11 @@
    "id": "69e6ff2cc400",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Curso Extensão: Rust AI Forge: Arquitetando Agentes Autônomos de Alta Performance com segurança e desempenho das grandes Big Techs.Este curso tem como objetivo..: Objetivo Central: Capacitar desenvolvedores a construírem Agentes de IA…",
    "geo_precision": "cidade",
    "lat": -7.1216,
@@ -10808,7 +11218,7 @@
    "id": "56105c2a7f0f",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "imprensa"
    ],
@@ -10843,11 +11253,11 @@
    "id": "3e39274d8a6d",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "A Smart City Expo Curitiba 2027 (8Âª ediÃ§Ã£o) consolidar-se-Ã¡ como o maior evento de cidades inteligentes das AmÃ©ricas, reunindo gestores pÃºblicos, especialistas e empresas para debater soluÃ§Ãµes urbanas, inovaÃ§Ã£o, mobilidade e…",
    "geo_precision": "cidade",
    "lat": -25.4296,
@@ -10877,11 +11287,11 @@
    "id": "b2b3f7da504a",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O Food & Innovation Dive é um programa de imersão prática em inovação no foodservice, criado pela Tanjerin para profissionais que precisam tomar decisões mais estratégicas em um mercado cada vez mais competitivo.Curadoria com referência…",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -10945,11 +11355,11 @@
    "id": "3638cf49f5ac",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Conteúdo exclusivo para a Liderança da áreaNetworking estratégico com outros líderes do mercadoFormato dinâmico, interativo e aplicávelOs assuntos mais atuais e relevantes para líderes da áreaAGENDAConfira a programação…",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -10981,12 +11391,12 @@
    "id": "e8bdcb702973",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria",
     "imprensa"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O South Summit Brazil é um encontro internacional que conecta startups, investidores, empresas e profissionais do ecossistema de inovação.",
    "geo_precision": "cidade",
    "lat": -30.0325,
@@ -11016,11 +11426,11 @@
    "id": "0d9935761308",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Compre ingressos para Workshop de Inovação e Empreendedorismo do INCA - WINE 2027 (Evento Presencial) em Rio de Janeiro dia 15/04. Confira os melhores eventos da Sympla!",
    "geo_precision": "cidade",
    "lat": -22.911,
@@ -11051,11 +11461,11 @@
    "id": "b91168ceb321",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O Rio Innovation Week 2026 reuniu cerca de 200 mil pessoas entre 4 e 7 de agosto, no Píer Mauá, no Rio de Janeiro.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -11086,12 +11496,12 @@
    "id": "d3c4e1ad101b",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria",
     "imprensa"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O maior evento de inovação do Brasil está confirmado para 2027. Garanta já seu ingresso. Compre seu passaporte antecipadamente e pague menos. Serra Park, Gramado RS. Maior Evento de Startups. Maior Brainstorming.",
    "geo_precision": "cidade",
    "lat": -29.379,
@@ -11121,11 +11531,11 @@
    "id": "f79c3f3d0c84",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Fispal Food Service e Fispal Sorvetes: o maior evento de food service da América do Sul. 18 a 21 de maio de 2027, Distrito Anhembi, São Paulo.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -11155,11 +11565,11 @@
    "id": "9f5d14384679",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Maior feira de saúde da América Latina, com produtos, equipamentos, serviços e tecnologia para hospitais e clínicas.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -11189,7 +11599,7 @@
    "id": "f0683dfb77bd",
    "region": "Sul",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
@@ -11224,11 +11634,11 @@
    "id": "43f0cc0debb2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Join VTEX DAY 2027: Protagonists of a New Era. 25,000+ attendees, 350+ speakers, and 8,000 brands in São Paulo. The future of digital commerce starts here.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -11262,7 +11672,7 @@
    "sources": [
     "eventbrite"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Florianópolis Santa Catarina Brazil Venture Capital World Summit, World Series Season of Investment Conferences",
    "geo_precision": "cidade",
    "lat": -27.5973,
@@ -11292,11 +11702,11 @@
    "id": "c7bde5f0962e",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Não perca o evento mais importante de FoodTechs da América Latina!O Food Tech Hub Latam traz novamente dois grandes eventos em um só lugar: o VIII International FoodTech Forum + VII FoodTech Expo.",
    "geo_precision": "cidade",
    "lat": -22.906,
@@ -11330,7 +11740,7 @@
    "sources": [
     "eventbrite"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Rio de Janeiro Brazil Venture Capital World Summit, World Series Season of Investment Conferences",
    "geo_precision": "cidade",
    "lat": -22.28,
@@ -11361,12 +11771,12 @@
    "id": "d3e25fbeb4e0",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria",
     "imprensa"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "In 2026, Web Summit Rio brought together 40,000-plus people and the companies redefining the tech industry. Next June, we’ll return to Rio de Janeiro for another incredible event. Meet you there?",
    "geo_precision": "cidade",
    "lat": -22.911,
@@ -11396,11 +11806,11 @@
    "id": "f421eee799fb",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Feira de tecnologia para a indústria de alimentos e bebidas: processamento, embalagem e automação.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -11430,11 +11840,11 @@
    "id": "8edea95fb0d3",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Summit de Inteligência Artificial Brasil 2027O melhor ecossistema de Inteligência Artificial da América LatinaO Summit de Inteligência Artificial Brasil 2027 retorna para sua 4ª edição presencial em uma edição histórica: a celebração dos…",
    "geo_precision": "cidade",
    "lat": -26.304,
@@ -11466,11 +11876,11 @@
    "id": "359181f67060",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Demo Day do programa de aceleração do BNDES para startups de impacto socioambiental.",
    "geo_precision": "cidade",
    "lat": -22.911,
@@ -11502,11 +11912,11 @@
    "id": "80b15a7b756a",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Maior evento de tecnologia e inovação do setor financeiro da América Latina, promovido pela Febraban.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -11537,11 +11947,11 @@
    "id": "20b4ac508718",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Rio Innovation Week - A maior conferência global de tecnologia e inovação. Conectando o futuro através da tecnologia, inovação e networking.",
    "geo_precision": "cidade",
    "lat": -22.911,
@@ -11571,11 +11981,11 @@
    "id": "769dd7ee9a89",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Para mais informações, acesse sbb.org.br",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -11650,38 +12060,77 @@
    "lon": -46.6334
   },
   {
-   "name": "Startup Awards",
-   "url": "https://threads.net/intent/post?text=Startups%20%C3%A9%20eleito%20ve%C3%ADculo%20de%20comunica%C3%A7%C3%A3o%20do%20ano%20no%20Startup%20Awards%20https%3A%2F%2Fstartups.com.br%2Feventos%2Fstartups-e-eleito-veiculo-de-comunicacao-do-ano-no-startup-awards%2F%3Futm_source%3Dthreads%26utm_medium%3Dreferral%26utm_campaign%3Dshare_alongside",
+   "name": "Web Summit",
+   "url": "https://www.maravalley.rio/__l5e/assets-v1/67c31b43-ebe4-4d74-b1d2-517b01a0a47e/edital-selecao-startups-ws-lisboa-2026.pdf",
    "source": "imprensa",
-   "start_date": "2027-11-26",
-   "end_date": "2027-11-27",
-   "description": "O portal Startups foi eleito Veículo de Comunicação de Startups do Ano no Startup Awards 2026, e o fundador Gustavo Brigatto levou o prêmio de Jornalista de Startups – Sudeste, em evento na USP.",
+   "start_date": "2027-11-09",
+   "end_date": "2027-11-12",
+   "description": "Neste ano, as startups da delegação terão a oportunidade de expor suas soluções no estande da Invest.Rio durante o evento",
    "city": null,
-   "state": "SP",
+   "state": "RJ",
    "venue": null,
    "format": "presencial",
-   "type": "premiacao",
+   "type": "summit",
    "organizer": null,
    "image": null,
    "price": null,
    "themes": [
+    "aceleradoras",
+    "ia",
     "startups"
    ],
    "recurrence": "ocasional",
    "typical_month": 11,
    "date_confirmed": false,
-   "id": "910bb60b8eba",
+   "id": "44741d0a1ee0",
    "region": "Sudeste",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
    "sources": [
     "imprensa"
    ],
    "is_new": true,
-   "summary": "O portal Startups foi eleito Veículo de Comunicação de Startups do Ano no Startup Awards 2026, e o fundador Gustavo Brigatto levou o prêmio de Jornalista de Startups – Sudeste, em evento na USP.",
+   "summary": "Neste ano, as startups da delegação terão a oportunidade de expor suas soluções no estande da Invest.Rio durante o evento",
    "geo_precision": "estado",
-   "lat": -23.55,
-   "lon": -46.633
+   "lat": -22.907,
+   "lon": -43.173
+  },
+  {
+   "name": "Startup Summit",
+   "url": "https://startupsummit.com.br/",
+   "source": "curadoria",
+   "start_date": "2027-12-11",
+   "end_date": "2027-12-11",
+   "description": "A 10ª edição do maior encontro de startups do Brasil. 3 dias, 10 palcos, 20 trilhas e milhares de founders, investidores e empresas no CentroSul, em Florianópolis.",
+   "city": "Florianópolis",
+   "state": "SC",
+   "venue": "CentroSul",
+   "format": "presencial",
+   "type": "summit",
+   "organizer": "Sebrae / ACATE",
+   "image": null,
+   "price": null,
+   "themes": [
+    "aceleradoras",
+    "ia",
+    "startups"
+   ],
+   "recurrence": "anual",
+   "typical_month": 8,
+   "date_confirmed": false,
+   "id": "dbe495f5e0d5",
+   "region": "Sul",
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-03",
+   "sources": [
+    "curadoria",
+    "imprensa"
+   ],
+   "is_new": false,
+   "summary": "A 10ª edição do maior encontro de startups do Brasil. 3 dias, 10 palcos, 20 trilhas e milhares de founders, investidores e empresas no CentroSul, em Florianópolis.",
+   "geo_precision": "cidade",
+   "lat": -27.5973,
+   "lon": -48.5496
   },
   {
    "name": "AI Brasil Experience",
@@ -11707,11 +12156,11 @@
    "id": "127bcd9e6aa8",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "The practical journey of digital transformation and applied artificial intelligence for the market The AI Brasil Experience 2026 returns to São Paulo on October 28–29.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -11741,7 +12190,7 @@
    "id": "cbbc7784f498",
    "region": null,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "imprensa"
    ],
@@ -11775,11 +12224,11 @@
    "id": "6259601533c8",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Se o dinheiro move o mundo, a Inteligência Artificial passa a decidir como ele é analisado, protegido, distribuído, investido e multiplicado.Ela redefine como o dinheiro circula, como o risco é calculado, como o crédito é concedido, como…",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -11810,11 +12259,11 @@
    "id": "81e4b1e9db51",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Promova a inovação contínua, adquira novas habilidades e estabeleça conexões com colegas no AWS Summit São Paulo.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -11844,11 +12293,11 @@
    "id": "918de5c1c57c",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Criado em 2023, o Bioeconomy Amazon Summit chega a sua 3ª edição com a proposta de promover um encontro voltado ao fortalecimento do ecossistema de bioeconomia.",
    "geo_precision": "cidade",
    "lat": -1.4506,
@@ -11878,11 +12327,11 @@
    "id": "f15f45b0f1a4",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Meetup mensal de desenvolvedores Bitcoin no formato socrático (BitDevs), apoiado pela Vinteum.",
    "geo_precision": "cidade",
    "lat": -19.9227,
@@ -11912,11 +12361,11 @@
    "id": "cdea682c6c78",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Meetup mensal de desenvolvedores Bitcoin no formato socrático (BitDevs), apoiado pela Vinteum.",
    "geo_precision": "cidade",
    "lat": -15.794,
@@ -11946,11 +12395,11 @@
    "id": "8a6614891a88",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Meetup mensal de desenvolvedores Bitcoin no formato socrático (BitDevs), apoiado pela Vinteum.",
    "geo_precision": "cidade",
    "lat": -25.4296,
@@ -11980,11 +12429,11 @@
    "id": "4e41c7fdc2b4",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Meetup mensal de desenvolvedores Bitcoin no formato socrático (BitDevs), apoiado pela Vinteum.",
    "geo_precision": "cidade",
    "lat": -27.5973,
@@ -12014,11 +12463,11 @@
    "id": "997e3a77d2c9",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O BitDevs Porto Alegre é um evento focado em desenvolvedores, pesquisadores e entusiastas interessados no desenvolvimento e na tecnologia do Bitcoin e de seus protocolos correlatos.",
    "geo_precision": "cidade",
    "lat": -30.0325,
@@ -12048,11 +12497,11 @@
    "id": "9e01641154a5",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Meetup mensal de desenvolvedores Bitcoin no formato socrático (BitDevs), apoiado pela Vinteum.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -12084,11 +12533,11 @@
    "id": "ad3d7151ebfc",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Conferência de blockchain e criptoativos; a edição 2026 teve o tema 'O Efeito Bitcoin'.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -12120,11 +12569,11 @@
    "id": "93b822395560",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Blockchain.RIO convenes regulators, financial institutions, infrastructure providers, policymakers and global market leaders driving the evolution of tokenization, stablecoins and digital finance across LATAM.",
    "geo_precision": "cidade",
    "lat": -22.911,
@@ -12154,11 +12603,11 @@
    "id": "96c319db0e3f",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "﻿CIMATEC Business Arena Onde tecnologia encontra negócio. O CIMATEC Business Arena é uma iniciativa do SENAI CIMATEC dedicada a aproximar ciência, tecnologia e mercado.",
    "geo_precision": "cidade",
    "lat": -12.9822,
@@ -12189,11 +12638,11 @@
    "id": "bea20472466c",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "http://youtube.com/watch?si=kUN7tztnXCfZdYXm&v=Klp5ZZrItVU&feature=youtu.be Próximas edições CPNordeste2 Maio, 2026 São Lourenço da Mata | PE CPBSB7 Junho, 2026 Brasília | DF CPGoiás5 Novembro, 2026 Goiânia / GO skip render…",
    "geo_precision": "cidade",
    "lat": -15.794,
@@ -12224,11 +12673,11 @@
    "id": "c900b32d424b",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Edição goiana da Campus Party, com foco em IA aplicada; a edição 2025 reuniu mais de 100 mil pessoas.",
    "geo_precision": "cidade",
    "lat": -16.6809,
@@ -12258,11 +12707,11 @@
    "id": "1b44c79cf36d",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Confira os principais insights da Casa Adyen 2026: agentic commerce, evolução do Pix, omnicanalidade e como os líderes de mercado transformam a tecnologia de pagamentos em motor de receita. O futuro não espera: ele acontece aqui",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -12293,11 +12742,11 @@
    "id": "c86b22e3a5d3",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Congresso anual da Anahp sobre o futuro da saúde, com temas como transformação digital e IA.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -12328,11 +12777,11 @@
    "id": "a65e06a97758",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Evento reunirá 8 fundos de investimento na 10ª Feira do Conhecimento, no Centro de Eventos do Ceará, impulsionando novos negócios inovadores no Estado",
    "geo_precision": "cidade",
    "lat": -3.7932,
@@ -12362,11 +12811,11 @@
    "id": "bfd65412d2fc",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Conferência e hackathon da comunidade Ethereum latino-americana; quarta edição realizada em São Paulo em 2025.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -12398,11 +12847,11 @@
    "id": "1b538bcbc787",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Encerramento nacional do programa de aceleração de startups de IA do Governo de Goiás, com pitches de finalistas.",
    "geo_precision": "cidade",
    "lat": -16.6809,
@@ -12432,11 +12881,11 @@
    "id": "6c9d49086968",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Get ready to connect at Ethereum Brasil 2026 from October 28–29, 2026, at MorumBIS Stadium in São Paulo, Brazil",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -12466,11 +12915,11 @@
    "id": "4996224b767b",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Confira a programação completa e fique por dentro das principais tendências para o mercado financeiro em 2026. Veja os destaques e inscreva-se!",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -12500,11 +12949,11 @@
    "id": "4124384d8e9b",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Feira nacional de empreendedorismo e inovação das favelas, promovida pela CUFA e Favela Holding.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -12534,11 +12983,11 @@
    "id": "e39d7f2cc771",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O evento no Sesc Ceilândia reúne painéis temáticos, atrações culturais e oportunidades de negócios para fortalecer inovação e sustentabilidade no DF.",
    "geo_precision": "cidade",
    "lat": -15.794,
@@ -12570,11 +13019,11 @@
    "id": "c749c28539f6",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O centros da FGV EAESP realiza pesquisas e produz conhecimento em fgv ventures. Explore projetos, equipe e publicações do centro.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -12604,11 +13053,11 @@
    "id": "85d1536f25df",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Attend Fi South America 2027 (3–5 Aug) in São Paulo. Connect with leading suppliers and explore innovations in food and health ingredients.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -12638,11 +13087,11 @@
    "id": "0b9dddef0abd",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O Fintouch Brasília é um encontro voltado para o ecossistema financeiro e regulatório e irá reunir especialistas, líderes empresariais, representantes do setor público e privado e profissionais do mercado para debater tendências, desafios…",
    "geo_precision": "cidade",
    "lat": -15.794,
@@ -12674,11 +13123,11 @@
    "id": "7985dfdd5f52",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O Fintouch é o principal evento da ABFintechs. Realizado anualmente, este encontro tem como objetivo central fomentar discussões sobre os desafios enfrentados pelas fintechs, abordando temas como inovação, negócios, regulação e tendências…",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -12708,11 +13157,11 @@
    "id": "3119fdc0fd01",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Encontro de líderes do food service com executivos, operadores, fornecedores e investidores.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -12742,11 +13191,11 @@
    "id": "6df5c60c7a51",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Conectamos tecnologia e inovação, apresentando soluções de ponta para infraestrutura digital, IA e soberania tecnológica. De 05 a 07 de outubro de 2027, no São Paulo Expo.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -12778,11 +13227,11 @@
    "id": "f90fec156584",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Garanta já seu ingresso para a maior imersão empresarial do Brasil. Não perca essa grande oportunidade de aprender com grandes nomes do mercado!",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -12812,11 +13261,11 @@
    "id": "6c70289acdda",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Conferência do Gartner sobre dados, analytics e IA para líderes de tecnologia.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -12849,11 +13298,11 @@
    "id": "fefb711f0959",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Um programa de dez semanas que conecta recursos para capacitar startups brasileiras (Seed a SÃ©rie A) a escalar tecnologia.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -12884,11 +13333,11 @@
    "id": "30e99c087058",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Encontro executivo da HIMSS sobre saúde digital e inovação no Brasil.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -12919,11 +13368,11 @@
    "id": "d25230420016",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Festival de inovação, tecnologia e criatividade que ocupa a cidade de Santa Rita do Sapucaí, o Vale da Eletrônica.",
    "geo_precision": "cidade",
    "lat": -22.252,
@@ -12953,11 +13402,11 @@
    "id": "c29219edf5c2",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Maratona de inovação de 48 horas com desafios de empresas, organizada pela comunidade local de startups.",
    "geo_precision": "cidade",
    "lat": -15.5987,
@@ -12989,11 +13438,11 @@
    "id": "7214de4c4aa9",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Nova área conecta compradores, fornecedores e startups, enquanto programação debate eficiência, IA, saúde digital e gestão.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -13023,11 +13472,11 @@
    "id": "e2c8ac6c0ac2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "IA Conference Brasil 2026: data, local, palestrantes confirmados, ingressos e tudo sobre a maior edição do evento de IA da Alura.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -13058,11 +13507,11 @@
    "id": "445cfcb9456a",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O maior evento gratuito de inovação e negócios do Brasil. Três dias de imersão em tecnologia, empreendedorismo e networking.",
    "geo_precision": "cidade",
    "lat": -15.794,
@@ -13093,11 +13542,11 @@
    "id": "3943cf9e54c9",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "A capital Porto Velho receberá o encontro de bioeconomia, inovação e empreendedorismo da Amazônia Legal promovido pelo Sebrae. Data ainda não foi divulgada.",
    "geo_precision": "cidade",
    "lat": -8.7495,
@@ -13129,11 +13578,11 @@
    "id": "4d7040da79c6",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Semana de empreendedorismo do Insper com programação que inclui Pitch Day.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -13165,11 +13614,11 @@
    "id": "ed9bc740f0d3",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Fórum internacional sobre inovação, biotecnologia e IA na indústria de alimentos.",
    "geo_precision": "cidade",
    "lat": -22.906,
@@ -13200,11 +13649,11 @@
    "id": "79f0ed0a0f1c",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "MERGE São Paulo 2026 (17-19 Mar) — A conferência institucional de cripto, blockchain e Web3 no Theatro Municipal & World Trade Center. Conectando a América Latina e a Europa.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -13235,11 +13684,11 @@
    "id": "0ad5e4c6f260",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O MV Experience Forum é o maior evento de inovação e tecnologia para a saúde do Brasil.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -13269,11 +13718,11 @@
    "id": "f817c69774bf",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Maior feira de inovação industrial da América Latina, com expositores e área de startups.",
    "geo_precision": "cidade",
    "lat": -29.168,
@@ -13304,11 +13753,11 @@
    "id": "ecde2d1d8ebf",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Palestras abordarão temas ligados a cibersegurança, saúde, indústria, mineração, empreendedorismo, ciência, tecnologia e, principalmente, IA",
    "geo_precision": "cidade",
    "lat": -19.9227,
@@ -13339,11 +13788,11 @@
    "id": "50b18ff6cfd4",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Maior evento de inovação e empreendedorismo do Nordeste, itinerante entre capitais; edição 2026 em Maceió.",
    "geo_precision": "cidade",
    "lat": -9.6477,
@@ -13374,11 +13823,11 @@
    "id": "e1c2398f4903",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Join peers and experts for hands-on training sessions focused on real-world applications, frameworks, and tools that accelerate AI innovation.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -13409,11 +13858,11 @@
    "id": "a7f9e3444301",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Depois de um ano de pausa, o evento tem data e cidade confirmadas. O anÃºncio foi feito durante o Mundo RD, encontro criado para abrir a estratÃ©gia da companhia a clientes e parceiros",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -13444,11 +13893,11 @@
    "id": "388c91043f6a",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "REC'n'Play 2026: obrigado por fazer parte do maior festival gratuito de inovação, tecnologia, criatividade e cultura do Brasil. Veja como foi e até a próxima, de 17 a 20 de novembro de 2027!",
    "geo_precision": "cidade",
    "lat": -8.0585,
@@ -13479,11 +13928,11 @@
    "id": "c97c086aea55",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Faça parte da nossa comunidade X-twitter Instagram O Maior Evento de Bitcoin do Brasil Palestrantes Confira os nomes já confirmados para a edição 2025 Diego Kolling Méliuz Bio Diego Kolling […]",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -13513,11 +13962,11 @@
    "id": "a04ac460ac35",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Fórum executivo do setor de saúde com mesas de discussão, rodadas de negócio e arenas de conteúdo; edição 2026 na Costa do Sauípe.",
    "geo_precision": "cidade",
    "lat": -12.5307,
@@ -13548,11 +13997,11 @@
    "id": "a01117a671d6",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Fortaleza recebe, entre os dias 7 e 9 de outubro, a edição 2026 do Siará Tech Summit, um dos principais encontros de inovação, empreendedorismo e tecnologia do Nordeste. Realizado no Centro de Eventos do Ceará, o",
    "geo_precision": "cidade",
    "lat": -3.7932,
@@ -13583,11 +14032,11 @@
    "id": "0dae93b6a890",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Evento do Futuro da Saúde sobre como inovações do Vale do Silício (IA, longevidade, biotech) podem transformar a saúde no Brasil.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -13618,11 +14067,11 @@
    "id": "bc157509ced0",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Festival de inteligência artificial da StartSe com executivos de big techs e empresas de IA.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -13652,11 +14101,11 @@
    "id": "515ca25dee60",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Pra você que tem uma startup, tem interesse de começar uma ou se envolver com startups, venha participar do Startup Day 2026.O Startup Day é um evento idealizado pelo Sebrae Startups e cocriado com o ecossistema de inovação que acontece…",
    "geo_precision": "cidade",
    "lat": -15.5987,
@@ -13686,51 +14135,15 @@
    "id": "fb3db41e1e16",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Pra você que tem uma startup, tem interesse de começar uma ou se envolver com startups, venha participar do Startup Day 2026 em São Luís - MA.O Startup Day é um evento idealizado pelo Sebrae Startups e cocriado com o ecossistema de…",
    "geo_precision": "cidade",
    "lat": -2.5295,
    "lon": -44.2964
-  },
-  {
-   "name": "Startup Summit",
-   "url": "https://startupsummit.com.br/",
-   "source": "curadoria",
-   "start_date": null,
-   "end_date": null,
-   "description": "A 10ª edição do maior encontro de startups do Brasil. 3 dias, 10 palcos, 20 trilhas e milhares de founders, investidores e empresas no CentroSul, em Florianópolis.",
-   "city": "Florianópolis",
-   "state": "SC",
-   "venue": "CentroSul",
-   "format": "presencial",
-   "type": "summit",
-   "organizer": "Sebrae / ACATE",
-   "image": null,
-   "price": null,
-   "themes": [
-    "aceleradoras",
-    "ia",
-    "startups"
-   ],
-   "recurrence": "anual",
-   "typical_month": 8,
-   "date_confirmed": false,
-   "id": "dbe495f5e0d5",
-   "region": "Sul",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
-   "sources": [
-    "curadoria"
-   ],
-   "is_new": true,
-   "summary": "A 10ª edição do maior encontro de startups do Brasil. 3 dias, 10 palcos, 20 trilhas e milhares de founders, investidores e empresas no CentroSul, em Florianópolis.",
-   "geo_precision": "cidade",
-   "lat": -27.5973,
-   "lon": -48.5496
   },
   {
    "name": "Vetor Norte Summit",
@@ -13756,11 +14169,11 @@
    "id": "11d4eef38a0f",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Participe do Vetor Norte Summit 2026 em Lagoa Santa. Conecte sua startup a investidores e empresas para impulsionar a inovação na região.",
    "geo_precision": "cidade",
    "lat": -19.6357,
@@ -13791,11 +14204,11 @@
    "id": "d3e146e73ffd",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O WISE 2026 – Workshop de Inovação: Startup e Empreendedorismo Digital é um evento anual dedicado à discussão sobre inovação, tecnologia, empreendedorismo e mercado.Em sua 12ª edição, o WISE acontece no dia 30 de junho de 2026, em Manaus…",
    "geo_precision": "cidade",
    "lat": -3.1316,
@@ -13826,11 +14239,11 @@
    "id": "9cbe847e46ef",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Evento do Web Summit em João Pessoa, primeiro Spotlight da América Latina; edição 2027 ampliada para dois dias.",
    "geo_precision": "cidade",
    "lat": -7.1216,
@@ -13860,11 +14273,11 @@
    "id": "5b6e4dcf15af",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "ento gratuito acontece entre 26 e 28 de junho na Oracle e deve reunir mais de mil desenvolvedores, pesquisadores e especialistas do ecossistema blockchain",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -13895,11 +14308,11 @@
    "id": "517474ae93e8",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "sources": [
     "curadoria"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O Festival XZone 2026 acontece em setembro e promete reunir mais de 5 mil pessoas em uma programação com palestras, workshops, competições, networking e experiências imersivas voltadas à tecnologia, inovação e economia criativa.",
    "geo_precision": "cidade",
    "lat": -16.6809,

@@ -23,6 +23,26 @@
 "date": "2026-11-27",
 "events": []
 },
+"https://agenciasebrae.com.br/inovacao-e-tecnologia/sebrae-startups-amplia-mobilizacao-internacional-para-o-startup-summit-2027/": {
+"date": "2026-12-03",
+"events": [
+{
+"city": null,
+"date_confirmed": false,
+"description": "Registro para parceiros internacionais interessados em participar do evento no próximo ano está aberto até 11 de dezembro",
+"end_date": "2027-12-11",
+"format": "presencial",
+"name": "Startup Summit 2027",
+"source": "imprensa",
+"start_date": "2027-12-11",
+"state": "SC",
+"themes": [
+"startups"
+],
+"url": "https://www.sebrae.com.br/sites/PortalSebrae/faleconosco"
+}
+]
+},
 "https://ai-insurance-day.distrito.me/?utm_source=site&utm_medium=banner-pag-eventos&utm_campaign=ai-insurance-day-2026&utm_content=": {
 "date": "2026-11-27",
 "events": [
@@ -41,6 +61,10 @@
 }
 ]
 },
+"https://exame.com/brasil/congresso-promulga-pec-da-seguranca-publica/": {
+"date": "2026-12-03",
+"events": []
+},
 "https://exame.com/brasil/fim-da-6x1-governo-vai-publicar-novas-portarias-nesta-semana-que-incluem-regras-para-telemarketing/": {
 "date": "2026-12-01",
 "events": []
@@ -48,6 +72,26 @@
 "https://exame.com/invest/minhas-financas/inss-libera-novos-pagamentos-nesta-quarta-feira-2-consulte-o-calendario/": {
 "date": "2026-12-02",
 "events": []
+},
+"https://exame.com/negocios/aos-10-anos-gramado-summit-prepara-edicao-em-que-cultura-brasileira-sera-protagonista-da-inovacao/": {
+"date": "2026-12-03",
+"events": [
+{
+"city": null,
+"date_confirmed": false,
+"description": "Sob o conceito “Made in Brasil”, conferência pretende conectar tecnologia, criatividade, cultura e negócios em sua edição comemorativa de 10 anos\n",
+"end_date": "2026-12-03",
+"format": "presencial",
+"name": "Gramado Summit",
+"source": "imprensa",
+"start_date": "2026-12-03",
+"state": "RS",
+"themes": [
+"startups"
+],
+"url": "https://forms.clickup.com/43221529/f/1970gt-93171/REZ42SUWDV9JXF2U96"
+}
+]
 },
 "https://exame.com/negocios/ela-chegou-a-ficar-uma-semana-sem-pacientes-agora-sua-rede-de-estetica-vai-faturar-r-24-milhoes/": {
 "date": "2026-12-02",
@@ -65,8 +109,20 @@
 "date": "2026-12-01",
 "events": []
 },
+"https://exame.com/pop/quem-sai-de-a-fazenda-18-nesta-quinta-feira-enquete-aponta-resultado-surpreendente/": {
+"date": "2026-12-03",
+"events": []
+},
 "https://exame.com/pop/sandy-e-junior-ingressos-da-pre-venda-esgotam-veja-quando-abre-a-venda-geral/": {
 "date": "2026-12-02",
+"events": []
+},
+"https://exame.com/tecnologia/como-a-computacao-quantica-sumiu-com-mais-de-r-1-trilhao-nesta-manha-de-quinta-feira-3/": {
+"date": "2026-12-03",
+"events": []
+},
+"https://finsidersbrasil.com.br/entrevistas/sobra-teste-de-ia-falta-foco-diz-cofundador-de-fintech/": {
+"date": "2026-12-03",
 "events": []
 },
 "https://finsidersbrasil.com.br/eventos-fintechs-inovacao-2026/": {
@@ -309,8 +365,16 @@
 "date": "2026-11-27",
 "events": []
 },
+"https://startups.com.br/eventos/esqueca-o-moat-o-negocio-agora-e-defensabilidade/": {
+"date": "2026-12-03",
+"events": []
+},
 "https://startups.com.br/eventos/evento-quer-transformar-niteroi-em-polo-de-startups-da-economia-azul/": {
 "date": "2026-11-27",
+"events": []
+},
+"https://startups.com.br/eventos/ha-oportunidades-de-nicho-para-ia-fisica-na-america-latina/": {
+"date": "2026-12-03",
 "events": []
 },
 "https://startups.com.br/eventos/hotmart-anuncia-entrada-em-vibe-coding-com-novo-recurso/": {
@@ -337,6 +401,10 @@
 "date": "2026-11-27",
 "events": []
 },
+"https://startups.com.br/eventos/startup-summit/o-que-as-scale-ups-brasileiras-aprenderam-sobre-ia-ate-agora/": {
+"date": "2026-12-03",
+"events": []
+},
 "https://startups.com.br/eventos/startup-summit/uncover-captacao-e-oportunidade-nao-dependencia/": {
 "date": "2026-11-27",
 "events": []
@@ -361,6 +429,28 @@
 }
 ]
 },
+"https://startups.com.br/eventos/web-summit/invest-rio-e-maravalley-vao-levar-10-startups-para-o-web-summit-lisboa/": {
+"date": "2026-12-03",
+"events": [
+{
+"city": null,
+"date_confirmed": false,
+"description": "Neste ano, as startups da delegação terão a oportunidade de expor suas soluções no estande da Invest.Rio durante o evento",
+"end_date": "2027-11-12",
+"format": "presencial",
+"name": "Web Summit",
+"source": "imprensa",
+"start_date": "2027-11-09",
+"state": "RJ",
+"themes": [
+"aceleradoras",
+"ia",
+"startups"
+],
+"url": "https://www.maravalley.rio/__l5e/assets-v1/67c31b43-ebe4-4d74-b1d2-517b01a0a47e/edital-selecao-startups-ws-lisboa-2026.pdf"
+}
+]
+},
 "https://startups.com.br/negocios/100-open-startups/por-que-sua-startup-precisa-estar-no-ranking-100-open-startups/": {
 "date": "2026-11-27",
 "events": []
@@ -379,6 +469,14 @@
 },
 "https://startups.com.br/negocios/investimento/na-era-da-ia-defensabilidade-vira-principal-preocupacao-de-investidores/": {
 "date": "2026-11-27",
+"events": []
+},
+"https://startups.com.br/negocios/o-futuro-e-cada-vez-mais-chines-diz-ceo-do-web-summit/": {
+"date": "2026-12-03",
+"events": []
+},
+"https://startups.com.br/negocios/web-summit-de-malas-prontas-para-desembarcar-na-china/": {
+"date": "2026-12-03",
 "events": []
 },
 "https://startups.com.br/tag/eventos/": {
@@ -449,6 +547,10 @@
 }
 ]
 },
+"https://timesbrasil.com.br/brasil/governo-deve-publicar-novas-regras-para-aplicacao-da-escala-5x2-nesta-quinta-feira/": {
+"date": "2026-12-03",
+"events": []
+},
 "https://timesbrasil.com.br/empresas-e-negocios/energia/fim-de-semana-o-que-sera-discutido-no-forum-tecnico-da-ppsa-sobre-petroleo-e-gas/": {
 "date": "2026-11-28",
 "events": [
@@ -501,6 +603,10 @@
 },
 "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-kalshi-capta-us-1-bilhao-e-chega-a-us-40-bi-de-valuation/": {
 "date": "2026-11-27",
+"events": []
+},
+"https://www.businessinsider.com/hybrid-remote-workers-safe-five-day-return-to-office-mandates-2026-11": {
+"date": "2026-12-03",
 "events": []
 },
 "https://www.distrito.me/conteudo/eventos": {
