@@ -285,5 +285,24 @@
    "busca_web": 0
   },
   "run_url": "https://github.com/gabiublos-ai/event-system/actions/runs/47133147389"
+ },
+ {
+  "at": "2026-12-04T17:44-03:00",
+  "trigger": "automatica",
+  "mode": "coleta",
+  "total": 429,
+  "added": 15,
+  "removed": 0,
+  "sources": {
+   "curadoria": 79,
+   "sympla": 3121,
+   "eventbrite": 0,
+   "meetup": 2504,
+   "even3": 0,
+   "doity": 0,
+   "imprensa": 17,
+   "busca_web": 0
+  },
+  "run_url": "https://github.com/gabiublos-ai/event-system/actions/runs/47421078223"
  }
 ]
