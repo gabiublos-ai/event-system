@@ -557,6 +557,18 @@
 "price": "Gratuito",
 "v": 4
 },
+"https://www.meetup.com/azureacademy/events/317581530/": {
+"date": "2026-12-05",
+"description": "Microsoft AI Agents Hack: 3 novas datas em dezembro! aihack.com.br Em cada Hack, sua equipe constrói agentes de IA no Azure de ponta a ponta, do dado bruto",
+"price": "Gratuito",
+"v": 4
+},
+"https://www.meetup.com/azureacademy/events/317663839/": {
+"date": "2026-12-05",
+"description": "Agent Conf Hands-on · Special Edition Construindo agentes financeiros do zero à produção [www.agentconf.com.br](http://www.agentconf.com.br) 📅 15 de dezem",
+"price": "Gratuito",
+"v": 4
+},
 "https://www.meetup.com/azurebrasilcomunidade/events/317482405/": {
 "date": "2026-11-25",
 "description": "💰 Microsoft AI Challenge · Desafio 01: AI Finance 📅 Quarta, 25/11 · online e gratuito Seja desafiado. Construa com IA. Conquiste seu badge. Um desafio p",
@@ -733,6 +745,12 @@
 "https://www.meetup.com/recife-elastic-fantastics/events/317688156/": {
 "date": "2026-12-04",
 "description": "Chegou a hora de encerrar o ano com muito aprendizado, networking e troca de experiências com a comunidade **Elastic Recife User Group**! Nesta edição esp",
+"price": "Gratuito",
+"v": 4
+},
+"https://www.meetup.com/sao-paulo-cyber-security-for-control-systems/events/317707166/": {
+"date": "2026-12-05",
+"description": "Join the **(CS)²AI Online™ Symposium** to explore AI governance, defensive strategies, and essential workforce skills for operational technology cybersecur",
 "price": "Gratuito",
 "v": 4
 },
@@ -1309,6 +1327,12 @@
 "price": "R$ 6",
 "v": 4
 },
+"https://www.sympla.com.br/evento/conquer-sp-talks-lideranca-na-pratica-equipes-de-alta-performance/3651822": {
+"date": "2026-12-05",
+"description": "Conquer SP Talks | Liderança na PráticaEquipes de Alta PerformanceLiderar vai além de ocupar uma posição. É saber desenvolver pessoas, construir confiança e conduzir equipes em direção a resultados.O Conquer SP Talks recebe você para um workshop presencial sobre liderança e gestão de pessoas. Um encontro para compartilhar experiências, desenvolver habilidades e conhecer práticas que fazem diferença na rotina de quem lidera.Quem conduz?Alexander CabralExecutivo com mais de 28 anos de experiência em gestão e operações, com trajetória profissional em empresas como Unilever, Coca-Cola, Ambev, General Mills e Nutrata.É fundador da Academia Mundo VUCA e mentor de mais de 2.500 líderes.O que você vai aprender?* Como engajar e desenvolver equipes.* Construção de times de alta performance.* Alinhamentos e comunicação assertiva.* Feedbacks para desenvolvimento de pessoas.* Gestão com foco em metas e resultados.Informações do eventoData: 10 de dezembro, quinta-feiraHorário: 19h20 às 21hInício do ",
+"price": "R$ 6",
+"v": 4
+},
 "https://www.sympla.com.br/evento/consultorio-inteligente-ia-na-gestao-e-reforma-tributaria-para-profissionais-da-saude/3658398": {
 "date": "2026-11-25",
 "description": "CONSULTÓRIO INTELIGENTEMais eficiência na gestão. Mais capacidade de atrair pacientes. Mais segurança para proteger sua lucratividade.Sua agenda pode estar cheia, mas será que seu consultório está funcionando com todo o potencial que poderia?Tempo consumido por tarefas administrativas, oportunidades de atendimento que não se concretizam, processos pouco eficientes e decisões que afetam a rentabilidade são desafios presentes na rotina de muitos profissionais da saúde.Com as mudanças tecnológicas e tributárias em curso, administrar um consultório exige cada vez mais organização, inteligência na gestão e capacidade de adaptação.O encontro foi criado para apresentar caminhos práticos para melhorar a gestão, aproveitar as possibilidades da inteligência artificial e compreender como as mudanças da reforma tributária podem impactar os resultados financeiros do seu negócio.Em uma noite presencial, você terá acesso a dois temas complementares e fundamentais para quem atua em consultórios, clíni",
@@ -1723,6 +1747,12 @@
 "price": "Pago (valor no site)",
 "v": 4
 },
+"https://www.sympla.com.br/evento/gestao-estrategica-de-objetivos-e-resultados-com-okr-lideranca-ia/3439702": {
+"date": "2026-12-05",
+"description": "”Destrave o potencial de seus líderes e times, rumo à Cultura de Resultados Chave com menos pressão e mais eficácia!-------------------------------------Presencial em São Paulo! - 14/1 8h30 às 17h30Para melhorar qualidade e aproveitamento,trabalhamos com turmas reduzidas.Seja breve na inscrição e garanta sua participação! ============================================Eleve sua empresa a um novo patamar de sucessoDescubra como o método OKR (Objetivos e Resultados Chave) pode revolucionar sua gestão e trazer resultados excepcionais, transformando os Objetivos Estratégicos em Resultados Mensuráveis. Com nosso apoio, seus líderes e equipes receberão capacitação avançada e poderão ter nosso acompanhamento nos primeiros meses.Capacite seus times com quem tem experiência em implementações complexas e certifica profissionais de grandes empresas como Banco do Brasil, Correios, Caixa Econômica, YPF, Tribunal Superior do Trabalho, Suzano, Festo, Senac, Telefónica, Unimed, ANAC e outras.Só para a Un",
+"price": "Pago (valor no site)",
+"v": 4
+},
 "https://www.sympla.com.br/evento/gestao-estrategica-de-objetivos-e-resultados-com-okr-lideranca-ia/3648737": {
 "date": "2026-11-25",
 "description": "“Esta sinergia vai melhorar a Comunicação, o Engajamento e os Resultados Chave de Sua Equipe.”-------------------------------Presencial em Brasilia! - 21/1 8h30 às 17h30Para melhorar qualidade e aproveitamento,trabalhamos com turmas reduzidas.Seja breve na inscrição e garanta sua participação! ============================================Eleve sua empresa a um novo patamar de sucessoDescubra como o método OKR (Objetivos e Resultados Chave) pode revolucionar sua gestão e trazer resultados excepcionais, transformando os Objetivos Estratégicos em Resultados Mensuráveis. Com nosso apoio, seus líderes e equipes receberão capacitação avançada e poderão ter nosso acompanhamento nos primeiros meses.Capacite seus times com quem tem experiência em implementações complexas e certifica profissionais de grandes empresas como Banco do Brasil, Correios, Caixa Econômica, YPF, Tribunal Superior do Trabalho, Suzano, Festo, Senac, Telefónica, Unimed, ANAC e outras.Só para a Unimed, Alex ministrou 14 curso",
@@ -1775,6 +1805,12 @@
 "date": "2026-12-03",
 "description": "O calendário de aulas da Comunidade Casa Baanko funciona como uma programação contínua de capacitação e troca prática para empreendedores, profissionais autônomos e membros do ecossistema de impacto que são membros do coworking da Casa Baanko. Essa grade reúne encontros periódicos, palestras e dinâmicas voltadas ao desenvolvimento de habilidades essenciais para a sustentabilidade de negócios cobrindo áreas como gestão, inovação, estratégias comerciais e fortalecimento de redes de contato.Dentro desse cronograma, esta aula vai sair da teoria e colocar a inteligência artificial para trabalhar em um processo real de vendas. Usaremos como caso prático a operação da Duda, da Casa Baanko, para construir um fluxo de prospecção comercial utilizando ChatGPT e MCP (Model Context Protocol). Na prática, vamos conectar três ferramentas ao ChatGPT: Google Docs (para criar e gerenciar templates de e-mails comerciais), Google Planilhas (para funcionar como nosso CRM, organizando contatos, oportunidade",
 "price": "Pago (valor no site)",
+"v": 4
+},
+"https://www.sympla.com.br/evento/ia-inteligencia-artistica-exposicao-dos-alunos-de-desenho-do-instituto-isaias-amado/3676384": {
+"date": "2026-12-05",
+"description": "Exposição dos alunos de desenho do curso do Instituto Isaías Amado no Quintal Centro Cultural, com apreciação das obras e instalações e oficinas interativas.Atenção aos horários das sessões:15h30 às 17h3018h às 20h",
+"price": "Gratuito",
 "v": 4
 },
 "https://www.sympla.com.br/evento/ia-laser-congress/3508638": {
@@ -1974,6 +2010,12 @@
 "https://www.sympla.com.br/evento/inteligencia-artificial-aplicada-a-tomada-de-decisao-presencial-sao-luis/3632546": {
 "date": "2026-11-26",
 "description": "A Yeow Treinamentos Gamificados Tornar o aprendizado mais dinâmico, inclusivo e eficaz, ajudando profissionais de todos os níveis a alcançarem seu potencial máximo.O Que Nos Diferencia? Gamificação: Aprendizagem através de desafios, jogos e competições interativas. Metodologia Personalizada: Conteúdos adaptados à realidade e objetivos do mercado de trabalho. Foco em Resultados: Impacto direto na performance individual e coletiva dos nossos alunos. Diversidade e Inclusão: Abordagens que valorizam diferentes perspectivas e habilidades. Certificação: Certificado de participação ao termino do treinamento, de forma online e segura. -------No treinamento de Inteligência Artificial aplicada a tomada de decisão, vamos gamificar os conteúdos abaixo:Bloco 1: Panorama da Produtividade no Mundo Atual - Conceito de produtividade- Mudanças no ambiente de trabalho (tecnologia, home office, novas gerações)- Principais gargalos de produtividadeBloco 2: Ferramentas de Gestão Tradicionais x Inovadoras - ",
+"price": "Pago (valor no site)",
+"v": 4
+},
+"https://www.sympla.com.br/evento/inteligencia-artificial-aplicada-ao-videomonitoramento/3668652": {
+"date": "2026-12-05",
+"description": "Conteúdo programáticoMódulo 1 – Funcionamento da solução, premissas técnicas de instalação e configuração- O que é Inteligência de vídeo?- Onde posso encontrar inteligências de vídeo?- Dispositivos Inteligentes- Tipos de inteligência de vídeo- Vídeo inteligente vs Inteligência Artificial- Módulos e Algoritmos- Instalação e posicionamento- Distância ideal para o alvo- Boas práticas- Configurações recomendadas- Configuração de Linha e Cerca Virtual- Configuração de detecção facial com metadados- Configuração de Contagem de pessoas Objetivos de aprendizagemAo final do curso o participante deverá ser capaz de:- Compreender o conceito de Inteligência de Vídeo e sua aplicação em sistemas de vigilância e monitoramento.- Conhecer os dispositivos inteligentes utilizados na implementação de sistemas de Inteligência de Vídeo, incluindo câmeras e outros equipamentos relacionados.- Diferenciar entre as tecnologias de Vídeo Inteligente e Inteligência Artificial, compreendendo como ambas contribuem p",
 "price": "Pago (valor no site)",
 "v": 4
 },
