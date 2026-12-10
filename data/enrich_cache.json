@@ -2553,6 +2553,12 @@
 "price": "Gratuito",
 "v": 4
 },
+"https://www.sympla.com.br/evento/resenha-dos-socios-imersao-founder-led-growth/3654109": {
+"date": "2026-12-10",
+"description": "Resenha dos Sócios — Imersão Founder Led GrowthUm sábado, 8 horas, em Ribeirão Preto. Transforme a autoridade que você já construiu no balcão em canal de venda.Descrição do eventoSEU CONCORRENTE PODE COPIAR SEU PREÇO, SEU PRODUTO E SEU ANÚNCIO. NÃO PODE COPIAR A CONFIANÇA QUE EXISTE NO SEU NOME.A Imersão Founder Led Growth é um dia inteiro de trabalho sobre o seu negócio. Oito horas presenciais, em Ribeirão Preto, para donos de MEI e ME que já construíram reputação na própria cidade e ainda não transformaram essa reputação em pedido novo.Não é curso de Instagram. Não é aula de tráfego pago. Não é palestra motivacional. É um dia para sair com um plano escrito, com nome e data em cada ação.O PROBLEMA QUE VAMOS RESOLVERVocê já tem autoridade. Ela só não está organizada em canal nenhum.O cliente chega por indicação e você não sabe repetir de onde ele veio. Você é conhecido na sua cidade, mas isso não vira pedido novo. Você sabe que devia aparecer, mas não sabe o que falar sem parecer propa",
+"price": "R$ 997",
+"v": 4
+},
 "https://www.sympla.com.br/evento/rust-ai-forge-arquitetando-agentes-autonomos-de-alta-performance-com-seguranca-e-desempenho-superio/3655779": {
 "date": "2026-11-25",
 "description": "Curso Extensão: Rust AI Forge: Arquitetando Agentes Autônomos de Alta Performance com segurança e desempenho das grandes Big Techs.Este curso tem como objetivo..: Objetivo Central: Capacitar desenvolvedores a construírem Agentes de IA (sistemas que percebem, raciocinam e agem) utilizando Rust como núcleo de processamento, expondo essas funcionalidades para aplicações Python e JavaScript/Node.js.Público-Alvo: Engenheiros de software, desenvolvedores Full-stack e entusiastas de dados que já conhecem o básico de programação e desejam elevar o nível de suas aplicações de IA. Segue o link com a ementa e plano de aulas do curso completo no GitHub.rust-ai-forge/README.md at main · ricardoricrob76/rust-ai-forge O mercado de Inteligência Artificial está migrando rapidamente do simples consumo de APIs para a construção de sistemas inteligentes robustos, eficientes e preparados para produção.O Rust AI Forge foi desenvolvido para profissionais que desejam ultrapassar o nível de \"prompt engineering",
