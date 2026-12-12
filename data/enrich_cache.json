@@ -404,6 +404,12 @@
 "price": "Gratuito",
 "v": 4
 },
+"https://www.eventbrite.com/e/hackerx-sao-paulo-ai-employer-ticket-128-tickets-2004498693552": {
+"date": "2026-12-12",
+"description": "Meet AI, full-stack and forward deployed engineers in São Paulo.",
+"price": "R$ 595 a R$ 1.295",
+"v": 4
+},
 "https://www.eventbrite.com/e/hackerx-sao-paulo-ai-employer-ticket-325-tickets-2004785197493": {
 "date": "2026-11-27",
 "description": "Meet AI, full-stack and forward deployed engineers in São Paulo.",
@@ -777,6 +783,12 @@
 "description": "Décima sétima edição do Porto Alegre BitDev, no Senge (Av. Érico Veríssimo, 960 - Menino Deus). Agradecemos à [Vinteum](https://vinteum.org/) e à [GoBTC](",
 "price": "Gratuito",
 "v": 2
+},
+"https://www.meetup.com/porto-alegre-bitdevs/events/317794288/": {
+"date": "2026-12-12",
+"description": "Edição de encerramento do ano do Porto Alegre BitDevs, na FLEXFIBRA Porto Alegre (Av. Baltazar de Oliveira Garcia, 830 - Loja 8 - Rubem Berta). Pauta curta",
+"price": "Gratuito",
+"v": 4
 },
 "https://www.meetup.com/recife-elastic-fantastics/events/317688156/": {
 "date": "2026-12-04",
@@ -1225,6 +1237,12 @@
 "price": "Pago (valor no site)",
 "v": 4
 },
+"https://www.sympla.com.br/evento/aprenda-a-usar-ia-para-atrair-clientes-e-vender-todos-os-dias-recife/3681311": {
+"date": "2026-12-12",
+"description": "Descubra como usar a IA para criar conteúdo, campanhas e estratégias que vendem todos os dias, mesmo sem se você não domina tecnologia.Você sente que o Instagram não traz os resultados que deveria?Talvez você:A verdade é: você não precisa ser expert em tecnologia.O que falta é aprender como usar a Inteligência Artificial de forma prática para vender mais.Imagine um mês inteiro de conteúdo para o Instagram pronto em minutosEssa é a nossa proposta!Nesse Curso Expresso você vai aprender, na prática, como usar as ferramentas que estão revolucionando o marketing digital, e aplicá-las no seu negócio no mesmo dia.Durante o curso, você vai descobrir:Resultado: mais produtividade, mais clientes e mais vendas com menos esforço.Este curso é para:Perfeito para quem quer vender mais gastando menos tempo produzindo conteúdo.Aplicando as ferramentas e estratégias você vai sair com:FELIPE PEREIRA, DR.Felipe Pereira é um dos principais nomes do marketing digital no Brasil. Empresário, mentor, palestran",
+"price": "Pago (valor no site)",
+"v": 4
+},
 "https://www.sympla.com.br/evento/araraquara-palestra-aceleracao-de-vendas-como-vender-mais-mais-facil-e-melhor/3661978": {
 "date": "2026-11-26",
 "description": "Compre ingressos para ARARAQUARA - Palestra ACELERACÃO DE VENDAS - COMO VENDER MAIS, MAIS FÁCIL E MELHOR em Araraquara dia 26/11. Confira os melhores eventos da Sympla!",
@@ -1357,6 +1375,12 @@
 "price": "Gratuito",
 "v": 4
 },
+"https://www.sympla.com.br/evento/claude-para-negocios-ia-aplicada-a-produtividade/3679960": {
+"date": "2026-12-12",
+"description": "A Inteligência Artificial já está transformando o trabalho. Você está preparado para utilizá-la a seu favor?Mais do que conhecer ferramentas, chegou o momento de aprender a utilizá-las com método, segurança e eficiência. Com foco no Claude, Gemini e NotebookLM, os participantes aprenderão a estruturar comandos inteligentes, analisar documentos, otimizar processos, desenvolver apresentações e aplicar a IA em situações reais da sua rotina profissional acompanhado de um professor especialista.Temáticas abordadas1º encontro — Fundamentos, prompts e Claude | 18/01Fundamentos da IA Generativa: funcionamento dos modelos de linguagem, principais ferramentas, limitações e uso responsável de informações.Engenharia de prompts: como estruturar comandos eficientes utilizando contexto, objetivos, formatos e restrições para obter respostas mais precisas.Claude aplicado ao trabalho: organização de projetos, análise de PDFs, contratos e relatórios, produção de documentos, e-mails e planilhas.2º encontr",
+"price": "R$ 110",
+"v": 4
+},
 "https://www.sympla.com.br/evento/como-emular-ameacas-apts-e-preparar-seu-blue-team-para-identifica-las-asg-tech/3656965": {
 "date": "2026-11-25",
 "description": "Como emular ameaças APT e preparar seu Blue Team para identificá-lasNeste encontro exclusivo promovido pela ASG Tech, com apoio da Adistec, vamos apresentar, na prática, como grupos APT (Advanced Persistent Threats) operam, quais técnicas utilizam para comprometer ambientes corporativos e como preparar as equipes de defesa para identificar e responder a esses ataques.A programação contará com uma simulação prática de um ataque inspirado nas táticas, técnicas e procedimentos (TTPs) utilizados por grupos APT, demonstrando diferentes etapas de uma operação adversária e sua correlação com o framework MITRE ATT&CK.Também apresentaremos duas plataformas desenvolvidas para fortalecer a capacidade de validação e preparação das equipes de segurança:Plataforma de Emulação Adversária (AEV): demonstração de como reproduzir comportamentos de ameaças reais, emular TTPs de grupos APT e avaliar continuamente a capacidade de detecção dos controles de segurança.Plataforma de Red Team: apresentação de re",
@@ -1433,6 +1457,12 @@
 "date": "2026-12-05",
 "description": "Conquer SP Talks | Liderança na PráticaEquipes de Alta PerformanceLiderar vai além de ocupar uma posição. É saber desenvolver pessoas, construir confiança e conduzir equipes em direção a resultados.O Conquer SP Talks recebe você para um workshop presencial sobre liderança e gestão de pessoas. Um encontro para compartilhar experiências, desenvolver habilidades e conhecer práticas que fazem diferença na rotina de quem lidera.Quem conduz?Alexander CabralExecutivo com mais de 28 anos de experiência em gestão e operações, com trajetória profissional em empresas como Unilever, Coca-Cola, Ambev, General Mills e Nutrata.É fundador da Academia Mundo VUCA e mentor de mais de 2.500 líderes.O que você vai aprender?* Como engajar e desenvolver equipes.* Construção de times de alta performance.* Alinhamentos e comunicação assertiva.* Feedbacks para desenvolvimento de pessoas.* Gestão com foco em metas e resultados.Informações do eventoData: 10 de dezembro, quinta-feiraHorário: 19h20 às 21hInício do ",
 "price": "R$ 6",
+"v": 4
+},
+"https://www.sympla.com.br/evento/consultorias-marketing-e-vendas-presenciais-sebrae-e-sala-mineira-do-empreendedor-de-sarzedo/3681777": {
+"date": "2026-12-12",
+"description": "Consultorias Presenciais de Marketing e Vendas – SEBRAE e Sala Mineira do Empreendedor de SarzedoEstá precisando melhorar a divulgação do seu negócio, atrair mais clientes e aumentar suas vendas?O SEBRAE, em parceria com a Sala Mineira do Empreendedor de Sarzedo, está oferecendo consultorias presenciais e gratuitas de Marketing e Vendas, uma oportunidade para empreendedores que desejam fortalecer seus negócios, aprimorar suas estratégias e conquistar melhores resultados.Durante o atendimento, você poderá receber orientações personalizadas para identificar oportunidades de melhoria, desenvolver estratégias de divulgação, atrair novos clientes e potencializar suas vendas. Data: 15 a 18 de dezembro Local: Sala Mineira do Empreendedor de SarzedoEndereço: Rua Geraldo Nassif Salomão, 28 – Sarzedo/MG Vagas limitadas: Apenas 16 vagas!Garanta sua vaga!Não perca essa oportunidade de investir no crescimento do seu negócio com orientação especializada do SEBRAE.Participe e dê o próximo passo para ",
+"price": "Gratuito",
 "v": 4
 },
 "https://www.sympla.com.br/evento/consultorio-inteligente-ia-na-gestao-e-reforma-tributaria-para-profissionais-da-saude/3658398": {
@@ -1577,6 +1607,12 @@
 "date": "2026-11-25",
 "description": "English version below.Junte-se à comunidade de IA de São Paulo para uma noite de aprendizado prático e novas conexões. Traga uma pergunta, um projeto ou uma ideia que você gostaria de explorar com outras pessoas.​Venha por conta própria ou com sua equipe. Vamos ajudar você a encontrar pessoas para conversar e trocar experiências.​Sobre o ODSC AI Skills Accelerator​O ODSC AI Skills Accelerator leva o aprendizado prático de inteligência artificial às comunidades locais. Nossos encontros conectam pessoas que trabalham com IA e dados por meio de sessões conduzidas por profissionais da área, contribuições da comunidade e conversas sobre o que estão construindo e aprendendo. Cada cidade recebe diferentes palestrantes e parceiros, sempre com tempo reservado para conhecer outras pessoas da região.​O QUE ESPERAR​Pizza, bebidas e um começo descontraído. Pegue uma fatia, acomode-se e aproveite para conhecer quem está por perto.​Apresentações de projetos em três minutos. Está construindo algo com ",
 "price": "Gratuito",
+"v": 4
+},
+"https://www.sympla.com.br/evento/db-tech/3676768": {
+"date": "2026-12-12",
+"description": "Compre ingressos para DB TECH em São Paulo dia 07/04. Confira os melhores eventos da Sympla!",
+"price": "Pago (valor no site)",
 "v": 4
 },
 "https://www.sympla.com.br/evento/de-onde-virao-as-vendas-de-2027-imersao-de-planejamento-comercial-com-ia/3677162": {
@@ -1999,6 +2035,12 @@
 "price": "Pago (valor no site)",
 "v": 4
 },
+"https://www.sympla.com.br/evento/ia-aplicada-a-vendas-da-prospeccao-a-automacao-com-chatgpt-aula-comunidade-casa-baanko/3681720": {
+"date": "2026-12-12",
+"description": "O calendário de aulas da Comunidade Casa Baanko funciona como uma programação contínua de capacitação e troca prática para empreendedores, profissionais autônomos e membros do ecossistema de impacto que são membros do coworking da Casa Baanko. Essa grade reúne encontros periódicos, palestras e dinâmicas voltadas ao desenvolvimento de habilidades essenciais para a sustentabilidade de negócios cobrindo áreas como gestão, inovação, estratégias comerciais e fortalecimento de redes de contato.Dentro desse cronograma, esta aula vai sair da teoria e colocar a inteligência artificial para trabalhar em um processo real de vendas. Usaremos como caso prático a operação da Duda, da Casa Baanko, para construir um fluxo de prospecção comercial utilizando ChatGPT e MCP (Model Context Protocol). Na prática, vamos conectar três ferramentas ao ChatGPT: Google Docs (para criar e gerenciar templates de e-mails comerciais), Google Planilhas (para funcionar como nosso CRM, organizando contatos, oportunidade",
+"price": "Pago (valor no site)",
+"v": 4
+},
 "https://www.sympla.com.br/evento/ia-inteligencia-artistica-exposicao-dos-alunos-de-desenho-do-instituto-isaias-amado/3676384": {
 "date": "2026-12-05",
 "description": "Exposição dos alunos de desenho do curso do Instituto Isaías Amado no Quintal Centro Cultural, com apreciação das obras e instalações e oficinas interativas.Atenção aos horários das sessões:15h30 às 17h3018h às 20h",
@@ -2045,6 +2087,12 @@
 "date": "2026-11-25",
 "description": "IA que vendeIA no mundo dos negócios, especialmente no comercial.Venha ver, na prática, como uma empresa colocou a inteligência artificial para captar clientes, atender, qualificar e vender. São 12 apps criados com IA, mostrados ao vivo.Quem é Rodolfo Barizon:Apaixonado por tecnologia e pelo impacto que ela gera, Rodolfo construiu uma trajetória que une formação em Ciência da Computação, experiência como desenvolvedor e atuação como consultor de negócios. Hoje empreende à frente da Tesseract 3D onde combina conhecimento técnico, inovação e relacionamento para transformar ideias em realidade. A empresa oferece soluções completas em impressão 3D, da criação do projeto à materialização de protótipos, peças artísticas e mecânicas, utilizando diferentes tecnologias e materiais.",
 "price": "Pago (valor no site)",
+"v": 4
+},
+"https://www.sympla.com.br/evento/ia-uma-visao-do-gartner/3681838": {
+"date": "2026-12-12",
+"description": "IA: uma visão do Gartner",
+"price": "Gratuito",
 "v": 4
 },
 "https://www.sympla.com.br/evento/ibmr-movimenta-2026-2-projeto-de-extensao-engen-ai/3637575": {
