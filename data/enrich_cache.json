@@ -616,8 +616,20 @@
 "price": "Gratuito",
 "v": 4
 },
+"https://www.meetup.com/brasilia-bitcoin/events/317812553/": {
+"date": "2026-12-14",
+"description": "Veja a pauta em: https://bitdevs.bsb.br/ \\-\\-\\- Bem vindos ao Bitdevs em Brasília. Agradecemos a Vinteum pelo apoio na organização do meetup e fornecimento",
+"price": "Gratuito",
+"v": 4
+},
 "https://www.meetup.com/dotnet-sao-paulo/events/317774484/": {
 "date": "2026-12-11",
+"description": "\\*\\* Link da transmissão: https://www.youtube.com/watch?v=J74qBRcZva8 Confira neste novo evento ONLINE e GRATUITO mais novidades e uma discussão sobre os",
+"price": "Gratuito",
+"v": 4
+},
+"https://www.meetup.com/dotnet-sao-paulo/events/317812684/": {
+"date": "2026-12-14",
 "description": "\\*\\* Link da transmissão: https://www.youtube.com/watch?v=J74qBRcZva8 Confira neste novo evento ONLINE e GRATUITO mais novidades e uma discussão sobre os",
 "price": "Gratuito",
 "v": 4
@@ -679,6 +691,12 @@
 "https://www.meetup.com/iniciativaz/events/317470677/": {
 "date": "2026-11-25",
 "description": "Join us for the fourth episode of Bob TV, the monthly digital event series hosted by Max Jesch, IBM Bob’s outbound product manager. Each month, Max sits do",
+"price": "Gratuito",
+"v": 4
+},
+"https://www.meetup.com/lfdt-porto-alegre/events/317704595/": {
+"date": "2026-12-14",
+"description": "When two banks share a blockchain for settlement, which applications can submit a payment, and who can see the transaction details? We’ll use that example",
 "price": "Gratuito",
 "v": 4
 },
