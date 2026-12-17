@@ -1,15 +1,15 @@
 {
  "meta": {
-  "updated_at": "2026-12-16T02:54-03:00",
-  "total": 502,
+  "updated_at": "2026-12-17T14:55-03:00",
+  "total": 516,
   "sources_raw": {
    "curadoria": 79,
-   "sympla": 2808,
+   "sympla": 2789,
    "eventbrite": 0,
-   "meetup": 1912,
+   "meetup": 1916,
    "even3": 0,
    "doity": 0,
-   "imprensa": 14,
+   "imprensa": 15,
    "busca_web": 0
   },
   "themes": {
@@ -1287,7 +1287,7 @@
    "id": "073707595459",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -1768,7 +1768,7 @@
    "id": "39dc54ff3e42",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -2974,40 +2974,6 @@
    "lon": -43.3008
   },
   {
-   "name": "CASE SP",
-   "url": "https://startups.com.br/agenda/confira-os-eventos-mais-aguardados-de-novembro/",
-   "source": "imprensa",
-   "start_date": "2026-11-28",
-   "end_date": "2026-11-29",
-   "description": "O CASE (Conferência Anual de Startups e Empreendedorismo) retorna para mais um ano de conteúdo, networking e atividades pensadas para celebrar o ecossistema de inovação e reunir líderes, investidores, startups e grandes corporações. Com mais de 10 edições, o evento visa conectar marcas a um público altamente qualificado, composto por empreendedores visionários e tomadores de decisão. A próxima edi",
-   "city": null,
-   "state": "SP",
-   "venue": null,
-   "format": "presencial",
-   "type": "evento",
-   "organizer": null,
-   "image": null,
-   "price": null,
-   "themes": [
-    "startups"
-   ],
-   "recurrence": "ocasional",
-   "typical_month": 11,
-   "date_confirmed": false,
-   "id": "1202c1a8dbd1",
-   "region": "Sudeste",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-16",
-   "sources": [
-    "imprensa"
-   ],
-   "is_new": false,
-   "summary": "O CASE (Conferência Anual de Startups e Empreendedorismo) retorna para mais um ano de conteúdo, networking e atividades pensadas para celebrar o ecossistema de inovação e reunir líderes, investidores, startups e grandes corporações.",
-   "geo_precision": "estado",
-   "lat": -23.55,
-   "lon": -46.633
-  },
-  {
    "name": "Curso de vídeo arte com inteligência artificial",
    "url": "https://www.sympla.com.br/evento/curso-de-video-arte-com-inteligencia-artificial/3645126",
    "source": "sympla",
@@ -3881,7 +3847,7 @@
    "id": "aa778b63d01c",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -5381,7 +5347,7 @@
    "id": "d2764d245a28",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -6711,7 +6677,7 @@
    "id": "a27adee1aeaf",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -7256,7 +7222,7 @@
    "id": "dd2e31c31f1e",
    "region": "Sul",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -8619,7 +8585,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "No \"Do Post à Venda\", você vai trabalhar na divulgação do seu próprio negócio, na prática, com a Wal Rocha, gestora de marketing com 27 anos de experiência em rádio, TV e varejo.O que você vai trabalhar: posicionamento, conhecimento da sua…",
    "geo_precision": "cidade",
    "lat": -18.7572,
@@ -9260,7 +9226,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O INAED convida você para o Encontro de Presidentes & Dirigentes FDC, que acontece em 11 de dezembro de 2026, sexta-feira, das 13h às 16h, no Vignoli, em São Luís.O encontro contará com a palestra “Aprendabilidade: Como criar novos…",
    "geo_precision": "cidade",
    "lat": -2.5295,
@@ -9294,7 +9260,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O Encontro de Estudantes de Inteligência Artificial será um espaço dedicado à aprendizagem colaborativa, ao desenvolvimento de habilidades e à troca de experiências entre estudantes interessados em explorar o potencial da Inteligência…",
    "geo_precision": "cidade",
    "lat": -16.7496,
@@ -9397,7 +9363,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "**LF Decentralized Trust Webinar: Don’t Panic, Get Agility** Recent developments in AI-driven cryptographic research underscore the growing importance of crypto agility and proactive preparation for emerging threats.",
    "lat": null,
    "lon": null
@@ -9566,7 +9532,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "FECHANDO O ANO COM O PÉ NA AREIA.Em 2026, São Mateus começou a se conectar. Empresas, universidades e instituições de ensino, empreendedores, poder público, cultura e economia criativa: pessoas com ideias e vontade de fazer acontecer…",
    "geo_precision": "cidade",
    "lat": -18.7965,
@@ -9996,6 +9962,7 @@
    "image": "https://images.sympla.com.br/6aff96f55632a.jpg",
    "price": "Gratuito",
    "themes": [
+    "ia",
     "startups"
    ],
    "recurrence": "ocasional",
@@ -10277,7 +10244,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "BIM EXPERIENCE FORTALEZA 2026– ARCHICAD 30 | O Futuro do BIM: Inteligência Artificial e ProdutividadeUMA NOVA GERAÇÃO DE TECNOLOGIAS.",
    "geo_precision": "cidade",
    "lat": -3.7932,
@@ -10988,39 +10955,6 @@
    "lon": -47.8828
   },
   {
-   "name": "🤝 Founders for Founders by F4F",
-   "url": "https://www.meetup.com/founders-sao-paulo/events/317557403/",
-   "source": "meetup",
-   "start_date": "2026-12-16",
-   "end_date": "2026-12-16",
-   "description": "***Founders for Founders* brings you Real conversations for Entrepreneurs building Startups around the world. Every Wednesday.** *Talk it out, build it better.* * This is a special FREE weekly event for founders around the world: you can check out [The Founders for Founders Website](https://f4f.vc/) for more info. Building something is a rollercoaster, and it's a whole lot better with people who *get it*. Founders for Founders is our weekly get-together where you meet other entrepreneurs, talk through what you're working on, and leave with fresh ideas and new connections. Here's how it works: ",
-   "city": null,
-   "state": null,
-   "venue": null,
-   "format": "online",
-   "type": "meetup",
-   "organizer": "🤝 Founders Meetup | São Paulo and Beyond",
-   "image": "/images/fallbacks/redesign/group-cover-2-square.webp",
-   "price": "Gratuito",
-   "themes": [
-    "startups"
-   ],
-   "recurrence": "ocasional",
-   "typical_month": 12,
-   "date_confirmed": true,
-   "id": "94d47085e83a",
-   "region": null,
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
-   "sources": [
-    "meetup"
-   ],
-   "is_new": true,
-   "summary": "***Founders for Founders* brings you Real conversations for Entrepreneurs building Startups around the world.",
-   "lat": null,
-   "lon": null
-  },
-  {
    "name": "3º Adapt Labs - Redimensionamento de Quadro com IA",
    "url": "https://www.sympla.com.br/evento/3o-adapt-labs-redimensionamento-de-quadro-com-ia/3673325",
    "source": "sympla",
@@ -11078,7 +11012,7 @@
    "id": "6c12f6ac27ed",
    "region": "Sudeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -11147,7 +11081,7 @@
    "id": "3c270a4d958e",
    "region": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "meetup"
    ],
@@ -11180,15 +11114,49 @@
    "id": "22002026f126",
    "region": "Sudeste",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Apresente o seu negócio para outros empresários, no palco da Marçal Tower, em Alphaville.O Fala Empreendedor é uma noite em que cada participante sobe ao palco por 2 ou 5 minutos para mostrar quem é, o que faz e para quem.",
    "geo_precision": "cidade",
    "lat": -23.511,
    "lon": -46.876
+  },
+  {
+   "name": "Funding Day Founder Institute Brasil: novas startups, pitch ao vivo",
+   "url": "https://www.meetup.com/sao-paulo-startup-founder-101/events/317849937/",
+   "source": "meetup",
+   "start_date": "2026-12-17",
+   "end_date": "2026-12-17",
+   "description": "No começo de outubro essas pessoas tinham uma ideia e um emprego. Hoje elas sobem ao palco para apresentar a empresa. No Funding Day do FI Brasil, os founders da turma Winter 2026 fazem o pitch final, três minutos cada, na frente de investidores, mentores e de quem está pensando em fazer o mesmo no ano que vem. Depois dos pitches a sala continua aberta. É aí que você conversa com quem acabou de passar por isso e pergunta como foi de verdade, sem palco no meio. Presencial na ESPM Tech, em São Paulo, com vagas limitadas pelo espaço. Inscreva-se agora. **❯ Oradores:** * Marco De Biasi (Startups I",
+   "city": "São Paulo",
+   "state": "SP",
+   "venue": "ESPM TECH Campus",
+   "format": "presencial",
+   "type": "conferencia",
+   "organizer": "São Paulo Startup Founder 101",
+   "image": "/images/fallbacks/redesign/group-cover-4-square.webp",
+   "price": "Gratuito",
+   "themes": [
+    "startups"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "08984277b563",
+   "region": "Sudeste",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sources": [
+    "meetup"
+   ],
+   "is_new": true,
+   "summary": "No começo de outubro essas pessoas tinham uma ideia e um emprego. Hoje elas sobem ao palco para apresentar a empresa.",
+   "geo_precision": "cidade",
+   "lat": -23.5507,
+   "lon": -46.6334
   },
   {
    "name": "IA aplicada a vendas: da prospecção à automação com ChatGPT | Aula Comunidade Casa Baanko",
@@ -11248,7 +11216,7 @@
    "id": "efc2d9036baa",
    "region": "Sudeste",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -11282,7 +11250,7 @@
    "id": "ff90ab98bffa",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "meetup"
    ],
@@ -11350,7 +11318,7 @@
    "id": "57f26f34d9fd",
    "region": "Sudeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -11384,7 +11352,7 @@
    "id": "32ee1a8ff30f",
    "region": "Sudeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -11393,6 +11361,74 @@
    "geo_precision": "cidade",
    "lat": -22.2344,
    "lon": -45.9327
+  },
+  {
+   "name": "[Online] Canal .NET News #9: IA, Nuvem, Containers, Dev, Segurança...",
+   "url": "https://www.meetup.com/dotnet-sao-paulo/events/317846493/",
+   "source": "meetup",
+   "start_date": "2026-12-17",
+   "end_date": "2026-12-17",
+   "description": "\\*\\* Link da transmissão: https://www.youtube.com/watch?v=1nUKov0B4Cw *Canal .NET News #9 IA, Nuvem, Containers, Desenvolvimento, Segurança, Dados, Observabilidade...* Confira neste evento ONLINE e GRATUITO do Canal .NET uma nova discussão sobre notícias e assuntos recentes envolvendo diferentes tecnologias e áreas como Inteligência Artificial, Desenvolvimento, Cybersegurança, Arquitetura de Soluções/Software, Nuvem, Observabilidade, Dados e muito mais!",
+   "city": null,
+   "state": null,
+   "venue": null,
+   "format": "online",
+   "type": "meetup",
+   "organizer": ".NET São Paulo",
+   "image": "/images/fallbacks/redesign/group-cover-2-square.webp",
+   "price": "Gratuito",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "483f0cdb7d8a",
+   "region": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sources": [
+    "meetup"
+   ],
+   "is_new": true,
+   "summary": "\\*\\* Link da transmissão: https://www.youtube.com/watch?v=1nUKov0B4Cw *Canal .NET News #9 IA, Nuvem, Containers, Desenvolvimento, Segurança, Dados, Observabilidade...* Confira neste evento ONLINE e GRATUITO do Canal .NET uma nova discussão…",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "name": "Aprendizado em agentes de red team, benchmarks, criptoanálise e bug bounty",
+   "url": "https://www.meetup.com/aiseceng-rio-de-janeiro/events/317859677/",
+   "source": "meetup",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-18",
+   "description": "No segundo episódio do podcast AI Security Engineers RJ, o [Antonio Horta, DSc](https://www.linkedin.com/in/antoniohorta/) apresenta o ANURA, uma proposta de avaliação colaborativa de IA inspirada em bug bounty. A conversa também passa por aprendizado por reforço em red team e pelo URUTU, projeto de pesquisa em segurança pós-quântica. ▶️ Assista ao episódio completo: [https://lnkd.in/dquU9xjR](https://lnkd.in/dquU9xjR)",
+   "city": "Rio de Janeiro",
+   "state": "RJ",
+   "venue": null,
+   "format": "presencial",
+   "type": "meetup",
+   "organizer": "AI Security Engineers - Rio de Janeiro, BR",
+   "image": "/images/fallbacks/redesign/group-cover-5-square.webp",
+   "price": "Gratuito",
+   "themes": [
+    "cripto",
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "853d77d34e6b",
+   "region": "Sudeste",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sources": [
+    "meetup"
+   ],
+   "is_new": true,
+   "summary": "No segundo episódio do podcast AI Security Engineers RJ, o [Antonio Horta, DSc](https://www.linkedin.com/in/antoniohorta/) apresenta o ANURA, uma proposta de avaliação colaborativa de IA inspirada em bug bounty.",
+   "geo_precision": "cidade",
+   "lat": -22.911,
+   "lon": -43.2094
   },
   {
    "name": "Café com Empreendedoras Belo Horizonte (MG) - RME",
@@ -11418,7 +11454,7 @@
    "id": "5a6f4b7680ba",
    "region": "Sudeste",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -11452,7 +11488,7 @@
    "id": "d9bf6ece0032",
    "region": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "meetup"
    ],
@@ -11485,7 +11521,7 @@
    "id": "0f7bda9e758d",
    "region": "Nordeste",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -11519,7 +11555,7 @@
    "id": "85fd7d0a91fc",
    "region": "Sudeste",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -11587,7 +11623,7 @@
    "id": "ac7bf1ba54ee",
    "region": "Sudeste",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -11621,11 +11657,11 @@
    "id": "f63875f19d13",
    "region": "Sudeste",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "AI QUE DELÍCIA VERÃO! Calor, pouca roupa, música boa, bebida gelada e aquela vontade de fazer a noite durar pra sempre porque quando o verão chega, cês já sabem...",
    "geo_precision": "cidade",
    "lat": -19.6055,
@@ -11655,7 +11691,7 @@
    "id": "f5971b549a88",
    "region": "Sudeste",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -11689,7 +11725,7 @@
    "id": "11ef1c4216e3",
    "region": "Sudeste",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -11698,6 +11734,39 @@
    "geo_precision": "cidade",
    "lat": -20.0353,
    "lon": -44.1453
+  },
+  {
+   "name": "How to Get a First Check from Silicon Valley Investors",
+   "url": "https://www.meetup.com/sao-paulo-startup-founder-101/events/317847939/",
+   "source": "meetup",
+   "start_date": "2026-12-22",
+   "end_date": "2026-12-22",
+   "description": "Silicon Valley investors write first checks to founders they already know. This is your chance to ask one of them what it takes when he has never heard of you. In this live session, Connor Sattely, CEO of Founder Institute, sits down with Brian Bell, Founder and Managing Partner of Team Ignite Ventures, which PitchBook ranked the #3 most active early-stage investor in the world in Q2 2026. Brian answers your questions: how much traction is enough, which red flags end a conversation, and how to reach investors like him from outside the Bay Area. An hour of live Q&A with an investor this active ",
+   "city": null,
+   "state": null,
+   "venue": null,
+   "format": "online",
+   "type": "meetup",
+   "organizer": "São Paulo Startup Founder 101",
+   "image": "/images/fallbacks/redesign/group-cover-4-square.webp",
+   "price": "Gratuito",
+   "themes": [
+    "startups"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "e730400e1697",
+   "region": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sources": [
+    "meetup"
+   ],
+   "is_new": true,
+   "summary": "Silicon Valley investors write first checks to founders they already know. This is your chance to ask one of them what it takes when he has never heard of you.",
+   "lat": null,
+   "lon": null
   },
   {
    "name": "IA: uma visão do Gartner",
@@ -11723,7 +11792,7 @@
    "id": "4c8fae2485a0",
    "region": "Nordeste",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -11732,6 +11801,73 @@
    "geo_precision": "cidade",
    "lat": -2.5295,
    "lon": -44.2964
+  },
+  {
+   "name": "Workshop de IA para Empresários: Seu Plano de 2027 em Uma Noite",
+   "url": "https://www.sympla.com.br/evento/workshop-de-ia-para-empresarios-seu-plano-de-2027-em-uma-noite/3685501",
+   "source": "sympla",
+   "start_date": "2026-12-22",
+   "end_date": "2026-12-23",
+   "description": "WORKSHOP DE IA PARA EMPRESÁRIOSSeu plano de 2027 feito em uma noite, com ajuda da Inteligência Artificial.Enquanto a maioria das empresas só vai pensar no planejamento em fevereiro, você começa 2027 com o plano pronto. Em 4 horas de workshop presencial e prático, você usa a IA como copiloto para analisar o seu 2026, definir metas e sair com um plano de ação para o 1º trimestre.Nada de teoria solta: cada participante trabalha na própria empresa, ao vivo, com acompanhamento.PARA QUEM É- Donos de pequenas e médias empresas que nunca fizeram um planejamento estruturado- Líderes e gestores que prec",
+   "city": "Macapá",
+   "state": "AP",
+   "venue": "Av. Pres. Vargas, 14",
+   "format": "presencial",
+   "type": "workshop",
+   "organizer": "ToT Marketing",
+   "image": "https://images.sympla.com.br/6b240e3ab70e0.jpg",
+   "price": "Pago (valor no site)",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "1083a5e6c0b9",
+   "region": "Norte",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "WORKSHOP DE IA PARA EMPRESÁRIOSSeu plano de 2027 feito em uma noite, com ajuda da Inteligência Artificial.Enquanto a maioria das empresas só vai pensar no planejamento em fevereiro, você começa 2027 com o plano pronto.",
+   "geo_precision": "cidade",
+   "lat": 0.0402,
+   "lon": -51.057
+  },
+  {
+   "name": "🤝 Founders for Founders by F4F",
+   "url": "https://www.meetup.com/founders-sao-paulo/events/317557409/",
+   "source": "meetup",
+   "start_date": "2026-12-23",
+   "end_date": "2026-12-23",
+   "description": "***Founders for Founders* brings you Real conversations for Entrepreneurs building Startups around the world. Every Wednesday.** *Talk it out, build it better.* * This is a special FREE weekly event for founders around the world: you can check out [The Founders for Founders Website](https://f4f.vc/) for more info. Building something is a rollercoaster, and it's a whole lot better with people who *get it*. Founders for Founders is our weekly get-together where you meet other entrepreneurs, talk through what you're working on, and leave with fresh ideas and new connections. Here's how it works: ",
+   "city": null,
+   "state": null,
+   "venue": null,
+   "format": "online",
+   "type": "meetup",
+   "organizer": "🤝 Founders Meetup | São Paulo and Beyond",
+   "image": "/images/fallbacks/redesign/group-cover-2-square.webp",
+   "price": "Gratuito",
+   "themes": [
+    "startups"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "94d47085e83a",
+   "region": null,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-17",
+   "sources": [
+    "meetup"
+   ],
+   "is_new": true,
+   "summary": "***Founders for Founders* brings you Real conversations for Entrepreneurs building Startups around the world.",
+   "lat": null,
+   "lon": null
   },
   {
    "name": "Hoffman em Pelotas, Rio Grande do Sul | Do Tech House ao Prog Trance!",
@@ -11757,7 +11893,7 @@
    "id": "c6e4bf7befd6",
    "region": "Sul",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -11769,7 +11905,7 @@
   },
   {
    "name": "Build It, Launch It, Pitch It: AI Workshop for Job Seekers and Founders",
-   "url": "https://www.meetup.com/sao-paulo-startup-idea-to-ipo/events/317699471/",
+   "url": "https://www.meetup.com/sociallifeu/events/317699478/",
    "source": "meetup",
    "start_date": "2026-12-29",
    "end_date": "2026-12-29",
@@ -11779,8 +11915,8 @@
    "venue": null,
    "format": "online",
    "type": "workshop",
-   "organizer": "São Paulo Startup: Idea to IPO",
-   "image": "/images/fallbacks/redesign/group-cover-3-square.webp",
+   "organizer": "Social Life - São Paulo",
+   "image": "/images/fallbacks/redesign/group-cover-4-square.webp",
    "price": "Gratuito",
    "themes": [
     "ia",
@@ -11792,7 +11928,7 @@
    "id": "02a9415343e7",
    "region": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "meetup"
    ],
@@ -11825,7 +11961,7 @@
    "id": "7a52a1c33aef",
    "region": "Sudeste",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -11859,7 +11995,7 @@
    "id": "8515e98b3783",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -11868,6 +12004,40 @@
    "geo_precision": "cidade",
    "lat": -7.1216,
    "lon": -34.882
+  },
+  {
+   "name": "Aprenda a Usar IA para Atrair Clientes e Vender Todos os Dias (Recife)",
+   "url": "https://www.sympla.com.br/evento/aprenda-a-usar-ia-para-atrair-clientes-e-vender-todos-os-dias-recife/3685434",
+   "source": "sympla",
+   "start_date": "2027-01-05",
+   "end_date": "2027-01-06",
+   "description": "Descubra como usar a IA para criar conteúdo, campanhas e estratégias que vendem todos os dias, mesmo sem se você não domina tecnologia.Você sente que o Instagram não traz os resultados que deveria?Talvez você:A verdade é: você não precisa ser expert em tecnologia.O que falta é aprender como usar a Inteligência Artificial de forma prática para vender mais.Imagine um mês inteiro de conteúdo para o Instagram pronto em minutosEssa é a nossa proposta!Nesse Curso Expresso você vai aprender, na prática, como usar as ferramentas que estão revolucionando o marketing digital, e aplicá-las no seu negócio",
+   "city": "Recife",
+   "state": "PE",
+   "venue": "Sebrae - Recife",
+   "format": "presencial",
+   "type": "curso",
+   "organizer": "Felipe Pereira",
+   "image": "https://images.sympla.com.br/6b23e51099fd8.png",
+   "price": "Pago (valor no site)",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 1,
+   "date_confirmed": true,
+   "id": "d9911978c0ff",
+   "region": "Nordeste",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "Descubra como usar a IA para criar conteúdo, campanhas e estratégias que vendem todos os dias, mesmo sem se você não domina tecnologia.Você sente que o Instagram não traz os resultados que deveria?Talvez você:A verdade é: você não precisa…",
+   "geo_precision": "cidade",
+   "lat": -8.0585,
+   "lon": -34.8848
   },
   {
    "name": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
@@ -11893,7 +12063,7 @@
    "id": "c5220d90bb0f",
    "region": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "meetup"
    ],
@@ -11901,6 +12071,40 @@
    "summary": "**JOINING LINK - [https://streamyard.com/watch/vAmAydUjpY6K](https://streamyard.com/watch/vAmAydUjpY6K)** **A free, live preview of the ODSC AI Accelerator: the six-week cohort that takes you from using AI to building it.** The next wave…",
    "lat": null,
    "lon": null
+  },
+  {
+   "name": "Escola de Negócios Invictus + IEC",
+   "url": "https://www.sympla.com.br/evento/escola-de-negocios-invictus-iec/3682569",
+   "source": "sympla",
+   "start_date": "2027-01-07",
+   "end_date": "2027-01-15",
+   "description": "Escola de Negócios Invictus + IEC A Escola de Negócios é um projeto do Invictus Ensino Médio em parceria com o Instituto Experiência do Cliente (IEC). Ela nasceu para preparar os alunos para o mundo real dos negócios, com o mesmo conteúdo que empresários, gestores e diretores aprendem. As aulas serão ministradas pelo Prof. Dr. Fernando Coelho. São 16 horas de formação em quatro encontros práticos. O programa aborda ferramentas de empreendedorismo, identificação de oportunidades, criação de modelos de negócios, desenvolvimento de protótipos e apresentação de projetos a mentores. Datas e localAs",
+   "city": "São Luís",
+   "state": "MA",
+   "venue": "UNDB - Campus Golden Shopping",
+   "format": "presencial",
+   "type": "evento",
+   "organizer": "Fernando Coelho",
+   "image": "https://images.sympla.com.br/6b1fc6f88d7f9.jpg",
+   "price": "Pago (valor no site)",
+   "themes": [
+    "escolas_negocio"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 1,
+   "date_confirmed": true,
+   "id": "3643d0846ca4",
+   "region": "Nordeste",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "Escola de Negócios Invictus + IEC A Escola de Negócios é um projeto do Invictus Ensino Médio em parceria com o Instituto Experiência do Cliente (IEC).",
+   "geo_precision": "cidade",
+   "lat": -2.5295,
+   "lon": -44.2964
   },
   {
    "name": "Find a Cofounder, Help or Join a Tech Startup",
@@ -11926,7 +12130,7 @@
    "id": "df68414d07f1",
    "region": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "meetup"
    ],
@@ -11959,11 +12163,11 @@
    "id": "23ca2d913fc6",
    "region": "Sul",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "1ª Imersão Elas Inspiram Empreendedoras que inspiram outras mulheresUm encontro feito para mulheres que empreendem, que estão começando ou que sonham em ter o próprio negócio.",
    "geo_precision": "cidade",
    "lat": -27.5973,
@@ -11993,7 +12197,7 @@
    "id": "28d19f6b5840",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12038,6 +12242,40 @@
    "lon": -38.528
   },
   {
+   "name": "IA que Gera Negócios 2027 | Evento de Inteligência Artificial e Networking",
+   "url": "https://www.sympla.com.br/evento/ia-que-gera-negocios-2027-evento-de-inteligencia-artificial-e-networking/3683282",
+   "source": "sympla",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "description": "IA QUE GERA NEGÓCIOS 2027Evento presencial de Inteligência Artificial para empresários, gestores e profissionais em Fortaleza. O que realmente vai gerar resultados com Inteligência Artificial em 2027? A Inteligência Artificial está transformando a maneira como as empresas operam, competem e crescem. Mas, diante de tantas ferramentas e novidades, surge uma pergunta: o que realmente funciona e quais oportunidades merecem sua atenção? No dia 09 de janeiro de 2027, a Eleven AI vai reunir empresários, gestores e profissionais para uma manhã de conteúdo estratégico, troca de experiências e networkin",
+   "city": "Fortaleza",
+   "state": "CE",
+   "venue": "Merit Offices & Mall",
+   "format": "presencial",
+   "type": "networking",
+   "organizer": "Eleven AI Tecnologia",
+   "image": "https://images.sympla.com.br/6b23249417856.png",
+   "price": "R$ 150",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 1,
+   "date_confirmed": true,
+   "id": "bfad0319f37e",
+   "region": "Nordeste",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "IA QUE GERA NEGÓCIOS 2027Evento presencial de Inteligência Artificial para empresários, gestores e profissionais em Fortaleza. O que realmente vai gerar resultados com Inteligência Artificial em 2027?",
+   "geo_precision": "cidade",
+   "lat": -3.7932,
+   "lon": -38.528
+  },
+  {
    "name": "Curso de Férias Ctrl Young (14 a 17 anos): Crie uma IA que Aprende | Jan/2027",
    "url": "https://www.sympla.com.br/evento/curso-de-ferias-ctrl-young-14-a-17-anos-crie-uma-ia-que-aprende-jan-2027/3675434",
    "source": "sympla",
@@ -12061,11 +12299,11 @@
    "id": "a20ab8f77695",
    "region": "Centro-Oeste",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "E SE SEU FILHO ENSINASSE UMA INTELIGÊNCIA ARTIFICIAL A RECONHECER O MUNDO?Em 5 dias, na Ctrl+Play Goiânia, o aluno treina o próprio modelo de IA, programa uma página web que usa esse modelo e apresenta o projeto no Demo Day.Ele deixa de só…",
    "geo_precision": "cidade",
    "lat": -16.6809,
@@ -12163,7 +12401,7 @@
    "id": "991c63500384",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12196,7 +12434,7 @@
    "id": "9cae5c570f0d",
    "region": "Sudeste",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12205,6 +12443,40 @@
    "geo_precision": "cidade",
    "lat": -19.3411,
    "lon": -39.9483
+  },
+  {
+   "name": "O Poder dos Prompts na Prática: Como Usar a IA para Obter Melhores Resultados",
+   "url": "https://www.sympla.com.br/evento/o-poder-dos-prompts-na-pratica-como-usar-a-ia-para-obter-melhores-resultados/3670837",
+   "source": "sympla",
+   "start_date": "2027-01-13",
+   "end_date": "2027-01-13",
+   "description": "Você já utiliza ferramentas de Inteligência Artificial, mas sente que poderia aproveitar muito mais o potencial delas?Saber fazer as perguntas certas faz toda a diferença! Nesta oficina, você vai aprender como construir e aprimorar prompts — os comandos que orientam as ferramentas de IA — para obter respostas mais relevantes, criativas e alinhadas aos seus objetivos.Com uma abordagem prática, vamos explorar diferentes ferramentas de Inteligência Artificial generativa, conhecer técnicas de elaboração de prompts e experimentar formas de direcionar a IA para atender a diferentes necessidades do d",
+   "city": "Belo Horizonte",
+   "state": "MG",
+   "venue": "Living Hub - Sebrae",
+   "format": "presencial",
+   "type": "evento",
+   "organizer": "Living Hub Sebrae",
+   "image": "https://images.sympla.com.br/6b16aadd497b9.png",
+   "price": "Gratuito",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 1,
+   "date_confirmed": true,
+   "id": "32e0ea992ad0",
+   "region": "Sudeste",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-17",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": false,
+   "summary": "Você já utiliza ferramentas de Inteligência Artificial, mas sente que poderia aproveitar muito mais o potencial delas?Saber fazer as perguntas certas faz toda a diferença!",
+   "geo_precision": "cidade",
+   "lat": -19.9227,
+   "lon": -43.9451
   },
   {
    "name": "Claude e ChatGPT na Prática - Imersão Presencial de IA no Rio de Janeiro",
@@ -12230,7 +12502,7 @@
    "id": "5233d8218870",
    "region": "Sudeste",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12264,7 +12536,7 @@
    "id": "94eab84c1d2f",
    "region": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "meetup"
    ],
@@ -12297,7 +12569,7 @@
    "id": "ab423a090c9a",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12331,7 +12603,7 @@
    "id": "3e306863d457",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12365,7 +12637,7 @@
    "id": "b049c79cf11d",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12374,6 +12646,40 @@
    "geo_precision": "cidade",
    "lat": -22.911,
    "lon": -43.2094
+  },
+  {
+   "name": "Líder Builder - Líderes que não programam, mas querem construir com IA · Workshop Líder Builder",
+   "url": "https://www.sympla.com.br/evento/lider-builder-lideres-que-nao-programam-mas-querem-construir-com-ia-workshop-lider-builder/3684557",
+   "source": "sympla",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-17",
+   "description": "Você e a IA fazem a tarefa inteira a quatro mãos. Você acompanha o trabalho acontecendo, corrige no meio do caminho, e a autoria continua sua. Nessa imersão, você tem tempo de qualidade para aprender com a mão na massa. Desenvolve as suas ideias, vê as soluções das outras pessoas tomarem forma e conversa com um grupo diverso de participantes e facilitadores, cada um puxando o problema de um ângulo diferente.VOCÊ USA IA TODO DIA. E AINDA USA COMO ASSISTENTE.Copia, cola, pergunta, espera. Sente que tem algo maior ali e não consegue nomear. Sobra uma angústia difusa de que o mundo se move numa ve",
+   "city": "São Paulo",
+   "state": "SP",
+   "venue": "Learning Village",
+   "format": "presencial",
+   "type": "workshop",
+   "organizer": "AgenticPeople",
+   "image": "https://images.sympla.com.br/6b2282a216d56.png",
+   "price": "R$ 4.800",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 1,
+   "date_confirmed": true,
+   "id": "9b171cb69be9",
+   "region": "Sudeste",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "Você e a IA fazem a tarefa inteira a quatro mãos. Você acompanha o trabalho acontecendo, corrige no meio do caminho, e a autoria continua sua. Nessa imersão, você tem tempo de qualidade para aprender com a mão na massa.",
+   "geo_precision": "cidade",
+   "lat": -23.5507,
+   "lon": -46.6334
   },
   {
    "name": "Claude para Negócios: IA Aplicada à Produtividade",
@@ -12399,7 +12705,7 @@
    "id": "b3e997b5db61",
    "region": "Sul",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12433,7 +12739,7 @@
    "id": "b8cef047e659",
    "region": "Nordeste",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12467,7 +12773,7 @@
    "id": "4a0ce2f9e5f7",
    "region": "Nordeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12478,19 +12784,19 @@
    "lon": -35.9723
   },
   {
-   "name": "O Poder dos Prompts na Prática: Como Usar a IA para Obter Melhores Resultados",
-   "url": "https://www.sympla.com.br/evento/o-poder-dos-prompts-na-pratica-como-usar-a-ia-para-obter-melhores-resultados/3670837",
+   "name": "IA e Automação na Prática: Como simplificar processos, economizar tempo e transformar pequenos neg",
+   "url": "https://www.sympla.com.br/evento/ia-e-automacao-na-pratica-como-simplificar-processos-economizar-tempo-e-transformar-pequenos-neg/3685399",
    "source": "sympla",
    "start_date": "2027-01-19",
    "end_date": "2027-01-19",
-   "description": "Você já utiliza ferramentas de Inteligência Artificial, mas sente que poderia aproveitar muito mais o potencial delas?Saber fazer as perguntas certas faz toda a diferença! Nesta oficina, você vai aprender como construir e aprimorar prompts — os comandos que orientam as ferramentas de IA — para obter respostas mais relevantes, criativas e alinhadas aos seus objetivos.Com uma abordagem prática, vamos explorar diferentes ferramentas de Inteligência Artificial generativa, conhecer técnicas de elaboração de prompts e experimentar formas de direcionar a IA para atender a diferentes necessidades do d",
+   "description": "Quantas tarefas da sua rotina poderiam ser feitas de forma mais simples, rápida ou até automatizada?A inteligência artificial e as ferramentas de automação estão transformando a maneira como trabalhamos. Atividades repetitivas, processos manuais e tarefas que consomem tempo podem ser repensados com o apoio da tecnologia. Nesta oficina, você vai conhecer possibilidades práticas de aplicação da IA e da automação no dia a dia dos negócios, identificando oportunidades para simplificar processos, otimizar tarefas e melhorar a produtividade.A proposta é sair da teoria e experimentar recursos que pod",
    "city": "Belo Horizonte",
    "state": "MG",
    "venue": "Living Hub - Sebrae",
    "format": "presencial",
    "type": "evento",
    "organizer": "Living Hub Sebrae",
-   "image": "https://images.sympla.com.br/6b16aadd497b9.png",
+   "image": "https://images.sympla.com.br/6b23df52acd69.png",
    "price": "Gratuito",
    "themes": [
     "ia"
@@ -12498,15 +12804,15 @@
    "recurrence": "ocasional",
    "typical_month": 1,
    "date_confirmed": true,
-   "id": "32e0ea992ad0",
+   "id": "61e03507edc6",
    "region": "Sudeste",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
-   "is_new": false,
-   "summary": "Você já utiliza ferramentas de Inteligência Artificial, mas sente que poderia aproveitar muito mais o potencial delas?Saber fazer as perguntas certas faz toda a diferença!",
+   "is_new": true,
+   "summary": "Quantas tarefas da sua rotina poderiam ser feitas de forma mais simples, rápida ou até automatizada?A inteligência artificial e as ferramentas de automação estão transformando a maneira como trabalhamos.",
    "geo_precision": "cidade",
    "lat": -19.9227,
    "lon": -43.9451
@@ -12535,7 +12841,7 @@
    "id": "8f46a5cab9ca",
    "region": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "meetup"
    ],
@@ -12568,7 +12874,7 @@
    "id": "456da107c050",
    "region": "Sudeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12602,7 +12908,7 @@
    "id": "4e8c2fecbad0",
    "region": "Centro-Oeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12636,7 +12942,7 @@
    "id": "27e9331094f4",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12670,7 +12976,7 @@
    "id": "6224b32fc6c7",
    "region": "Sudeste",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12704,11 +13010,11 @@
    "id": "e7262494d472",
    "region": "Nordeste",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Prepare-se para a oficina sobre Redimensionamento de Quadro com IA do terceiro Adapt Labs, realizado pela Adapt Inovação!Neste encontro exclusivo, o tema será \"Redimensionamento de Quadro com IA\" sendo ministrado por Daniel Araújo, CEO da…",
    "geo_precision": "cidade",
    "lat": -3.7932,
@@ -12738,7 +13044,7 @@
    "id": "62ab3f2864fe",
    "region": "Sudeste",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12772,7 +13078,7 @@
    "id": "5c9d0bbff364",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12806,7 +13112,7 @@
    "id": "865ed96b54c4",
    "region": "Sudeste",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12840,7 +13146,7 @@
    "id": "666257318916",
    "region": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "meetup"
    ],
@@ -12873,7 +13179,7 @@
    "id": "116841b290cf",
    "region": "Sul",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12907,7 +13213,7 @@
    "id": "8a1d92075e74",
    "region": "Sudeste",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12941,7 +13247,7 @@
    "id": "3e29d353b471",
    "region": "Sudeste",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -12975,7 +13281,7 @@
    "id": "dda1102d4a20",
    "region": "Nordeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13009,7 +13315,7 @@
    "id": "3d3596118f31",
    "region": "Sul",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13043,7 +13349,7 @@
    "id": "5904651f8cb8",
    "region": "Sudeste",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13077,7 +13383,7 @@
    "id": "3a34125b7032",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13111,7 +13417,7 @@
    "id": "43bf5305917f",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13179,7 +13485,7 @@
    "id": "fcfba7b73bef",
    "region": "Sul",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13213,7 +13519,7 @@
    "id": "69bdb31448d2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13247,7 +13553,7 @@
    "id": "299446b6dc26",
    "region": "Sudeste",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13281,7 +13587,7 @@
    "id": "b8ba41a580b5",
    "region": "Sudeste",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13315,7 +13621,7 @@
    "id": "caede19f080e",
    "region": "Norte",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13349,7 +13655,7 @@
    "id": "826e28e671d1",
    "region": "Sudeste",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13383,7 +13689,7 @@
    "id": "0c9e1f02b0e7",
    "region": "Sudeste",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13417,7 +13723,7 @@
    "id": "8315359133e8",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13451,7 +13757,7 @@
    "id": "0d46a8bbd4be",
    "region": "Sudeste",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13485,7 +13791,7 @@
    "id": "2cb5cda05abd",
    "region": "Sudeste",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13552,7 +13858,7 @@
    "id": "3ffdcbd4f0de",
    "region": "Sudeste",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13586,7 +13892,7 @@
    "id": "cd9a1a304eac",
    "region": "Sudeste",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13620,7 +13926,7 @@
    "id": "fd7ee874cbfb",
    "region": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13628,6 +13934,40 @@
    "summary": "Antes de comprar IA, prepare quem decide. IA com ROI.Do uso à liderança com IA, nas ferramentas que a sua empresa já tem · turma reduzida, até 25 líderesO AI for Leaders da AI Rocks é o treinamento de 16 horas para líderes e diretoria que…",
    "lat": null,
    "lon": null
+  },
+  {
+   "name": "GovTech Amazônia 2027: Conectando governo, startups e empresas para transformar serviços públicos",
+   "url": "https://www.sympla.com.br/evento/govtech-amazonia-2027-conectando-governo-startups-e-empresas-para-transformar-servicos-publicos/3685506",
+   "source": "sympla",
+   "start_date": "2027-02-24",
+   "end_date": "2027-02-24",
+   "description": "O GovTech Amazônia 2027 é um encontro voltado à conexão entre governo, empresas de tecnologia, startups, instituições de ciência e tecnologia e especialistas em inovação pública, com o objetivo de promover a modernização dos serviços públicos por meio da inovação, da transformação digital e das compras públicas para inovação.Realizado pela Fundação Guamá, gestora do Parque de Ciência e Tecnologia Guamá (PCT Guamá) que tem o apoio do Governo do Estado do Pará, o evento reunirá gestores públicos estaduais e municipais, especialistas em regulação, empresas com experiência no atendimento ao setor ",
+   "city": "Belém",
+   "state": "PA",
+   "venue": "Parque de Ciência e Tecnologia Guamá",
+   "format": "presencial",
+   "type": "evento",
+   "organizer": "PCT Guamá",
+   "image": "https://images.sympla.com.br/5f282a0c6a2d9.png",
+   "price": "Gratuito",
+   "themes": [
+    "startups"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 2,
+   "date_confirmed": true,
+   "id": "a71fa6bda706",
+   "region": "Norte",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "O GovTech Amazônia 2027 é um encontro voltado à conexão entre governo, empresas de tecnologia, startups, instituições de ciência e tecnologia e especialistas em inovação pública, com o objetivo de promover a modernização dos serviços…",
+   "geo_precision": "cidade",
+   "lat": -1.4506,
+   "lon": -48.4682
   },
   {
    "name": "Health Summit Latin America 2027",
@@ -13653,7 +13993,7 @@
    "id": "80afa9c23a38",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13687,7 +14027,7 @@
    "id": "799ceef2311c",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13696,6 +14036,40 @@
    "geo_precision": "cidade",
    "lat": -21.5566,
    "lon": -45.4341
+  },
+  {
+   "name": "PRÊMIO EMPREENDEDOR E INOVADOR DA EDUCAÇÃO FÍSICA",
+   "url": "https://www.sympla.com.br/evento/premio-empreendedor-e-inovador-da-educacao-fisica/3616287",
+   "source": "sympla",
+   "start_date": "2027-02-25",
+   "end_date": "2027-02-26",
+   "description": "PRÊMIO EMPREENDEDOR E INOVADOR DA EDUCAÇÃO FÍSICA 2026Dê visibilidade ao seu trabalho, conquiste o reconhecimento que sua trajetória merece e amplie suas oportunidades profissionais. Mais do que uma premiação, esta é a chance de destacar sua iniciativa e contribuir para transformar o futuro da Educação Física, do esporte e da saúde.O evento reconhecerá profissionais, empreendedores, empresas e projetos que se destacam pela inovação, empreendedorismo e impacto positivo no setor. Data: 17/12/2026 a confirmar Local: a confirmar Horário: 9h às 18h Participação gratuita Inscrição até o dia: a confi",
+   "city": "São Paulo",
+   "state": "SP",
+   "venue": "Local a definir",
+   "format": "presencial",
+   "type": "premiacao",
+   "organizer": "FAMÍLIA DO ESPORTE",
+   "image": "https://images.sympla.com.br/6af4c8999e913.png",
+   "price": "Gratuito",
+   "themes": [
+    "startups"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 2,
+   "date_confirmed": true,
+   "id": "21278609800d",
+   "region": "Sudeste",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "PRÊMIO EMPREENDEDOR E INOVADOR DA EDUCAÇÃO FÍSICA 2026Dê visibilidade ao seu trabalho, conquiste o reconhecimento que sua trajetória merece e amplie suas oportunidades profissionais.",
+   "geo_precision": "cidade",
+   "lat": -23.5507,
+   "lon": -46.6334
   },
   {
    "name": "Curso Inteligência Artificial para Marketing Digital",
@@ -13721,7 +14095,7 @@
    "id": "c650108d39e0",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13755,7 +14129,7 @@
    "id": "048af632fad1",
    "region": "Sudeste",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13789,7 +14163,7 @@
    "id": "d9ba26ec0531",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13823,7 +14197,7 @@
    "id": "db0161e083fb",
    "region": "Sudeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13857,7 +14231,7 @@
    "id": "a7f6202d17c4",
    "region": "Sul",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13891,7 +14265,7 @@
    "id": "69e6ff2cc400",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -13900,6 +14274,40 @@
    "geo_precision": "cidade",
    "lat": -7.1216,
    "lon": -34.882
+  },
+  {
+   "name": "HABILITAÇÃO PROFISSIONAL EM GESTOR(A) DE GOVERNANÇA E CIBERSEGURANÇA EM INTELIGÊNCIA ARTIFICIAL",
+   "url": "https://www.sympla.com.br/evento/habilitacao-profissional-em-gestor-a-de-governanca-e-ciberseguranca-em-inteligencia-artificial/3684801",
+   "source": "sympla",
+   "start_date": "2027-03-13",
+   "end_date": "2027-03-14",
+   "description": "Em apenas 2 dias (20 horas), a Habilitação Profissional Executiva em Gestão e Consultoria de Governança e Cibersegurança em Inteligência Artificial oferece uma formação inédita e exclusiva no Brasil, com rigor acadêmico, abordagem prática e certificação vinculada a curso reconhecido pelo MEC (Ministério da Educação do Brasil).Você desenvolverá as competências técnicas e estratégicas necessárias para diagnosticar riscos, estruturar processos, implementar soluções e escalar o uso da Inteligência Artificial em organizações de qualquer setor ou porte, garantindo sua adequação às normas, regulament",
+   "city": "Florianópolis",
+   "state": "SC",
+   "venue": "Square SC",
+   "format": "presencial",
+   "type": "evento",
+   "organizer": "INNOVATION CENTER - IC / Governança Inteligente de IA",
+   "image": "https://images.sympla.com.br/6b22a573b94fa.png",
+   "price": "R$ 5",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 3,
+   "date_confirmed": true,
+   "id": "bfa7c4ff973e",
+   "region": "Sul",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "Em apenas 2 dias (20 horas), a Habilitação Profissional Executiva em Gestão e Consultoria de Governança e Cibersegurança em Inteligência Artificial oferece uma formação inédita e exclusiva no Brasil, com rigor acadêmico, abordagem prática…",
+   "geo_precision": "cidade",
+   "lat": -27.5973,
+   "lon": -48.5496
   },
   {
    "name": "GITEX AI LATAM 2027",
@@ -13917,8 +14325,7 @@
    "image": null,
    "price": null,
    "themes": [
-    "ia",
-    "startups"
+    "ia"
    ],
    "recurrence": "ocasional",
    "typical_month": 3,
@@ -13926,7 +14333,7 @@
    "id": "56105c2a7f0f",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "imprensa"
    ],
@@ -13961,7 +14368,7 @@
    "id": "3e39274d8a6d",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -13995,7 +14402,7 @@
    "id": "754e4c7d931e",
    "region": "Sul",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -14029,7 +14436,7 @@
    "id": "b2b3f7da504a",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -14131,7 +14538,7 @@
    "id": "c6831ab17e1c",
    "region": "Sudeste",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -14165,7 +14572,7 @@
    "id": "cbf10a63c411",
    "region": "Sudeste",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -14199,7 +14606,7 @@
    "id": "7480c9e01061",
    "region": "Sul",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -14233,7 +14640,7 @@
    "id": "3638cf49f5ac",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -14269,7 +14676,7 @@
    "id": "e8bdcb702973",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria",
     "imprensa"
@@ -14304,7 +14711,7 @@
    "id": "0d9935761308",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -14339,7 +14746,7 @@
    "id": "0d32651311f1",
    "region": "Sudeste",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -14374,7 +14781,7 @@
    "id": "b91168ceb321",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -14409,7 +14816,7 @@
    "id": "d3c4e1ad101b",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria",
     "imprensa"
@@ -14444,7 +14851,7 @@
    "id": "68284a88ba24",
    "region": "Sudeste",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -14478,7 +14885,7 @@
    "id": "f79c3f3d0c84",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -14512,7 +14919,7 @@
    "id": "9f5d14384679",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -14546,7 +14953,7 @@
    "id": "f0683dfb77bd",
    "region": "Sul",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -14581,7 +14988,7 @@
    "id": "43f0cc0debb2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -14649,7 +15056,7 @@
    "id": "c7bde5f0962e",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -14718,7 +15125,7 @@
    "id": "d3e25fbeb4e0",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria",
     "imprensa"
@@ -14753,7 +15160,7 @@
    "id": "f421eee799fb",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -14787,7 +15194,7 @@
    "id": "19fa680eab48",
    "region": "Sudeste",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -14821,7 +15228,7 @@
    "id": "8edea95fb0d3",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -14857,7 +15264,7 @@
    "id": "359181f67060",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -14893,7 +15300,7 @@
    "id": "80b15a7b756a",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -14928,7 +15335,7 @@
    "id": "20b4ac508718",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -14962,7 +15369,7 @@
    "id": "769dd7ee9a89",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "sympla"
    ],
@@ -14971,6 +15378,41 @@
    "geo_precision": "cidade",
    "lat": -23.5507,
    "lon": -46.6334
+  },
+  {
+   "name": "FI Brasil Advisor Lab",
+   "url": "https://fi.co/bootcamp/bradvisorlab",
+   "source": "imprensa",
+   "start_date": "2027-10-10",
+   "end_date": "2027-10-10",
+   "description": "Um programa de 10 semanas que conecta startups e o governo no Brasil. Aprenda a validar e vender soluções inovadoras para o setor público utilizando a metodologia do Founder Institute e o Marco Legal para Startups do Brasil.",
+   "city": null,
+   "state": "PR",
+   "venue": null,
+   "format": "presencial",
+   "type": "workshop",
+   "organizer": null,
+   "image": null,
+   "price": null,
+   "themes": [
+    "aceleradoras",
+    "startups"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 10,
+   "date_confirmed": false,
+   "id": "b7d8b311026c",
+   "region": "Sul",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sources": [
+    "imprensa"
+   ],
+   "is_new": true,
+   "summary": "Um programa de 10 semanas que conecta startups e o governo no Brasil. Aprenda a validar e vender soluções inovadoras para o setor público utilizando a metodologia do Founder Institute e o Marco Legal para Startups do Brasil.",
+   "geo_precision": "estado",
+   "lat": -25.429,
+   "lon": -49.271
   },
   {
    "name": "Brazil Tech Summit",
@@ -15066,7 +15508,7 @@
    "id": "44741d0a1ee0",
    "region": "Sudeste",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "imprensa"
    ],
@@ -15075,6 +15517,40 @@
    "geo_precision": "estado",
    "lat": -22.907,
    "lon": -43.173
+  },
+  {
+   "name": "Startup Awards",
+   "url": "https://threads.net/intent/post?text=Startups%20%C3%A9%20eleito%20ve%C3%ADculo%20de%20comunica%C3%A7%C3%A3o%20do%20ano%20no%20Startup%20Awards%20https%3A%2F%2Fstartups.com.br%2Feventos%2Fstartups-e-eleito-veiculo-de-comunicacao-do-ano-no-startup-awards%2F%3Futm_source%3Dthreads%26utm_medium%3Dreferral%26utm_campaign%3Dshare_alongside",
+   "source": "imprensa",
+   "start_date": "2027-11-26",
+   "end_date": "2027-11-27",
+   "description": "O portal Startups foi eleito Veículo de Comunicação de Startups do Ano no Startup Awards 2026, e o fundador Gustavo Brigatto levou o prêmio de Jornalista de Startups – Sudeste, em evento na USP.",
+   "city": null,
+   "state": "SP",
+   "venue": null,
+   "format": "presencial",
+   "type": "premiacao",
+   "organizer": null,
+   "image": null,
+   "price": null,
+   "themes": [
+    "startups"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 11,
+   "date_confirmed": false,
+   "id": "910bb60b8eba",
+   "region": "Sudeste",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sources": [
+    "imprensa"
+   ],
+   "is_new": true,
+   "summary": "O portal Startups foi eleito Veículo de Comunicação de Startups do Ano no Startup Awards 2026, e o fundador Gustavo Brigatto levou o prêmio de Jornalista de Startups – Sudeste, em evento na USP.",
+   "geo_precision": "estado",
+   "lat": -23.55,
+   "lon": -46.633
   },
   {
    "name": "AI Brasil Experience",
@@ -15100,7 +15576,7 @@
    "id": "127bcd9e6aa8",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15122,7 +15598,7 @@
    "venue": null,
    "format": "online",
    "type": "conferencia",
-   "organizer": null,
+   "organizer": "Distrito",
    "image": null,
    "price": null,
    "themes": [
@@ -15134,7 +15610,7 @@
    "id": "cbbc7784f498",
    "region": null,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "imprensa"
    ],
@@ -15168,7 +15644,7 @@
    "id": "6259601533c8",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15203,7 +15679,7 @@
    "id": "81e4b1e9db51",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15237,7 +15713,7 @@
    "id": "918de5c1c57c",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15271,7 +15747,7 @@
    "id": "f15f45b0f1a4",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15305,7 +15781,7 @@
    "id": "cdea682c6c78",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15339,7 +15815,7 @@
    "id": "8a6614891a88",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15373,7 +15849,7 @@
    "id": "4e41c7fdc2b4",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15407,7 +15883,7 @@
    "id": "997e3a77d2c9",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15441,7 +15917,7 @@
    "id": "9e01641154a5",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15477,7 +15953,7 @@
    "id": "ad3d7151ebfc",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15513,7 +15989,7 @@
    "id": "93b822395560",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15547,7 +16023,7 @@
    "id": "96c319db0e3f",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15582,7 +16058,7 @@
    "id": "bea20472466c",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15617,7 +16093,7 @@
    "id": "c900b32d424b",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15651,7 +16127,7 @@
    "id": "1b44c79cf36d",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15686,7 +16162,7 @@
    "id": "c86b22e3a5d3",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15721,7 +16197,7 @@
    "id": "a65e06a97758",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15755,7 +16231,7 @@
    "id": "bfd65412d2fc",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15791,7 +16267,7 @@
    "id": "1b538bcbc787",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15825,7 +16301,7 @@
    "id": "6c9d49086968",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15859,7 +16335,7 @@
    "id": "4996224b767b",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15893,7 +16369,7 @@
    "id": "4124384d8e9b",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15927,7 +16403,7 @@
    "id": "e39d7f2cc771",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15963,7 +16439,7 @@
    "id": "c749c28539f6",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -15997,7 +16473,7 @@
    "id": "85d1536f25df",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16031,7 +16507,7 @@
    "id": "0b9dddef0abd",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16067,7 +16543,7 @@
    "id": "7985dfdd5f52",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16101,7 +16577,7 @@
    "id": "3119fdc0fd01",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16135,7 +16611,7 @@
    "id": "6df5c60c7a51",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16171,7 +16647,7 @@
    "id": "f90fec156584",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16205,7 +16681,7 @@
    "id": "6c70289acdda",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16242,7 +16718,7 @@
    "id": "fefb711f0959",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16277,7 +16753,7 @@
    "id": "30e99c087058",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16312,7 +16788,7 @@
    "id": "d25230420016",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16346,7 +16822,7 @@
    "id": "c29219edf5c2",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16382,7 +16858,7 @@
    "id": "7214de4c4aa9",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16416,7 +16892,7 @@
    "id": "e2c8ac6c0ac2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16451,7 +16927,7 @@
    "id": "445cfcb9456a",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16486,7 +16962,7 @@
    "id": "3943cf9e54c9",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16522,7 +16998,7 @@
    "id": "4d7040da79c6",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16558,7 +17034,7 @@
    "id": "ed9bc740f0d3",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16593,7 +17069,7 @@
    "id": "79f0ed0a0f1c",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16628,7 +17104,7 @@
    "id": "0ad5e4c6f260",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16662,7 +17138,7 @@
    "id": "f817c69774bf",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16697,7 +17173,7 @@
    "id": "ecde2d1d8ebf",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16732,7 +17208,7 @@
    "id": "50b18ff6cfd4",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16767,7 +17243,7 @@
    "id": "e1c2398f4903",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16802,7 +17278,7 @@
    "id": "a7f9e3444301",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16837,7 +17313,7 @@
    "id": "388c91043f6a",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16872,7 +17348,7 @@
    "id": "c97c086aea55",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16906,7 +17382,7 @@
    "id": "a04ac460ac35",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16941,7 +17417,7 @@
    "id": "a01117a671d6",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -16976,7 +17452,7 @@
    "id": "0dae93b6a890",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -17011,7 +17487,7 @@
    "id": "bc157509ced0",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -17045,7 +17521,7 @@
    "id": "515ca25dee60",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -17079,7 +17555,7 @@
    "id": "fb3db41e1e16",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -17115,7 +17591,7 @@
    "id": "dbe495f5e0d5",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -17149,7 +17625,7 @@
    "id": "11d4eef38a0f",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -17184,7 +17660,7 @@
    "id": "d3e146e73ffd",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -17219,7 +17695,7 @@
    "id": "9cbe847e46ef",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -17253,7 +17729,7 @@
    "id": "5b6e4dcf15af",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],
@@ -17288,7 +17764,7 @@
    "id": "517474ae93e8",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "sources": [
     "curadoria"
    ],

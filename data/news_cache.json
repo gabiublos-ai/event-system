@@ -60,7 +60,7 @@
 ]
 },
 "https://ai-insurance-day.distrito.me/?utm_source=site&utm_medium=banner-pag-eventos&utm_campaign=ai-insurance-day-2026&utm_content=": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": [
 {
 "city": null,
@@ -125,6 +125,10 @@
 "date": "2026-12-12",
 "events": []
 },
+"https://exame.com/inteligencia-artificial/skill-no-gemini-como-salvar-o-comando-que-voce-repete-toda-semana-e-reduzir-o-retrabalho/": {
+"date": "2026-12-17",
+"events": []
+},
 "https://exame.com/invest/minhas-financas/inss-libera-novos-pagamentos-nesta-quarta-feira-2-consulte-o-calendario/": {
 "date": "2026-12-02",
 "events": []
@@ -181,6 +185,10 @@
 "date": "2026-11-29",
 "events": []
 },
+"https://exame.com/negocios/fim-da-escala-6x1-7-pontos-de-atencao-para-os-empresarios-a-partir-desta-quarta-feira/": {
+"date": "2026-12-17",
+"events": []
+},
 "https://exame.com/negocios/marketplace-de-criativos-bpool-aposta-em-eventos-e-vai-movimentar-r-250-milhoes-em-2026/": {
 "date": "2026-12-16",
 "events": []
@@ -210,15 +218,19 @@
 "events": []
 },
 "https://finsidersbrasil.com.br/eventos-fintechs-inovacao-2026/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://finsidersbrasil.com.br/eventos/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://finsidersbrasil.com.br/eventos/finsiders-brasil-vence-como-veiculo-de-midia-do-ano-no-open-finance-awards-2026/": {
 "date": "2026-11-27",
+"events": []
+},
+"https://finsidersbrasil.com.br/giro-noticias/professor-do-mit-apresenta-estudo-inedito-sobre-regulacao-ativa-no-sistema-financeiro-em-evento-da-zetta/": {
+"date": "2026-12-17",
 "events": []
 },
 "https://finsidersbrasil.com.br/ia/na-era-da-ia-criterio-e-item-escasso-defende-executivo/": {
@@ -226,7 +238,7 @@
 "events": []
 },
 "https://finsidersbrasil.com.br/inovacao/fintalk-e-carbigdata-vencem-competicao-de-fintechs-da-febraban/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://finsidersbrasil.com.br/noticias-sobre-fintechs/agibank-afunda-1475-e-inter-perde-1298-em-semana-de-aversao-ao-risco/": {
@@ -238,7 +250,7 @@
 "events": []
 },
 "https://finsidersbrasil.com.br/noticias-sobre-fintechs/fiscal-ruim-encarece-dinheiro-para-bancos-e-fintechs-e-limita-credito/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://finsidersbrasil.com.br/regulamentacao/agenda-regulatoria-da-cvm-2027-foca-em-tokenizacao-e-fundos/": {
@@ -290,7 +302,7 @@
 "events": []
 },
 "https://lp.distrito.me/eventos/the-ai-payoff-series-001/?utm_source=site&utm_medium=banner-pag-eventos&utm_campaign=the-ai-payoff-series-001": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://medicinasa.com.br/16-premio-iess/": {
@@ -354,7 +366,7 @@
 "events": []
 },
 "https://querobolsa.com.br/revista/eventos-de-tecnologia-brasil-2027": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": [
 {
 "city": null,
@@ -367,8 +379,7 @@
 "start_date": "2027-03-16",
 "state": "SP",
 "themes": [
-"ia",
-"startups"
+"ia"
 ],
 "url": "https://querobolsa.com.br/revista/eventos-de-tecnologia-brasil-2027"
 },
@@ -425,12 +436,16 @@
 "date": "2026-12-01",
 "events": []
 },
+"https://startupi.com.br/escala-5x2-estreia-no-pico-do-natal-caso-deltan-vai-ao-tse-e-disputa-no-congresso-esquenta/": {
+"date": "2026-12-17",
+"events": []
+},
 "https://startupi.com.br/especial-web-summit-lisboa-o-proximo-cliente-pode-nem-visitar-sua-empresa/": {
 "date": "2026-11-27",
 "events": []
 },
 "https://startupi.com.br/eventos/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startupi.com.br/inovacao-precisa-justificar-a-mudanca-os-principais-aprendizados-do-web-summit-lisboa-2026/": {
@@ -446,71 +461,72 @@
 "events": []
 },
 "https://startups.com.br/agenda/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/agenda/comgas-chamada-de-inovacao-aberta/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/agenda/confira-os-eventos-mais-aguardados-de-novembro/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
+"events": []
+},
+"https://startups.com.br/agenda/diversidade-em-pratica-summit/": {
+"date": "2026-12-17",
+"events": []
+},
+"https://startups.com.br/agenda/fi-brasil-advisor-lab/": {
+"date": "2026-12-17",
 "events": [
 {
 "city": null,
 "date_confirmed": false,
-"description": "O CASE (Conferência Anual de Startups e Empreendedorismo) retorna para mais um ano de conteúdo, networking e atividades pensadas para celebrar o ecossistema de inovação e reunir líderes, investidores, startups e grandes corporações. Com mais de 10 edições, o evento visa conectar marcas a um público altamente qualificado, composto por empreendedores visionários e tomadores de decisão. A próxima edi",
-"end_date": "2026-11-29",
+"description": "A aceleradora Founder Institute lançou o programa FI Brasil Advisor Lab, para equipar participantes para atuarem como conselheiros de startups",
+"end_date": "2027-10-10",
 "format": "presencial",
-"name": "CASE SP",
+"name": "FI Brasil Advisor Lab",
 "source": "imprensa",
-"start_date": "2026-11-28",
-"state": "SP",
+"start_date": "2027-10-10",
+"state": "PR",
 "themes": [
+"aceleradoras",
 "startups"
 ],
-"url": "https://startups.com.br/agenda/confira-os-eventos-mais-aguardados-de-novembro/"
+"url": "https://fi.co/bootcamp/bradvisorlab"
 }
 ]
 },
-"https://startups.com.br/agenda/diversidade-em-pratica-summit/": {
-"date": "2026-11-27",
-"events": []
-},
-"https://startups.com.br/agenda/fi-brasil-advisor-lab/": {
-"date": "2026-11-27",
-"events": []
-},
 "https://startups.com.br/agenda/growth-conference-brasil/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/agenda/gupy-hr-on-the-road-curitiba/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/agenda/innovation-week/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/agenda/navi-startup-lab/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/agenda/premio-french-tech/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/agenda/programa-estrategia-dos-3-pilares/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/artigo/npe-2024-6-anos-depois-maior-feira-de-plasticos-do-mundo-volta-a-acontecer-nos-estados-unidos/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/branded-content/durante-o-startup-summit-replit-anuncia-programa-em-parceria-com-acate/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/coluna/itau-unibanco-abre-inscricoes-para-desafio-nacional-que-vai-destinar-r-1435-milhao-a-ferramentas-gratuitas-de-educacao-financeira/": {
@@ -518,31 +534,31 @@
 "events": []
 },
 "https://startups.com.br/danca-das-cadeiras/nuvemshop-anuncia-duas-novas-liderancas/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/eventos/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/eventos/15-eventos-de-inovacao-que-acontecem-no-2o-semestre/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/eventos/ace-summit-aposta-em-conexoes-para-destravar-negocios-e-investimentos-em-2027/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/eventos/agenda-2026-35-eventos-de-tecnologia-e-inovacao-para-ficar-de-olho/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/eventos/alem-da-faria-lima-serie-do-startups-inspira-discussao-no-startup-summit-2025/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/eventos/aurora-tech-award/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/eventos/aws-america-latina-pode-criar-solucoes-globais-a-partir-de-desafios-locais/": {
@@ -554,7 +570,7 @@
 "events": []
 },
 "https://startups.com.br/eventos/brazil-at-silicon-valley/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/eventos/burocracia-tambem-pode-gerar-inovacao-diz-executivo-do-bradesco/": {
@@ -566,7 +582,7 @@
 "events": []
 },
 "https://startups.com.br/eventos/evento-quer-transformar-niteroi-em-polo-de-startups-da-economia-azul/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/eventos/ha-oportunidades-de-nicho-para-ia-fisica-na-america-latina/": {
@@ -574,15 +590,15 @@
 "events": []
 },
 "https://startups.com.br/eventos/hotmart-anuncia-entrada-em-vibe-coding-com-novo-recurso/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/eventos/hotmart-quer-ampliar-presenca-global-e-levar-evento-para-a-europa/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/eventos/hotmart-quer-ir-alem-do-marketplace-e-ser-infra-para-creators/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/eventos/nem-prender-nem-soltar-como-usar-agentes-de-ia-nas-empresas-com-seguranca/": {
@@ -590,7 +606,7 @@
 "events": []
 },
 "https://startups.com.br/eventos/os-30-eventos-de-inovacao-mais-aguardados-de-2024/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/eventos/pcamp-reuniu-mais-de-3-mil-pessoas-em-sao-paulo-para-discutir-produto/": {
@@ -598,11 +614,11 @@
 "events": []
 },
 "https://startups.com.br/eventos/pitch-reverso-veja-as-propostas-apresentadas-durante-o-case-2026/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/eventos/pitch-reverso/prepare-se-para-ir-ate-o-fim-com-o-dinheiro-que-captou-diz-investidor/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/eventos/startup-summit/apos-pausa-de-dois-anos-darwin-startups-retoma-foco-no-early-stage/": {
@@ -614,7 +630,7 @@
 "events": []
 },
 "https://startups.com.br/eventos/startup-summit/uncover-captacao-e-oportunidade-nao-dependencia/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/eventos/startups-e-eleito-veiculo-de-comunicacao-do-ano-no-startup-awards/": {
@@ -660,11 +676,11 @@
 ]
 },
 "https://startups.com.br/negocios/100-open-startups/por-que-sua-startup-precisa-estar-no-ranking-100-open-startups/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/negocios/30-eventos-tech-para-acompanhar-no-2o-semestre-de-2025/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://startups.com.br/negocios/fintech/revolut-anuncia-board-no-brasil-e-traz-paulo-guedes-para-ele/": {
@@ -692,19 +708,19 @@
 "events": []
 },
 "https://startups.com.br/tag/eventos/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://techcrunch.com/2025/03/21/startups-weekly-wizs-bet-paid-off-in-an-ma-rich-week/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://techcrunch.com/2026/04/23/grab-a-ticket-today-the-first-strictlyvc-of-2026-kicks-off-in-just-a-week-in-san-francisco/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://techcrunch.com/2026/04/24/uber-cto-praveen-neppalli-naga-joins-stacked-strictlyvc-sf-lineup-for-april-30-event/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://techcrunch.com/2026/11/03/the-techcrunch-founder-summit-agenda-is-only-half-the-reason-to-be-in-boston-on-nov-4/": {
@@ -724,7 +740,7 @@
 "events": []
 },
 "https://techcrunch.com/events/strictlyvc-2027-events/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": [
 {
 "city": null,
@@ -742,7 +758,7 @@
 ]
 },
 "https://techcrunch.com/events/techcrunch-founder-summit-2026/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": [
 {
 "city": "Boston",
@@ -838,11 +854,11 @@
 "events": []
 },
 "https://www.bloomberglinea.com.br/brasil/diretor-do-bc-nilton-david-participa-do-bloomberg-linea-summit-nesta-segunda-assista/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://www.bloomberglinea.com.br/brasil/ibovespa-corrige-alta-e-encerra-o-dia-em-leve-queda-dolar-recua-mais-de-7-na-semana/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-brasil-tem-a-melhor-safra-de-unicornios-desde-2021-com-aporte-na-mottu/": {
@@ -869,6 +885,10 @@
 "date": "2026-12-03",
 "events": []
 },
+"https://www.businessinsider.com/laid-off-morgan-stanley-employee-six-month-job-search-diary-2026-12": {
+"date": "2026-12-17",
+"events": []
+},
 "https://www.businessinsider.com/principal-retirement-401k-accounts-access-restored-after-cyber-incident-2026-12": {
 "date": "2026-12-15",
 "events": []
@@ -878,7 +898,7 @@
 "events": []
 },
 "https://www.distrito.me/conteudo/eventos": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": [
 {
 "city": "São Paulo",
@@ -1052,7 +1072,7 @@
 "events": []
 },
 "https://www.jornaldocomercio.com/ge2/noticias/2026/01/1232855-lista-30-eventos-de-empreendedorismo-e-inovacao-para-colocar-na-agenda-em-2026.html": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://www.mobiletime.com.br/noticias/04/12/2026/super-panorama-dez26/": {
@@ -1068,11 +1088,15 @@
 "events": []
 },
 "https://www.nuvemshop.com.br/blog/eventos-de-inovacao/": {
-"date": "2026-11-27",
+"date": "2026-12-17",
 "events": []
 },
 "https://www.theinformation.com/articles/jensen-huangs-congressional-testimony-dominates-busy-week": {
 "date": "2026-12-01",
+"events": []
+},
+"https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week": {
+"date": "2026-12-17",
 "events": []
 },
 "https://www.theinformation.com/articles/oracle-micron-deck-week": {
