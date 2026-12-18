@@ -529,6 +529,10 @@
 "date": "2026-12-17",
 "events": []
 },
+"https://startups.com.br/branded-content/hackathon-colaborativo-da-lenovo-e-da-nvidia-desafia-startups-a-resolver-desafios-com-ia/": {
+"date": "2026-12-18",
+"events": []
+},
 "https://startups.com.br/coluna/itau-unibanco-abre-inscricoes-para-desafio-nacional-que-vai-destinar-r-1435-milhao-a-ferramentas-gratuitas-de-educacao-financeira/": {
 "date": "2026-12-15",
 "events": []
@@ -576,6 +580,27 @@
 "https://startups.com.br/eventos/burocracia-tambem-pode-gerar-inovacao-diz-executivo-do-bradesco/": {
 "date": "2026-12-11",
 "events": []
+},
+"https://startups.com.br/eventos/em-ano-de-transicao-south-summit-brazil-aposta-na-convergencia/": {
+"date": "2026-12-18",
+"events": [
+{
+"city": null,
+"date_confirmed": false,
+"description": "Organização do South Summit Brazil afirma que a continuidade do evento está garantida com a troca de governo no RS. A sexta edição, com foco em inteligência artificial, ocorre de 14 a 16 de abril no Cais Mauá.",
+"end_date": "2027-04-16",
+"format": "presencial",
+"name": "South Summit Brazil",
+"source": "imprensa",
+"start_date": "2027-04-14",
+"state": "RS",
+"themes": [
+"ia",
+"startups"
+],
+"url": "https://www.southsummit.io/e/brazil-2027/en"
+}
+]
 },
 "https://startups.com.br/eventos/esqueca-o-moat-o-negocio-agora-e-defensabilidade/": {
 "date": "2026-12-03",
@@ -688,7 +713,7 @@
 "events": []
 },
 "https://startups.com.br/negocios/fintech/toku-e-dificil-acompanhar-todas-as-mudancas-regulatorias/": {
-"date": "2026-11-27",
+"date": "2026-12-18",
 "events": []
 },
 "https://startups.com.br/negocios/investimento/na-era-da-ia-defensabilidade-vira-principal-preocupacao-de-investidores/": {

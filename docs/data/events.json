@@ -1,12 +1,12 @@
 {
  "meta": {
-  "updated_at": "2026-12-17T14:55-03:00",
-  "total": 516,
+  "updated_at": "2026-12-18T14:42-03:00",
+  "total": 521,
   "sources_raw": {
    "curadoria": 79,
-   "sympla": 2789,
+   "sympla": 2765,
    "eventbrite": 0,
-   "meetup": 1916,
+   "meetup": 1900,
    "even3": 0,
    "doity": 0,
    "imprensa": 15,
@@ -1287,7 +1287,7 @@
    "id": "073707595459",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -1768,7 +1768,7 @@
    "id": "39dc54ff3e42",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -3847,7 +3847,7 @@
    "id": "aa778b63d01c",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -5347,7 +5347,7 @@
    "id": "d2764d245a28",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -6677,7 +6677,7 @@
    "id": "a27adee1aeaf",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -7222,7 +7222,7 @@
    "id": "dd2e31c31f1e",
    "region": "Sul",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -11363,35 +11363,36 @@
    "lon": -45.9327
   },
   {
-   "name": "[Online] Canal .NET News #9: IA, Nuvem, Containers, Dev, Segurança...",
-   "url": "https://www.meetup.com/dotnet-sao-paulo/events/317846493/",
+   "name": "11° Meetup - gRPC x Rest para comunicação entre microservices na AWS",
+   "url": "https://www.meetup.com/tubaraoops/events/317824687/",
    "source": "meetup",
-   "start_date": "2026-12-17",
-   "end_date": "2026-12-17",
-   "description": "\\*\\* Link da transmissão: https://www.youtube.com/watch?v=1nUKov0B4Cw *Canal .NET News #9 IA, Nuvem, Containers, Desenvolvimento, Segurança, Dados, Observabilidade...* Confira neste evento ONLINE e GRATUITO do Canal .NET uma nova discussão sobre notícias e assuntos recentes envolvendo diferentes tecnologias e áreas como Inteligência Artificial, Desenvolvimento, Cybersegurança, Arquitetura de Soluções/Software, Nuvem, Observabilidade, Dados e muito mais!",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-18",
+   "description": "Faaaaala Comunidade! 😃 No **11º Meetup do AWS User Group Tubarão**, teremos mais uma noite para explorar um tema fundamental para quem desenvolve, projeta e opera aplicações distribuídas em ambientes de nuvem: ### ☁️ gRPC x REST **Comunicação entre microsserviços na AWS** Neste encontro, receberemos **Thiago Scoti**, **Backend Software Engineer**, com quatro anos de experiência no desenvolvimento de sistemas de pagamentos, emissão de notas fiscais eletrônicas e ERP, atuando nos segmentos de fintech, healthtech e software corporativo, com foco em microsserviços, System Design, escalabilidade e ",
    "city": null,
    "state": null,
    "venue": null,
    "format": "online",
    "type": "meetup",
-   "organizer": ".NET São Paulo",
+   "organizer": "AWS User Group Tubarão",
    "image": "/images/fallbacks/redesign/group-cover-2-square.webp",
    "price": "Gratuito",
    "themes": [
-    "ia"
+    "fintech",
+    "healthtech"
    ],
    "recurrence": "ocasional",
    "typical_month": 12,
    "date_confirmed": true,
-   "id": "483f0cdb7d8a",
+   "id": "ceb40d2e3399",
    "region": null,
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
    "sources": [
     "meetup"
    ],
    "is_new": true,
-   "summary": "\\*\\* Link da transmissão: https://www.youtube.com/watch?v=1nUKov0B4Cw *Canal .NET News #9 IA, Nuvem, Containers, Desenvolvimento, Segurança, Dados, Observabilidade...* Confira neste evento ONLINE e GRATUITO do Canal .NET uma nova discussão…",
+   "summary": "Faaaaala Comunidade! 😃 No **11º Meetup do AWS User Group Tubarão**, teremos mais uma noite para explorar um tema fundamental para quem desenvolve, projeta e opera aplicações distribuídas em ambientes de nuvem: ### ☁️ gRPC x REST…",
    "lat": null,
    "lon": null
   },
@@ -11420,7 +11421,7 @@
    "id": "853d77d34e6b",
    "region": "Sudeste",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "meetup"
    ],
@@ -11454,7 +11455,7 @@
    "id": "5a6f4b7680ba",
    "region": "Sudeste",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -11488,7 +11489,7 @@
    "id": "d9bf6ece0032",
    "region": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "meetup"
    ],
@@ -11521,7 +11522,7 @@
    "id": "0f7bda9e758d",
    "region": "Nordeste",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -11555,7 +11556,7 @@
    "id": "85fd7d0a91fc",
    "region": "Sudeste",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -11600,6 +11601,39 @@
    "lon": -47.8828
   },
   {
+   "name": "[Online] Canal .NET News #9: IA, Nuvem, Containers, Dev, Segurança...",
+   "url": "https://www.meetup.com/azure-talks/events/317846596/",
+   "source": "meetup",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-18",
+   "description": "\\*\\* Link da transmissão: https://www.youtube.com/watch?v=1nUKov0B4Cw *Canal .NET News #9 IA, Nuvem, Containers, Desenvolvimento, Segurança, Dados, Observabilidade...* Confira neste evento ONLINE e GRATUITO do Canal .NET uma nova discussão sobre notícias e assuntos recentes envolvendo diferentes tecnologias e áreas como Inteligência Artificial, Desenvolvimento, Cybersegurança, Arquitetura de Soluções/Software, Nuvem, Observabilidade, Dados e muito mais!",
+   "city": null,
+   "state": null,
+   "venue": null,
+   "format": "online",
+   "type": "meetup",
+   "organizer": "Azure Talks",
+   "image": "/images/fallbacks/redesign/group-cover-4-square.webp",
+   "price": "Gratuito",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 12,
+   "date_confirmed": true,
+   "id": "483f0cdb7d8a",
+   "region": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
+   "sources": [
+    "meetup"
+   ],
+   "is_new": true,
+   "summary": "\\*\\* Link da transmissão: https://www.youtube.com/watch?v=1nUKov0B4Cw *Canal .NET News #9 IA, Nuvem, Containers, Desenvolvimento, Segurança, Dados, Observabilidade...* Confira neste evento ONLINE e GRATUITO do Canal .NET uma nova discussão…",
+   "lat": null,
+   "lon": null
+  },
+  {
    "name": "IA: Inteligência Artística - Exposição dos Alunos de Desenho do Instituto Isaías Amado",
    "url": "https://www.sympla.com.br/evento/ia-inteligencia-artistica-exposicao-dos-alunos-de-desenho-do-instituto-isaias-amado/3676384",
    "source": "sympla",
@@ -11623,7 +11657,7 @@
    "id": "ac7bf1ba54ee",
    "region": "Sudeste",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -11657,7 +11691,7 @@
    "id": "f63875f19d13",
    "region": "Sudeste",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -11691,7 +11725,7 @@
    "id": "f5971b549a88",
    "region": "Sudeste",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -11725,7 +11759,7 @@
    "id": "11ef1c4216e3",
    "region": "Sudeste",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -11759,7 +11793,7 @@
    "id": "e730400e1697",
    "region": null,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "meetup"
    ],
@@ -11792,7 +11826,7 @@
    "id": "4c8fae2485a0",
    "region": "Nordeste",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -11815,7 +11849,7 @@
    "format": "presencial",
    "type": "workshop",
    "organizer": "ToT Marketing",
-   "image": "https://images.sympla.com.br/6b240e3ab70e0.jpg",
+   "image": "https://images.sympla.com.br/6b24330f3ef3b.jpg",
    "price": "Pago (valor no site)",
    "themes": [
     "ia"
@@ -11826,7 +11860,7 @@
    "id": "1083a5e6c0b9",
    "region": "Norte",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -11860,7 +11894,7 @@
    "id": "94d47085e83a",
    "region": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "meetup"
    ],
@@ -11893,7 +11927,7 @@
    "id": "c6e4bf7befd6",
    "region": "Sul",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -11928,7 +11962,7 @@
    "id": "02a9415343e7",
    "region": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "meetup"
    ],
@@ -11961,7 +11995,7 @@
    "id": "7a52a1c33aef",
    "region": "Sudeste",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -11995,7 +12029,7 @@
    "id": "8515e98b3783",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12029,7 +12063,7 @@
    "id": "d9911978c0ff",
    "region": "Nordeste",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12063,12 +12097,45 @@
    "id": "c5220d90bb0f",
    "region": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "meetup"
    ],
    "is_new": true,
    "summary": "**JOINING LINK - [https://streamyard.com/watch/vAmAydUjpY6K](https://streamyard.com/watch/vAmAydUjpY6K)** **A free, live preview of the ODSC AI Accelerator: the six-week cohort that takes you from using AI to building it.** The next wave…",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "name": "How to Build Your Personal Brand with AI in 2027",
+   "url": "https://www.meetup.com/sao-paulo-startup-idea-to-ipo/events/317858504/",
+   "source": "meetup",
+   "start_date": "2027-01-06",
+   "end_date": "2027-01-06",
+   "description": "This event is being promoted by many groups. Our meetup group is participating by promoting this event. This event is organized by Albert's List. Our meetup group is collaborating by promoting this event. This is an online event. Attendees can be located anywhere in the world! This event is FREE to attend! In order to attend, please register here: [https://www.eventbrite.com/e/how-to-build-your-personal-brand-with-ai-in-2027-tickets-2000801348694?aff=oddtdtcreator&keep_tld=true](https://www.eventbrite.com/e/how-to-build-your-personal-brand-with-ai-in-2027-tickets-2000801348694?aff=oddtdtcreato",
+   "city": null,
+   "state": null,
+   "venue": null,
+   "format": "online",
+   "type": "meetup",
+   "organizer": "São Paulo Startup: Idea to IPO",
+   "image": "/images/fallbacks/redesign/group-cover-3-square.webp",
+   "price": "Gratuito",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 1,
+   "date_confirmed": true,
+   "id": "b2686c21b454",
+   "region": null,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "sources": [
+    "meetup"
+   ],
+   "is_new": true,
+   "summary": "This event is being promoted by many groups. Our meetup group is participating by promoting this event. This event is organized by Albert's List. Our meetup group is collaborating by promoting this event. This is an online event.",
    "lat": null,
    "lon": null
   },
@@ -12096,7 +12163,7 @@
    "id": "3643d0846ca4",
    "region": "Nordeste",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12130,7 +12197,7 @@
    "id": "df68414d07f1",
    "region": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "meetup"
    ],
@@ -12163,7 +12230,7 @@
    "id": "23ca2d913fc6",
    "region": "Sul",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12197,7 +12264,7 @@
    "id": "28d19f6b5840",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12265,7 +12332,7 @@
    "id": "bfad0319f37e",
    "region": "Nordeste",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12299,7 +12366,7 @@
    "id": "a20ab8f77695",
    "region": "Centro-Oeste",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12401,7 +12468,7 @@
    "id": "991c63500384",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12409,6 +12476,40 @@
    "summary": "Treinamento com sessões de 04 horas on-line/ao vivo com nossos consultores certificados internacionalmente com Black Belt pela EXIN/LSS Academy.A metodologia Modelo Híbrido – Lean Six Sigma + Agile + Design Thinking + AI é uma abordagem…",
    "lat": null,
    "lon": null
+  },
+  {
+   "name": "Agentes de IA | Aplicado",
+   "url": "https://www.sympla.com.br/evento/agentes-de-ia-aplicado/3686235",
+   "source": "sympla",
+   "start_date": "2027-01-12",
+   "end_date": "2027-01-12",
+   "description": "Compre ingressos para Agentes de IA | Aplicado em Eldorado do sul dia 26/01. Confira os melhores eventos da Sympla!",
+   "city": "Eldorado do sul",
+   "state": "RS",
+   "venue": "Corporativo ",
+   "format": "presencial",
+   "type": "evento",
+   "organizer": "Grupo Panvel",
+   "image": "https://images.sympla.com.br/6b252f841de2e.png",
+   "price": "Gratuito",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 1,
+   "date_confirmed": true,
+   "id": "e75a36695ed8",
+   "region": "Sul",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "Compre ingressos para Agentes de IA | Aplicado em Eldorado do sul dia 26/01. Confira os melhores eventos da Sympla!",
+   "geo_precision": "cidade",
+   "lat": -29.9976,
+   "lon": -51.3064
   },
   {
    "name": "Certificação Defense IA LINHARES",
@@ -12434,7 +12535,7 @@
    "id": "9cae5c570f0d",
    "region": "Sudeste",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12468,7 +12569,7 @@
    "id": "32e0ea992ad0",
    "region": "Sudeste",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12502,7 +12603,7 @@
    "id": "5233d8218870",
    "region": "Sudeste",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12536,7 +12637,7 @@
    "id": "94eab84c1d2f",
    "region": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "meetup"
    ],
@@ -12569,7 +12670,7 @@
    "id": "ab423a090c9a",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12603,7 +12704,7 @@
    "id": "3e306863d457",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12637,7 +12738,7 @@
    "id": "b049c79cf11d",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12671,7 +12772,7 @@
    "id": "9b171cb69be9",
    "region": "Sudeste",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12705,7 +12806,7 @@
    "id": "b3e997b5db61",
    "region": "Sul",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12739,7 +12840,7 @@
    "id": "b8cef047e659",
    "region": "Nordeste",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12773,7 +12874,7 @@
    "id": "4a0ce2f9e5f7",
    "region": "Nordeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12807,7 +12908,7 @@
    "id": "61e03507edc6",
    "region": "Sudeste",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12841,7 +12942,7 @@
    "id": "8f46a5cab9ca",
    "region": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "meetup"
    ],
@@ -12874,7 +12975,7 @@
    "id": "456da107c050",
    "region": "Sudeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12908,7 +13009,7 @@
    "id": "4e8c2fecbad0",
    "region": "Centro-Oeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12942,7 +13043,7 @@
    "id": "27e9331094f4",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12976,7 +13077,7 @@
    "id": "6224b32fc6c7",
    "region": "Sudeste",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -12985,6 +13086,40 @@
    "geo_precision": "cidade",
    "lat": -19.9227,
    "lon": -43.9451
+  },
+  {
+   "name": "IA na Prática: cases reais de empresários com IA",
+   "url": "https://www.sympla.com.br/evento/ia-na-pratica-cases-reais-de-empresarios-com-ia/3686350",
+   "source": "sympla",
+   "start_date": "2027-01-20",
+   "end_date": "2027-01-21",
+   "description": "1ª edição · vagas limitadas Como empresários de verdade estão usando inteligência artificial no negócio Cinco donos de empresa contam, sem filtro, o problema que tinham, como resolveram com inteligência artificial, o que mudou no dia a dia e o que ainda falta resolver. Nada de palestra teórica: são cases reais, contados por quem fez. Depois de cada apresentação, a plateia faz perguntas, troca ideias e ajuda o empresário a pensar nos desafios de hoje. Você sai com exemplos concretos e caminhos práticos para aplicar IA na sua empresa. Como funciona 5 cases apresentados pelo próprio empresário15 ",
+   "city": "Uberlândia",
+   "state": "MG",
+   "venue": "Casarão Beer Pub",
+   "format": "presencial",
+   "type": "evento",
+   "organizer": "Cardápio de Turismo",
+   "image": "https://images.sympla.com.br/6b2551a11bc11.png",
+   "price": "Pago (valor no site)",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 1,
+   "date_confirmed": true,
+   "id": "26ed91482dbf",
+   "region": "Sudeste",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "1ª edição · vagas limitadas Como empresários de verdade estão usando inteligência artificial no negócio Cinco donos de empresa contam, sem filtro, o problema que tinham, como resolveram com inteligência artificial, o que mudou no dia a dia…",
+   "geo_precision": "cidade",
+   "lat": -18.919,
+   "lon": -48.277
   },
   {
    "name": "3º Adapt Labs - Redimensionamento de Quadro com IA",
@@ -13010,7 +13145,7 @@
    "id": "e7262494d472",
    "region": "Nordeste",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13044,7 +13179,7 @@
    "id": "62ab3f2864fe",
    "region": "Sudeste",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13053,6 +13188,39 @@
    "geo_precision": "cidade",
    "lat": -20.2796,
    "lon": -40.315
+  },
+  {
+   "name": "FinOps Copilot: O Agente que Vigia sua Fatura do Azure Enquanto Você Dorme",
+   "url": "https://www.meetup.com/microsoft-reactor-sao-paulo/events/317658626/",
+   "source": "meetup",
+   "start_date": "2027-01-21",
+   "end_date": "2027-01-21",
+   "description": "E se você tivesse um agente inteligente monitorando os custos do seu ambiente Azure, identificando desperdícios e alertando sobre gastos inesperados, mesmo enquanto você dorme? Nesta sessão, vamos explorar como usar Inteligência Artificial, Microsoft Copilot e Azure Cost Management para criar um FinOps Copilot capaz de acompanhar o consumo de recursos, identificar oportunidades de otimização e ajudar a controlar os custos na nuvem. Com uma demonstração prática, você vai entender como os agentes de IA podem tornar a gestão financeira do Azure mais inteligente, automatizada e proativa. Menos des",
+   "city": null,
+   "state": null,
+   "venue": null,
+   "format": "online",
+   "type": "meetup",
+   "organizer": "Microsoft Reactor São Paulo",
+   "image": "/images/fallbacks/redesign/group-cover-2-square.webp",
+   "price": "Gratuito",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 1,
+   "date_confirmed": true,
+   "id": "136fcb618d2a",
+   "region": null,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "sources": [
+    "meetup"
+   ],
+   "is_new": true,
+   "summary": "E se você tivesse um agente inteligente monitorando os custos do seu ambiente Azure, identificando desperdícios e alertando sobre gastos inesperados, mesmo enquanto você dorme?",
+   "lat": null,
+   "lon": null
   },
   {
    "name": "Gestão Estratégica de Objetivos e Resultados com OKR + Liderança + IA",
@@ -13078,7 +13246,7 @@
    "id": "5c9d0bbff364",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13112,7 +13280,7 @@
    "id": "865ed96b54c4",
    "region": "Sudeste",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13146,7 +13314,7 @@
    "id": "666257318916",
    "region": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "meetup"
    ],
@@ -13179,7 +13347,7 @@
    "id": "116841b290cf",
    "region": "Sul",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13213,11 +13381,11 @@
    "id": "8a1d92075e74",
    "region": "Sudeste",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Resenha dos Sócios — Imersão Founder Led GrowthUm sábado, 8 horas, em Ribeirão Preto.",
    "geo_precision": "cidade",
    "lat": -21.178,
@@ -13247,7 +13415,7 @@
    "id": "3e29d353b471",
    "region": "Sudeste",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13281,7 +13449,7 @@
    "id": "dda1102d4a20",
    "region": "Nordeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13315,7 +13483,7 @@
    "id": "3d3596118f31",
    "region": "Sul",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13349,7 +13517,7 @@
    "id": "5904651f8cb8",
    "region": "Sudeste",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13383,7 +13551,7 @@
    "id": "3a34125b7032",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13417,7 +13585,7 @@
    "id": "43bf5305917f",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13485,7 +13653,7 @@
    "id": "fcfba7b73bef",
    "region": "Sul",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13519,7 +13687,7 @@
    "id": "69bdb31448d2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13553,7 +13721,7 @@
    "id": "299446b6dc26",
    "region": "Sudeste",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13587,7 +13755,7 @@
    "id": "b8ba41a580b5",
    "region": "Sudeste",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13621,7 +13789,7 @@
    "id": "caede19f080e",
    "region": "Norte",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13655,7 +13823,7 @@
    "id": "826e28e671d1",
    "region": "Sudeste",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13689,7 +13857,7 @@
    "id": "0c9e1f02b0e7",
    "region": "Sudeste",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13723,7 +13891,7 @@
    "id": "8315359133e8",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13757,7 +13925,7 @@
    "id": "0d46a8bbd4be",
    "region": "Sudeste",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13791,11 +13959,11 @@
    "id": "2cb5cda05abd",
    "region": "Sudeste",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Heliópolis recebe evento gratuito que une empreendedorismo, tecnologia e inovação para jovens e empreendedoresIniciativa da Federação Paulista de Esportes & Fitness - FPEFIT em parceria com a CUFA – Central Única das Favelas, promoverá…",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -13858,7 +14026,7 @@
    "id": "3ffdcbd4f0de",
    "region": "Sudeste",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13892,7 +14060,7 @@
    "id": "cd9a1a304eac",
    "region": "Sudeste",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13926,7 +14094,7 @@
    "id": "fd7ee874cbfb",
    "region": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13959,7 +14127,7 @@
    "id": "a71fa6bda706",
    "region": "Norte",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -13993,7 +14161,7 @@
    "id": "80afa9c23a38",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14027,7 +14195,7 @@
    "id": "799ceef2311c",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14061,7 +14229,7 @@
    "id": "21278609800d",
    "region": "Sudeste",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14095,7 +14263,7 @@
    "id": "c650108d39e0",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14129,7 +14297,7 @@
    "id": "048af632fad1",
    "region": "Sudeste",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14163,7 +14331,7 @@
    "id": "d9ba26ec0531",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14197,7 +14365,7 @@
    "id": "db0161e083fb",
    "region": "Sudeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14231,7 +14399,7 @@
    "id": "a7f6202d17c4",
    "region": "Sul",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14265,7 +14433,7 @@
    "id": "69e6ff2cc400",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14274,6 +14442,40 @@
    "geo_precision": "cidade",
    "lat": -7.1216,
    "lon": -34.882
+  },
+  {
+   "name": "Software VMS Defense IA v4 Vídeomonitoramento",
+   "url": "https://www.sympla.com.br/evento/software-vms-defense-ia-v4-videomonitoramento/3686324",
+   "source": "sympla",
+   "start_date": "2027-03-09",
+   "end_date": "2027-03-12",
+   "description": "O participante/aluno deverá:• Levar notebook : Especificação Mínima 8 Gb RAM Livre Processador Core i5 de 7ª geração em diante.• Realizar antecipadamente, alguns cursos que são pré-requisitos obrigatórios e estão disponíveis na Plataforma de Treinamentos da Intelbras Cursos Intelbras e devem ser concluídas em até 1 dia antes do início da certificação.Este curso proporciona uma formação técnica na instalação, configuração e operação do Intelbras Defense IA V4.0 abordando as configurações iniciais básicas, boas práticas de instalação de configuração e segurança da informação. Criação e gerenciam",
+   "city": "Rio de Janeiro",
+   "state": "RJ",
+   "venue": "LOJA INTELBRAS TELMAX MATRIZ",
+   "format": "presencial",
+   "type": "evento",
+   "organizer": "Telmax Security",
+   "image": "https://images.sympla.com.br/6b254911ae63b.png",
+   "price": "Pago (valor no site)",
+   "themes": [
+    "ia"
+   ],
+   "recurrence": "ocasional",
+   "typical_month": 3,
+   "date_confirmed": true,
+   "id": "cfe637ecec45",
+   "region": "Sudeste",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "sources": [
+    "sympla"
+   ],
+   "is_new": true,
+   "summary": "O participante/aluno deverá:• Levar notebook : Especificação Mínima 8 Gb RAM Livre Processador Core i5 de 7ª geração em diante.• Realizar antecipadamente, alguns cursos que são pré-requisitos obrigatórios e estão disponíveis na Plataforma…",
+   "geo_precision": "cidade",
+   "lat": -22.911,
+   "lon": -43.2094
   },
   {
    "name": "HABILITAÇÃO PROFISSIONAL EM GESTOR(A) DE GOVERNANÇA E CIBERSEGURANÇA EM INTELIGÊNCIA ARTIFICIAL",
@@ -14299,7 +14501,7 @@
    "id": "bfa7c4ff973e",
    "region": "Sul",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14333,7 +14535,7 @@
    "id": "56105c2a7f0f",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "imprensa"
    ],
@@ -14368,7 +14570,7 @@
    "id": "3e39274d8a6d",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -14402,7 +14604,7 @@
    "id": "754e4c7d931e",
    "region": "Sul",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14436,7 +14638,7 @@
    "id": "b2b3f7da504a",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14538,7 +14740,7 @@
    "id": "c6831ab17e1c",
    "region": "Sudeste",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14572,7 +14774,7 @@
    "id": "cbf10a63c411",
    "region": "Sudeste",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14606,7 +14808,7 @@
    "id": "7480c9e01061",
    "region": "Sul",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14640,7 +14842,7 @@
    "id": "3638cf49f5ac",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14656,7 +14858,7 @@
    "source": "curadoria",
    "start_date": "2027-04-14",
    "end_date": "2027-04-16",
-   "description": "O South Summit Brazil é um encontro internacional que conecta startups, investidores, empresas e profissionais do ecossistema de inovação.",
+   "description": "Organização do South Summit Brazil afirma que a continuidade do evento está garantida com a troca de governo no RS. A sexta edição, com foco em inteligência artificial, ocorre de 14 a 16 de abril no Cais Mauá.",
    "city": "Porto Alegre",
    "state": "RS",
    "venue": "Cais Mauá",
@@ -14676,13 +14878,13 @@
    "id": "e8bdcb702973",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria",
     "imprensa"
    ],
    "is_new": false,
-   "summary": "O South Summit Brazil é um encontro internacional que conecta startups, investidores, empresas e profissionais do ecossistema de inovação.",
+   "summary": "Organização do South Summit Brazil afirma que a continuidade do evento está garantida com a troca de governo no RS. A sexta edição, com foco em inteligência artificial, ocorre de 14 a 16 de abril no Cais Mauá.",
    "geo_precision": "cidade",
    "lat": -30.0325,
    "lon": -51.2304
@@ -14711,7 +14913,7 @@
    "id": "0d9935761308",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14746,7 +14948,7 @@
    "id": "0d32651311f1",
    "region": "Sudeste",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14781,7 +14983,7 @@
    "id": "b91168ceb321",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -14816,7 +15018,7 @@
    "id": "d3c4e1ad101b",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria",
     "imprensa"
@@ -14851,7 +15053,7 @@
    "id": "68284a88ba24",
    "region": "Sudeste",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14885,7 +15087,7 @@
    "id": "f79c3f3d0c84",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -14919,7 +15121,7 @@
    "id": "9f5d14384679",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -14953,7 +15155,7 @@
    "id": "f0683dfb77bd",
    "region": "Sul",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -14988,7 +15190,7 @@
    "id": "43f0cc0debb2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -15056,7 +15258,7 @@
    "id": "c7bde5f0962e",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -15125,7 +15327,7 @@
    "id": "d3e25fbeb4e0",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria",
     "imprensa"
@@ -15160,7 +15362,7 @@
    "id": "f421eee799fb",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -15194,7 +15396,7 @@
    "id": "19fa680eab48",
    "region": "Sudeste",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -15228,7 +15430,7 @@
    "id": "8edea95fb0d3",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -15264,7 +15466,7 @@
    "id": "359181f67060",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -15300,7 +15502,7 @@
    "id": "80b15a7b756a",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -15335,7 +15537,7 @@
    "id": "20b4ac508718",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -15369,7 +15571,7 @@
    "id": "769dd7ee9a89",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "sympla"
    ],
@@ -15404,7 +15606,7 @@
    "id": "b7d8b311026c",
    "region": "Sul",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "imprensa"
    ],
@@ -15508,7 +15710,7 @@
    "id": "44741d0a1ee0",
    "region": "Sudeste",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "imprensa"
    ],
@@ -15517,40 +15719,6 @@
    "geo_precision": "estado",
    "lat": -22.907,
    "lon": -43.173
-  },
-  {
-   "name": "Startup Awards",
-   "url": "https://threads.net/intent/post?text=Startups%20%C3%A9%20eleito%20ve%C3%ADculo%20de%20comunica%C3%A7%C3%A3o%20do%20ano%20no%20Startup%20Awards%20https%3A%2F%2Fstartups.com.br%2Feventos%2Fstartups-e-eleito-veiculo-de-comunicacao-do-ano-no-startup-awards%2F%3Futm_source%3Dthreads%26utm_medium%3Dreferral%26utm_campaign%3Dshare_alongside",
-   "source": "imprensa",
-   "start_date": "2027-11-26",
-   "end_date": "2027-11-27",
-   "description": "O portal Startups foi eleito Veículo de Comunicação de Startups do Ano no Startup Awards 2026, e o fundador Gustavo Brigatto levou o prêmio de Jornalista de Startups – Sudeste, em evento na USP.",
-   "city": null,
-   "state": "SP",
-   "venue": null,
-   "format": "presencial",
-   "type": "premiacao",
-   "organizer": null,
-   "image": null,
-   "price": null,
-   "themes": [
-    "startups"
-   ],
-   "recurrence": "ocasional",
-   "typical_month": 11,
-   "date_confirmed": false,
-   "id": "910bb60b8eba",
-   "region": "Sudeste",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
-   "sources": [
-    "imprensa"
-   ],
-   "is_new": true,
-   "summary": "O portal Startups foi eleito Veículo de Comunicação de Startups do Ano no Startup Awards 2026, e o fundador Gustavo Brigatto levou o prêmio de Jornalista de Startups – Sudeste, em evento na USP.",
-   "geo_precision": "estado",
-   "lat": -23.55,
-   "lon": -46.633
   },
   {
    "name": "AI Brasil Experience",
@@ -15576,7 +15744,7 @@
    "id": "127bcd9e6aa8",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -15598,7 +15766,7 @@
    "venue": null,
    "format": "online",
    "type": "conferencia",
-   "organizer": "Distrito",
+   "organizer": null,
    "image": null,
    "price": null,
    "themes": [
@@ -15610,7 +15778,7 @@
    "id": "cbbc7784f498",
    "region": null,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "imprensa"
    ],
@@ -15644,7 +15812,7 @@
    "id": "6259601533c8",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -15679,7 +15847,7 @@
    "id": "81e4b1e9db51",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -15713,7 +15881,7 @@
    "id": "918de5c1c57c",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -15747,7 +15915,7 @@
    "id": "f15f45b0f1a4",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -15781,7 +15949,7 @@
    "id": "cdea682c6c78",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -15815,7 +15983,7 @@
    "id": "8a6614891a88",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -15849,7 +16017,7 @@
    "id": "4e41c7fdc2b4",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -15883,7 +16051,7 @@
    "id": "997e3a77d2c9",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -15917,7 +16085,7 @@
    "id": "9e01641154a5",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -15953,7 +16121,7 @@
    "id": "ad3d7151ebfc",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -15989,7 +16157,7 @@
    "id": "93b822395560",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16023,7 +16191,7 @@
    "id": "96c319db0e3f",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16058,7 +16226,7 @@
    "id": "bea20472466c",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16093,7 +16261,7 @@
    "id": "c900b32d424b",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16127,7 +16295,7 @@
    "id": "1b44c79cf36d",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16162,7 +16330,7 @@
    "id": "c86b22e3a5d3",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16197,7 +16365,7 @@
    "id": "a65e06a97758",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16231,7 +16399,7 @@
    "id": "bfd65412d2fc",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16267,7 +16435,7 @@
    "id": "1b538bcbc787",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16301,7 +16469,7 @@
    "id": "6c9d49086968",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16335,7 +16503,7 @@
    "id": "4996224b767b",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16369,7 +16537,7 @@
    "id": "4124384d8e9b",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16403,7 +16571,7 @@
    "id": "e39d7f2cc771",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16439,7 +16607,7 @@
    "id": "c749c28539f6",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16473,7 +16641,7 @@
    "id": "85d1536f25df",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16507,7 +16675,7 @@
    "id": "0b9dddef0abd",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16543,7 +16711,7 @@
    "id": "7985dfdd5f52",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16577,7 +16745,7 @@
    "id": "3119fdc0fd01",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16611,7 +16779,7 @@
    "id": "6df5c60c7a51",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16647,7 +16815,7 @@
    "id": "f90fec156584",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16681,7 +16849,7 @@
    "id": "6c70289acdda",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16718,7 +16886,7 @@
    "id": "fefb711f0959",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16753,7 +16921,7 @@
    "id": "30e99c087058",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16788,7 +16956,7 @@
    "id": "d25230420016",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16822,7 +16990,7 @@
    "id": "c29219edf5c2",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16858,7 +17026,7 @@
    "id": "7214de4c4aa9",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16892,7 +17060,7 @@
    "id": "e2c8ac6c0ac2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16927,7 +17095,7 @@
    "id": "445cfcb9456a",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16962,7 +17130,7 @@
    "id": "3943cf9e54c9",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -16998,7 +17166,7 @@
    "id": "4d7040da79c6",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17034,7 +17202,7 @@
    "id": "ed9bc740f0d3",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17069,7 +17237,7 @@
    "id": "79f0ed0a0f1c",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17104,7 +17272,7 @@
    "id": "0ad5e4c6f260",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17138,7 +17306,7 @@
    "id": "f817c69774bf",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17173,7 +17341,7 @@
    "id": "ecde2d1d8ebf",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17208,7 +17376,7 @@
    "id": "50b18ff6cfd4",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17243,7 +17411,7 @@
    "id": "e1c2398f4903",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17278,7 +17446,7 @@
    "id": "a7f9e3444301",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17313,7 +17481,7 @@
    "id": "388c91043f6a",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17348,7 +17516,7 @@
    "id": "c97c086aea55",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17382,7 +17550,7 @@
    "id": "a04ac460ac35",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17417,7 +17585,7 @@
    "id": "a01117a671d6",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17452,7 +17620,7 @@
    "id": "0dae93b6a890",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17487,7 +17655,7 @@
    "id": "bc157509ced0",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17521,7 +17689,7 @@
    "id": "515ca25dee60",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17555,7 +17723,7 @@
    "id": "fb3db41e1e16",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17591,7 +17759,7 @@
    "id": "dbe495f5e0d5",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17625,7 +17793,7 @@
    "id": "11d4eef38a0f",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17660,7 +17828,7 @@
    "id": "d3e146e73ffd",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17695,7 +17863,7 @@
    "id": "9cbe847e46ef",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17729,7 +17897,7 @@
    "id": "5b6e4dcf15af",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],
@@ -17764,7 +17932,7 @@
    "id": "517474ae93e8",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "sources": [
     "curadoria"
    ],

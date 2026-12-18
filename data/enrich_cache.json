@@ -581,6 +581,12 @@
 "price": "Gratuito",
 "v": 4
 },
+"https://www.meetup.com/azure-talks/events/317846596/": {
+"date": "2026-12-18",
+"description": "\\*\\* Link da transmissão: https://www.youtube.com/watch?v=1nUKov0B4Cw *Canal .NET News #9 IA, Nuvem, Containers, Desenvolvimento, Segurança, Dados, Observ",
+"price": "Gratuito",
+"v": 4
+},
 "https://www.meetup.com/azureacademy/events/317581530/": {
 "date": "2026-12-05",
 "description": "Microsoft AI Agents Hack: 3 novas datas em dezembro! aihack.com.br Em cada Hack, sua equipe constrói agentes de IA no Azure de ponta a ponta, do dado bruto",
@@ -796,6 +802,12 @@
 "price": "Gratuito",
 "v": 4
 },
+"https://www.meetup.com/microsoft-reactor-sao-paulo/events/317658626/": {
+"date": "2026-12-18",
+"description": "E se você tivesse um agente inteligente monitorando os custos do seu ambiente Azure, identificando desperdícios e alertando sobre gastos inesperados, mesmo",
+"price": "Gratuito",
+"v": 4
+},
 "https://www.meetup.com/mongodb-usergroup-brasilia/events/317278522/": {
 "date": "2026-11-25",
 "description": "# **REGISTER OVER IN LUMA: link to follow soon** # **Follow our new Calendar in Luma: [luma.com/mug-brasilia](https://luma.com/mug-brasilia)** \\*\\*\\*\\*\\*",
@@ -964,6 +976,12 @@
 "price": "Gratuito",
 "v": 4
 },
+"https://www.meetup.com/sao-paulo-startup-idea-to-ipo/events/317858504/": {
+"date": "2026-12-18",
+"description": "This event is being promoted by many groups. Our meetup group is participating by promoting this event. This event is organized by Albert's List. Our me",
+"price": "Gratuito",
+"v": 4
+},
 "https://www.meetup.com/sociallifeu/events/317699478/": {
 "date": "2026-12-17",
 "description": "There are many groups promoting this event. Our meetup group is participating by promoting this event. This event is organized by Albert's List. This is",
@@ -991,6 +1009,12 @@
 "https://www.meetup.com/totvsdevelopers/events/317734610/": {
 "date": "2026-12-08",
 "description": "**LIVE CODE \\| Código Seguro: OWASP\\, CVEs e os desafios da engenharia com IA** A inteligência artificial está transformando a engenharia de software, mas",
+"price": "Gratuito",
+"v": 4
+},
+"https://www.meetup.com/tubaraoops/events/317824687/": {
+"date": "2026-12-18",
+"description": "Faaaaala Comunidade! 😃 No **11º Meetup do AWS User Group Tubarão**, teremos mais uma noite para explorar um tema fundamental para quem desenvolve, projet",
 "price": "Gratuito",
 "v": 4
 },
@@ -1180,6 +1204,12 @@
 "https://www.sympla.com.br/evento/agentes-de-ia-aplicado/3672377": {
 "date": "2026-12-02",
 "description": "Compre ingressos para Agentes de IA | Aplicado em Eldorado do sul dia 10/12. Confira os melhores eventos da Sympla!",
+"price": "Gratuito",
+"v": 4
+},
+"https://www.sympla.com.br/evento/agentes-de-ia-aplicado/3686235": {
+"date": "2026-12-18",
+"description": "Compre ingressos para Agentes de IA | Aplicado em Eldorado do sul dia 26/01. Confira os melhores eventos da Sympla!",
 "price": "Gratuito",
 "v": 4
 },
@@ -2239,6 +2269,12 @@
 "price": "Gratuito",
 "v": 4
 },
+"https://www.sympla.com.br/evento/ia-na-pratica-cases-reais-de-empresarios-com-ia/3686350": {
+"date": "2026-12-18",
+"description": "1ª edição · vagas limitadas Como empresários de verdade estão usando inteligência artificial no negócio Cinco donos de empresa contam, sem filtro, o problema que tinham, como resolveram com inteligência artificial, o que mudou no dia a dia e o que ainda falta resolver. Nada de palestra teórica: são cases reais, contados por quem fez. Depois de cada apresentação, a plateia faz perguntas, troca ideias e ajuda o empresário a pensar nos desafios de hoje. Você sai com exemplos concretos e caminhos práticos para aplicar IA na sua empresa. Como funciona 5 cases apresentados pelo próprio empresário15 minutos por case: o problema, a solução com IA, o resultado e os desafios atuais4 perguntas por case para a plateia tirar dúvidas e sugerir soluções Programação 18h30: abertura e networking19h às 20h40: apresentação dos cases20h40 às 22h: networking e encerramento O ingresso inclui Participação nas 5 apresentações e rodadas de perguntasBuffet e 2 tipos de chopp à vontade Apenas 40 lugares, em ambi",
+"price": "Pago (valor no site)",
+"v": 4
+},
 "https://www.sympla.com.br/evento/ia-na-pratica-para-negocios/3672991": {
 "date": "2026-12-02",
 "description": "IA na Prática para NegóciosComo agilizar o atendimento e organizar a rotina com inteligência artificialUm cliente pede um orçamento pelo WhatsApp. Você precisa entender o pedido, preparar uma resposta e lembrar de retomar a conversa alguns dias depois. Em quais dessas etapas a inteligência artificial pode ajudar?No dia 20 de janeiro, a estrategista de marketing e IA Scheila Naberesney, em parceria com a Estácio – Unidade Lourdes, conduz uma palestra presencial e gratuita em Belo Horizonte. Durante uma demonstração ao vivo, você vai acompanhar esse atendimento do início ao fim e ver como usar a IA para organizar as informações do pedido, redigir uma resposta com o tom do seu negócio e planejar o próximo contato.Depois, é a sua vez. Pelo celular, você vai escolher uma tarefa da sua rotina e montar um comando de IA para levar e testar no trabalho. Scheila vai orientar o exercício, mostrando como explicar o que você precisa, dar contexto à ferramenta e avaliar se a resposta atende ao seu o",
@@ -2940,6 +2976,12 @@
 "https://www.sympla.com.br/evento/sjc-ia-na-pratica-para-negocios/3623941": {
 "date": "2026-11-25",
 "description": "ATENÇÃO, VOCÊ EMPRESÁRIO É UM CONVIDADO ESPECIAL PARA ESSE EVENTO! Imagine transformar desconhecidos em clientes fiéis automaticamente, usando Inteligência Artificial no seu marketing — sem depender de agência, sem anúncios caros e sem gastar anos estudando estratégias.Nos dias 03 a 05 de Novembro, das 9h as 21h você tem a oportunidade de participar de uma imersão presencial e 100% prática com Rafael Galdino, um dos maiores especialistas em IA aplicada ao marketing e vendas do Brasil.Você vai aprender, passo a passo, como usar a IA para: Automatizar sua geração de leads Vender todos os dias, no automático Reduzir custos com marketing Aumentar drasticamente sua margem de lucro Tornar a concorrência irrelevante Essa imersão é exclusiva para empresários decididos a crescer sem depender de terceiros. Chega de desperdiçar dinheiro com o que não dá resultado. Aprenda a criar sua própria máquina de vendas usando as ferramentas mais poderosas do mercado! Vagas limitadas.",
+"price": "Pago (valor no site)",
+"v": 4
+},
+"https://www.sympla.com.br/evento/software-vms-defense-ia-v4-videomonitoramento/3686324": {
+"date": "2026-12-18",
+"description": "O participante/aluno deverá:• Levar notebook : Especificação Mínima 8 Gb RAM Livre Processador Core i5 de 7ª geração em diante.• Realizar antecipadamente, alguns cursos que são pré-requisitos obrigatórios e estão disponíveis na Plataforma de Treinamentos da Intelbras Cursos Intelbras e devem ser concluídas em até 1 dia antes do início da certificação.Este curso proporciona uma formação técnica na instalação, configuração e operação do Intelbras Defense IA V4.0 abordando as configurações iniciais básicas, boas práticas de instalação de configuração e segurança da informação. Criação e gerenciamento de eventos e apresenta algumas das integrações possíveis com o Defense IA. Preparando o aluno para implementar essa solução em seus projetosPré-requisitos: Conceitos: Softwares Profissionais de Monitoramento. Entenda os fundamentos de CFTV. Entenda os fundamentos de Redes para CFTV IP. Inteligência Artificial Aplicada ao Monitoramento IP Tecnologias Avançadas em Inteligência de Vídeo. Configu",
 "price": "Pago (valor no site)",
 "v": 4
 },
