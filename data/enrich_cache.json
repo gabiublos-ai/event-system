@@ -575,6 +575,12 @@
 "price": "Gratuito",
 "v": 4
 },
+"https://www.meetup.com/aws-user-group-sergipe/events/317921134/": {
+"date": "2026-12-22",
+"description": "O AWS Summit SP 2026 foi incrível e trouxe uma tonelada de novidades sobre AI Agents! Se você não conseguiu participar ou quer se aprofundar nos principais",
+"price": "Gratuito",
+"v": 4
+},
 "https://www.meetup.com/aws-women-user-group-goiania/events/317403446/": {
 "date": "2026-11-25",
 "description": "O **AWS Women User Group Goiânia** é uma das **comunidades apoiadores** desse evento. ***\"O maior encontro de líderes de comunidades de startups do Brasil",
@@ -584,6 +590,12 @@
 "https://www.meetup.com/azure-talks/events/317846596/": {
 "date": "2026-12-18",
 "description": "\\*\\* Link da transmissão: https://www.youtube.com/watch?v=1nUKov0B4Cw *Canal .NET News #9 IA, Nuvem, Containers, Desenvolvimento, Segurança, Dados, Observ",
+"price": "Gratuito",
+"v": 4
+},
+"https://www.meetup.com/azure-talks/events/317920578/": {
+"date": "2026-12-22",
+"description": "\\*\\* Link da transmissão: https://www.youtube.com/watch?v=qnjXIGEmPgE *Canal .NET News #10 IA, Nuvem, Containers, Desenvolvimento, Segurança, Dados, Obser",
 "price": "Gratuito",
 "v": 4
 },
@@ -895,6 +907,12 @@
 "https://www.meetup.com/oracle-developer-meetup-sao-paulo/events/317774220/": {
 "date": "2026-12-11",
 "description": "AI agents become valuable when they can act across enterprise systems. Making those actions reliable, secure, and auditable requires a strong integration f",
+"price": "Gratuito",
+"v": 4
+},
+"https://www.meetup.com/owasp-capixaba/events/317919939/": {
+"date": "2026-12-22",
+"description": "Palestrante: Julio Correia Tema: Quem vigia o agente? IA agêntica, identidades não humanas e a governança de cibersegurança Data: 29/12/2026(Terça-feira) à",
 "price": "Gratuito",
 "v": 4
 },
@@ -3222,6 +3240,12 @@
 "https://www.sympla.com.br/evento/tecnoparq-investor-day-10a-edicao/3659311": {
 "date": "2026-11-25",
 "description": "Investor Day tecnoPARQ Conectando startups e investidores para impulsionar inovação!O Investor Day tecnoPARQ é uma oportunidade única para empreendedores apresentarem suas soluções inovadoras a grandes fundos de investimento e potenciais parceiros estratégicos.Durante o evento, startups terão a chance de realizar pitchs para investidores e ampliar sua rede de contatos no ecossistema de inovação e empreendedorismo. Data: 26 de novembro de 2026 Horário: 08h às 12h Local: tecnoPARQ – Parque Tecnológico de Viçosa (UFV) Fundos de investimento confirmados: FDC Angels Fundepar Equity One Venha viver um dia de conexões, oportunidades e investimentos que podem transformar o futuro do seu negócio!",
+"price": "Gratuito",
+"v": 4
+},
+"https://www.sympla.com.br/evento/treinamento-de-instalacao-de-cameras-com-ia-intelbras/3688730": {
+"date": "2026-12-22",
+"description": "Objetivos de aprendizagem:Funcionamento da solução, premissas técnicas de instalação e configuraçãoO que é Inteligência de vídeo?;Onde posso encontrar inteligências de vídeo?;Dispositivos Inteligentes?;Tipos de inteligência de vídeo;Vídeo inteligente vs Inteligência Artificial;Módulos e Algoritmos;Instalação e posicionamento;Distância ideal para o alvo;Boas práticas;Configurações recomendadas;Configuração de Linha e Cerca Virtual;Configuração de detecção facial com metadados;Configuração de Contagem de pessoas; Detalhes do treinamentoData - 28/01/2027Horário - 09h às 17hEntrada - 5kg de Alimentos",
 "price": "Gratuito",
 "v": 4
 },
