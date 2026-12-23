@@ -748,6 +748,12 @@
 "price": "Gratuito",
 "v": 4
 },
+"https://www.meetup.com/founders-sao-paulo/events/317557416/": {
+"date": "2026-12-23",
+"description": "***Founders for Founders* brings you Real conversations for Entrepreneurs building Startups around the world. Every Wednesday.** *Talk it out, build it be",
+"price": "Gratuito",
+"v": 4
+},
 "https://www.meetup.com/grafana-and-friends-sao-paulo/events/317174867/": {
 "date": "2026-11-25",
 "description": "Evento PRESENCIAL e GRATUITO na FIAP Campus Avenida Paulista! *Grafana Weekend 2a edição: novidades em Observabilidade, DevOps, IA...* Você quer saber ma",
@@ -889,6 +895,12 @@
 "https://www.meetup.com/mongodb-usergroup-brasilia/events/317278522/": {
 "date": "2026-11-25",
 "description": "# **REGISTER OVER IN LUMA: link to follow soon** # **Follow our new Calendar in Luma: [luma.com/mug-brasilia](https://luma.com/mug-brasilia)** \\*\\*\\*\\*\\*",
+"price": "Gratuito",
+"v": 4
+},
+"https://www.meetup.com/ms-ignite-localhost/events/317755840/": {
+"date": "2026-12-23",
+"description": "**Experience Microsoft Ignite in your local community!** Join us for Microsoft Ignite //localhost: Porto Alegre, a free, in-person community event bringing",
 "price": "Gratuito",
 "v": 4
 },
@@ -1039,6 +1051,12 @@
 "https://www.meetup.com/sao-paulo-startup-founder-101/events/317907365/": {
 "date": "2026-12-21",
 "description": "Silicon Valley investors write first checks to founders they already know. This is your chance to ask one of them what it takes when he has never heard of",
+"price": "Gratuito",
+"v": 4
+},
+"https://www.meetup.com/sao-paulo-startup-founder-101/events/317932229/": {
+"date": "2026-12-23",
+"description": "🚀 Thinking about leaving your job to build something of your own? With AI, one founder can now do what used to take a whole team, so the real question is",
 "price": "Gratuito",
 "v": 4
 },
@@ -2599,6 +2617,12 @@
 "date": "2026-11-25",
 "description": "O que é o INSTED Lab IAUma noite para aprender fazendo: criar, testar e melhorar soluções com Inteligência Artificial. Quem participa vive, antes de entrar, como serão as aulas do Bacharelado em Ciência de Dados e Inteligência Artificial da Insted.Presencial - Vagas limitadasAssuntos:ProgramaçãoAnálise de dadosTestes e qualidadeCibersegurança",
 "price": "Gratuito",
+"v": 4
+},
+"https://www.sympla.com.br/evento/integre-alarme-de-incendio-e-intrusao-no-software-intelbras-defense-ia/3689272": {
+"date": "2026-12-23",
+"description": "Conteúdo programáticoMódulo 1 – Módulo de centrais• Vantagens do uso do módulo de centrais no Defense.• Arquitetura de funcionamento• Compatibilidade de centrais• Procedimento de licenciamento• Procedimento de instalação do módulo Módulo 2 – Cadastro da Bridge• Cadastro da bridge no Servidor do Defense 3.0• Autenticação da bridge no módulo de centrais. Módulo 3 – Cadastro das centrais de alarme de Intrusão.• Como configurar a central de alarme.• Como configurar a central no Módulo de centrais.• Como cadastrar os eventos no software Defense. Módulo 4 – Cadastro das centrais de alarme de Incêndio.• Como configurar a central de Incêndio.• Como configurar o Gateway.• Como configurar a central no Módulo de centrais.• Como cadastrar os eventos no software Defense. Objetivos de aprendizagemAo final do curso o participante deverá ser capaz de:- Compreender o funcionamento da integração entre o “dispositivo e software”- Instalar, configurar e licenciar o módulo de centrais.- Configurar a bridge",
+"price": "Pago (valor no site)",
 "v": 4
 },
 "https://www.sympla.com.br/evento/inteligencia-ampliada-conectando-inteligencia-artificial-aprendizagem-e-o-futuro-da-educacao/3593269": {
