@@ -850,6 +850,12 @@
 "price": "Gratuito",
 "v": 4
 },
+"https://www.meetup.com/lfdt-sao-paulo/events/317704539/": {
+"date": "2026-12-24",
+"description": "When two banks share a blockchain for settlement, which applications can submit a payment, and who can see the transaction details? We’ll use that example",
+"price": "Gratuito",
+"v": 4
+},
 "https://www.meetup.com/lfdt-sao-paulo/events/317753658/": {
 "date": "2026-12-10",
 "description": "**LF Decentralized Trust Webinar: Don’t Panic, Get Agility** Recent developments in AI-driven cryptographic research underscore the growing importance of",
