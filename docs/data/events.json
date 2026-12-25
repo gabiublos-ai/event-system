@@ -1,10 +1,10 @@
 {
  "meta": {
-  "updated_at": "2026-12-24T15:42-03:00",
+  "updated_at": "2026-12-25T15:42-03:00",
   "total": 539,
   "sources_raw": {
    "curadoria": 79,
-   "sympla": 2765,
+   "sympla": 2766,
    "eventbrite": 0,
    "meetup": 2220,
    "even3": 0,
@@ -1287,7 +1287,7 @@
    "id": "073707595459",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -1768,7 +1768,7 @@
    "id": "39dc54ff3e42",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -3847,7 +3847,7 @@
    "id": "aa778b63d01c",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -5347,7 +5347,7 @@
    "id": "d2764d245a28",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -6677,7 +6677,7 @@
    "id": "a27adee1aeaf",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -6872,7 +6872,7 @@
    "type": "evento",
    "organizer": "EZIG IT Solution & EZIG Evolure®",
    "image": "https://images.sympla.com.br/6af74f4c5569b.jpg",
-   "price": "Pago (valor no site)",
+   "price": "Gratuito",
    "themes": [
     "ia"
    ],
@@ -7222,7 +7222,7 @@
    "id": "dd2e31c31f1e",
    "region": "Sul",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -7823,7 +7823,7 @@
    "type": "summit",
    "organizer": "Dealer Hub",
    "image": "https://images.sympla.com.br/6adb7a13c0d61.png",
-   "price": "Pago (valor no site)",
+   "price": "Gratuito",
    "themes": [
     "startups"
    ],
@@ -9682,7 +9682,7 @@
    "source": "sympla",
    "start_date": "2026-12-12",
    "end_date": "2026-12-12",
-   "description": "O Ideathon é um evento presencial que acontecerá no dia 12 de dezembro de 2026, das 08h00 às 17h00, com foco na cidade de Osasco, e tem a finalidade de promover cultura empreendedora, desenvolvendo neles a capacidade de ideação e validação de inovação, com conteúdo, metodologia e facilitação para que vivam uma experiência imersiva de aprendizado em curto espaço de tempo.O evento terá diversos momentos de interação, com períodos focados em conteúdo, trazendo palestras, dinâmicas, mentorias e momento para conhecer o ecossistema de startups de São Paulo e da região Osasco, além de levantar pautas",
+   "description": "O Ideathon é um evento presencial que acontecerá no dia 03 de abril de 2027, das 08h00 às 18h00, com foco na cidade de Osasco, e tem a finalidade de promover cultura empreendedora, desenvolvendo neles a capacidade de ideação e validação de inovação, com conteúdo, metodologia e facilitação para que vivam uma experiência imersiva de aprendizado em curto espaço de tempo.O evento terá diversos momentos de interação, com períodos focados em conteúdo, trazendo palestras, dinâmicas, mentorias e momento para conhecer o ecossistema de startups de São Paulo e da região Osasco, além de levantar pautas qu",
    "city": "Osasco",
    "state": "SP",
    "venue": "ETEC Doutor Celso Giglio",
@@ -9705,7 +9705,7 @@
     "sympla"
    ],
    "is_new": false,
-   "summary": "O Ideathon é um evento presencial que acontecerá no dia 12 de dezembro de 2026, das 08h00 às 17h00, com foco na cidade de Osasco, e tem a finalidade de promover cultura empreendedora, desenvolvendo neles a capacidade de ideação e validação…",
+   "summary": "O Ideathon é um evento presencial que acontecerá no dia 03 de abril de 2027, das 08h00 às 18h00, com foco na cidade de Osasco, e tem a finalidade de promover cultura empreendedora, desenvolvendo neles a capacidade de ideação e validação de…",
    "geo_precision": "cidade",
    "lat": -23.533,
    "lon": -46.792
@@ -9750,7 +9750,7 @@
    "source": "sympla",
    "start_date": "2026-12-12",
    "end_date": "2026-12-12",
-   "description": "Heliópolis recebe evento gratuito que une empreendedorismo, tecnologia e inovação para jovens e empreendedoresIniciativa da Federação Paulista de Esportes & Fitness - FPEFIT em parceria com a CUFA – Central Única das Favelas, promoverá palestras, experiências tecnológicas, qualificação profissional e oportunidades de inclusão produtiva no CEU Heliópolis - Estrada das Lágrimas 2385.O CEU Heliópolis será palco, no dia 12 de dezembro de 2026, das 8h às 18h, do projeto JOVENS EMPREENDEDORES - INOVAÇÃO, TECNOLOGIA E OPORTUNIDADES, iniciativa gratuita que pretende aproximar jovens, estudantes, empre",
+   "description": "Heliópolis recebe evento gratuito que une empreendedorismo, tecnologia e inovação para jovens e empreendedoresIniciativa da Federação Paulista de Esportes & Fitness - FPEFIT em parceria com a CUFA – Central Única das Favelas, promoverá palestras, experiências tecnológicas, qualificação profissional e oportunidades de inclusão produtiva no CEU Heliópolis - Estrada das Lágrimas 2385.O CEU Heliópolis será palco, no dia 13 de fevereiro de 2027, das 8h às 18h, do projeto JOVENS EMPREENDEDORES - INOVAÇÃO, TECNOLOGIA E OPORTUNIDADES, iniciativa gratuita que pretende aproximar jovens, estudantes, empr",
    "city": "São Paulo",
    "state": "SP",
    "venue": "Estr. das Lágrimas, 2385",
@@ -11119,7 +11119,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "No começo de outubro essas pessoas tinham uma ideia e um emprego. Hoje elas sobem ao palco para apresentar a empresa.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -11232,7 +11232,7 @@
    "source": "sympla",
    "start_date": "2026-12-17",
    "end_date": "2026-12-17",
-   "description": "PRÊMIO EMPREENDEDOR E INOVADOR DA EDUCAÇÃO FÍSICA 2026Dê visibilidade ao seu trabalho, conquiste o reconhecimento que sua trajetória merece e amplie suas oportunidades profissionais. Mais do que uma premiação, esta é a chance de destacar sua iniciativa e contribuir para transformar o futuro da Educação Física, do esporte e da saúde.O evento reconhecerá profissionais, empreendedores, empresas e projetos que se destacam pela inovação, empreendedorismo e impacto positivo no setor. Data: 17/12/2026 a confirmar Local: a confirmar Horário: 9h às 18h Participação gratuita Inscrição até o dia: a confi",
+   "description": "PRÊMIO EMPREENDEDOR E INOVADOR DA EDUCAÇÃO FÍSICA 2026Dê visibilidade ao seu trabalho, conquiste o reconhecimento que sua trajetória merece e amplie suas oportunidades profissionais. Mais do que uma premiação, esta é a chance de destacar sua iniciativa e contribuir para transformar o futuro da Educação Física, do esporte e da saúde.O evento reconhecerá profissionais, empreendedores, empresas e projetos que se destacam pela inovação, empreendedorismo e impacto positivo no setor. Data: 25/02/2027 e 26/02/2027 Local: a confirmar Horário: 9h às 18h Participação gratuita Inscrição até o dia: 19/02/",
    "city": "São Paulo",
    "state": "SP",
    "venue": "Alesp - Assembleia Legislativa do Estado de São Paulo",
@@ -11392,7 +11392,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "No segundo episódio do podcast AI Security Engineers RJ, o [Antonio Horta, DSc](https://www.linkedin.com/in/antoniohorta/) apresenta o ANURA, uma proposta de avaliação colaborativa de IA inspirada em bug bounty.",
    "geo_precision": "cidade",
    "lat": -22.911,
@@ -11595,7 +11595,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "\\*\\* Link da transmissão: https://www.youtube.com/watch?v=1nUKov0B4Cw *Canal .NET News #9 IA, Nuvem, Containers, Desenvolvimento, Segurança, Dados, Observabilidade...* Confira neste evento ONLINE e GRATUITO do Canal .NET uma nova discussão…",
    "lat": null,
    "lon": null
@@ -11798,7 +11798,7 @@
    "sources": [
     "meetup"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Silicon Valley investors write first checks to founders they already know. This is your chance to ask one of them what it takes when he has never heard of you.",
    "lat": null,
    "lon": null
@@ -11865,7 +11865,7 @@
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "WORKSHOP DE IA PARA EMPRESÁRIOSSeu plano de 2027 feito em uma noite, com ajuda da Inteligência Artificial.Enquanto a maioria das empresas só vai pensar no planejamento em fevereiro, você começa 2027 com o plano pronto.",
    "geo_precision": "cidade",
    "lat": 0.0402,
@@ -11928,7 +11928,7 @@
    "id": "c6e4bf7befd6",
    "region": "Sul",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -11962,7 +11962,7 @@
    "id": "2a45d34b2eae",
    "region": null,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -11995,7 +11995,7 @@
    "id": "a5eb7e96f2ff",
    "region": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -12028,7 +12028,7 @@
    "id": "bdf123351799",
    "region": "Centro-Oeste",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -12063,7 +12063,7 @@
    "id": "02a9415343e7",
    "region": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -12097,7 +12097,7 @@
    "id": "2b2cce3addf6",
    "region": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -12130,7 +12130,7 @@
    "id": "08ca4c5e4724",
    "region": null,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -12163,7 +12163,7 @@
    "id": "94d47085e83a",
    "region": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -12196,7 +12196,7 @@
    "id": "7a52a1c33aef",
    "region": "Sudeste",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -12212,7 +12212,7 @@
    "source": "sympla",
    "start_date": "2027-01-04",
    "end_date": "2027-01-23",
-   "description": "Curso Extensão: Inteligência Artificial Generativa com RAG, Fine Tuning e Agentes de IA Generativa AVANÇADA.Este curso tem como objetivo..: Conteúdo Programático: O curso abrange temas como LLM, RAG, Fine Tuning, Sistemas Multiagentes, Machine Learning e Visão Computacional.Diferencial: O foco do curso é a aplicação prática com didática diferenciada, com a construção/aplicação de + 36 projetos práticos.Instrutor: O curso será ministrado pelo Me. Ricardo Roberto de Lima.Instituição e Local: Será realizado no AMBIENTE ONLINE (PARA TODO O BRASIL)Endereço: Rua: Jobson de Almeida Sá, Nº 16 - Mangab",
+   "description": "Curso Extensão: Inteligência Artificial Generativa com RAG, Fine Tuning e Agentes de IA Generativa AVANÇADA.É com grande satisfação que abro as inscrições para a Turma 2027.1 do Curso de Extensão Avançado em Inteligência Artificial Generativa com Python (Realização: UNICORP Faculdade).Serão 20 horas de imersão 100% online e ao vivo, com foco prático em +32 projetos aplicados e 3 Mini Hackathons orientados para cenários reais de mercado. O que vamos construir na prática (Arquitetura & Stack): Módulo 1 | Fundamentos & Embeddings: Python aplicado (Pandas, NumPy, Scikit-learn), arquitetura de LLMs",
    "city": "João Pessoa",
    "state": "PB",
    "venue": "UNICORP FACULDADES",
@@ -12230,12 +12230,12 @@
    "id": "8515e98b3783",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
    "is_new": false,
-   "summary": "Curso Extensão: Inteligência Artificial Generativa com RAG, Fine Tuning e Agentes de IA Generativa AVANÇADA.Este curso tem como objetivo..: Conteúdo Programático: O curso abrange temas como LLM, RAG, Fine Tuning, Sistemas Multiagentes…",
+   "summary": "Curso Extensão: Inteligência Artificial Generativa com RAG, Fine Tuning e Agentes de IA Generativa AVANÇADA.É com grande satisfação que abro as inscrições para a Turma 2027.1 do Curso de Extensão Avançado em Inteligência Artificial…",
    "geo_precision": "cidade",
    "lat": -7.1216,
    "lon": -34.882
@@ -12264,7 +12264,7 @@
    "id": "1c3bb4800feb",
    "region": null,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -12297,7 +12297,7 @@
    "id": "c5220d90bb0f",
    "region": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -12330,7 +12330,7 @@
    "id": "b2686c21b454",
    "region": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -12363,11 +12363,11 @@
    "id": "3643d0846ca4",
    "region": "Nordeste",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Escola de Negócios Invictus + IEC A Escola de Negócios é um projeto do Invictus Ensino Médio em parceria com o Instituto Experiência do Cliente (IEC).",
    "geo_precision": "cidade",
    "lat": -2.5295,
@@ -12397,7 +12397,7 @@
    "id": "df68414d07f1",
    "region": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -12430,11 +12430,11 @@
    "id": "d9911978c0ff",
    "region": "Nordeste",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Descubra como usar a IA para criar conteúdo, campanhas e estratégias que vendem todos os dias, mesmo sem se você não domina tecnologia.Você sente que o Instagram não traz os resultados que deveria?Talvez você:A verdade é: você não precisa…",
    "geo_precision": "cidade",
    "lat": -8.0585,
@@ -12464,7 +12464,7 @@
    "id": "23ca2d913fc6",
    "region": "Sul",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -12498,7 +12498,7 @@
    "id": "28d19f6b5840",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -12566,11 +12566,11 @@
    "id": "bfad0319f37e",
    "region": "Nordeste",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "IA QUE GERA NEGÓCIOS 2027Evento presencial de Inteligência Artificial para empresários, gestores e profissionais em Fortaleza. O que realmente vai gerar resultados com Inteligência Artificial em 2027?",
    "geo_precision": "cidade",
    "lat": -3.7932,
@@ -12600,7 +12600,7 @@
    "id": "9a731f2b4976",
    "region": "Sudeste",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -12634,7 +12634,7 @@
    "id": "a20ab8f77695",
    "region": "Centro-Oeste",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -12736,7 +12736,7 @@
    "id": "991c63500384",
    "region": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -12769,7 +12769,7 @@
    "id": "e75a36695ed8",
    "region": "Sul",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -12803,7 +12803,7 @@
    "id": "9cae5c570f0d",
    "region": "Sudeste",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -12837,7 +12837,7 @@
    "id": "87004a0a39e3",
    "region": "Sudeste",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -12871,7 +12871,7 @@
    "id": "32e0ea992ad0",
    "region": "Sudeste",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -12905,7 +12905,7 @@
    "id": "5233d8218870",
    "region": "Sudeste",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -12917,7 +12917,7 @@
   },
   {
    "name": "Simplifying and securing Agent Identity with an AI Gateway",
-   "url": "https://www.meetup.com/kong-belo-horizonte/events/317834943/",
+   "url": "https://www.meetup.com/kong-rio-de-janeiro/events/317834958/",
    "source": "meetup",
    "start_date": "2027-01-14",
    "end_date": "2027-01-14",
@@ -12927,8 +12927,8 @@
    "venue": null,
    "format": "online",
    "type": "meetup",
-   "organizer": "Kong/BELO-HORIZONTE",
-   "image": "/images/fallbacks/redesign/group-cover-2-square.webp",
+   "organizer": "Kong/RIO-DE-JANEIRO",
+   "image": "/images/fallbacks/redesign/group-cover-4-square.webp",
    "price": "Gratuito",
    "themes": [
     "ia"
@@ -12939,7 +12939,7 @@
    "id": "94eab84c1d2f",
    "region": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -12972,7 +12972,7 @@
    "id": "ab423a090c9a",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13006,7 +13006,7 @@
    "id": "3e306863d457",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13022,7 +13022,7 @@
    "source": "sympla",
    "start_date": "2027-01-16",
    "end_date": "2027-01-16",
-   "description": "O LUFARI Summit, Pulso do Empreendedor é uma experiência empresarial criada para reunir empresários, líderes e profissionais que estão construindo, transformando e fazendo negócios acontecerem todos os dias.Com o conceito “Do PROCESSO ao SUCESSO”, o evento nasce com uma proposta clara, aproximar quem empreende de conhecimento prático, novas perspectivas, conexões estratégicas e experiências capazes de gerar impacto real dentro e fora das empresas.No dia 16 de janeiro de 2027, o Vale dos Sonhos, em Campo Grande, Rio de Janeiro, receberá cerca de 250 empresários para uma jornada de conteúdo, rel",
+   "description": "LUFARI SUMMIT | PULSO DO EMPREENDEDORGrandes negócios começam com grandes decisões. E grandes decisões nascem de novas perspectivas.O LUFARI Summit, Pulso do Empreendedor, é uma experiência empresarial criada para conectar empresários, líderes, investidores e profissionais que compartilham o mesmo propósito: evoluir, construir negócios mais sólidos e transformar oportunidades em resultados.No dia 16 de janeiro de 2027, o Vale dos Sonhos Corporate, em Campo Grande, Rio de Janeiro, será palco de uma imersão empresarial de 7 horas, com a expectativa de reunir mais de 500 empresários em um ambient",
    "city": "Rio de Janeiro",
    "state": "RJ",
    "venue": "Vale dos Sonhos",
@@ -13040,12 +13040,12 @@
    "id": "b049c79cf11d",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
    "is_new": false,
-   "summary": "O LUFARI Summit, Pulso do Empreendedor é uma experiência empresarial criada para reunir empresários, líderes e profissionais que estão construindo, transformando e fazendo negócios acontecerem todos os dias.Com o conceito “Do PROCESSO ao…",
+   "summary": "LUFARI SUMMIT | PULSO DO EMPREENDEDORGrandes negócios começam com grandes decisões.",
    "geo_precision": "cidade",
    "lat": -22.911,
    "lon": -43.2094
@@ -13074,11 +13074,11 @@
    "id": "9b171cb69be9",
    "region": "Sudeste",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Você e a IA fazem a tarefa inteira a quatro mãos. Você acompanha o trabalho acontecendo, corrige no meio do caminho, e a autoria continua sua. Nessa imersão, você tem tempo de qualidade para aprender com a mão na massa.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -13108,7 +13108,7 @@
    "id": "b3e997b5db61",
    "region": "Sul",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13142,7 +13142,7 @@
    "id": "b8cef047e659",
    "region": "Nordeste",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13176,7 +13176,7 @@
    "id": "4a0ce2f9e5f7",
    "region": "Nordeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13210,11 +13210,11 @@
    "id": "61e03507edc6",
    "region": "Sudeste",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Quantas tarefas da sua rotina poderiam ser feitas de forma mais simples, rápida ou até automatizada?A inteligência artificial e as ferramentas de automação estão transformando a maneira como trabalhamos.",
    "geo_precision": "cidade",
    "lat": -19.9227,
@@ -13244,7 +13244,7 @@
    "id": "8f46a5cab9ca",
    "region": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -13277,7 +13277,7 @@
    "id": "456da107c050",
    "region": "Sudeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13311,7 +13311,7 @@
    "id": "4e8c2fecbad0",
    "region": "Centro-Oeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13345,7 +13345,7 @@
    "id": "27e9331094f4",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13379,7 +13379,7 @@
    "id": "6224b32fc6c7",
    "region": "Sudeste",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13413,7 +13413,7 @@
    "id": "26ed91482dbf",
    "region": "Sudeste",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13447,7 +13447,7 @@
    "id": "e7262494d472",
    "region": "Nordeste",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13481,7 +13481,7 @@
    "id": "62ab3f2864fe",
    "region": "Sudeste",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13515,7 +13515,7 @@
    "id": "136fcb618d2a",
    "region": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -13548,7 +13548,7 @@
    "id": "5c9d0bbff364",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13582,7 +13582,7 @@
    "id": "865ed96b54c4",
    "region": "Sudeste",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13616,7 +13616,7 @@
    "id": "666257318916",
    "region": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -13649,7 +13649,7 @@
    "id": "116841b290cf",
    "region": "Sul",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13683,7 +13683,7 @@
    "id": "8a1d92075e74",
    "region": "Sudeste",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13717,7 +13717,7 @@
    "id": "3e29d353b471",
    "region": "Sudeste",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13751,7 +13751,7 @@
    "id": "dda1102d4a20",
    "region": "Nordeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13785,7 +13785,7 @@
    "id": "3d3596118f31",
    "region": "Sul",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13819,7 +13819,7 @@
    "id": "5904651f8cb8",
    "region": "Sudeste",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13854,7 +13854,7 @@
    "id": "50f822d985e8",
    "region": null,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -13887,7 +13887,7 @@
    "id": "e4648438e34c",
    "region": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -13920,7 +13920,7 @@
    "id": "3a34125b7032",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -13936,7 +13936,7 @@
    "source": "sympla",
    "start_date": "2027-01-28",
    "end_date": "2027-01-28",
-   "description": "“Esta sinergia vai melhorar a Comunicação, o Engajamento e os Resultados Chave de Sua Equipe.”---------------------------------------Presencial no Rio de Janeiro - 28/1 8h30 às 17h30Para melhorar qualidade e aproveitamento,trabalhamos com turmas reduzidas.Seja breve na inscrição e garanta sua participação! ============================================Você Gestor, Lider ou RH,Destrave o potencial de seus líderes e times, rumo à Cultura de Resultados!Capacite seus times com quem tem experiência em implementações complexas, capacita e certifica profissionais de grandes empresas como Banco do Brasi",
+   "description": "”Destrave o potencial de seus líderes e times,rumo à Cultura de Resultados Chave com menos pressão e mais eficácia!----------------------------------Presencial no Rio de Janeiro - 28/1 8h30 às 17h30Para melhorar qualidade e aproveitamento,trabalhamos com turmas reduzidas.Seja breve na inscrição e garanta sua participação! ============================================Eleve sua empresa a um novo patamar de sucessoDescubra como o método OKR (Objetivos e Resultados Chave) pode revolucionar sua gestão e trazer resultados excepcionais, transformando os Objetivos Estratégicos em Resultados Mensuráveis",
    "city": "Rio de Janeiro",
    "state": "RJ",
    "venue": "Av. Franklin Roosevelt, 194",
@@ -13954,12 +13954,12 @@
    "id": "43bf5305917f",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
    "is_new": false,
-   "summary": "“Esta sinergia vai melhorar a Comunicação, o Engajamento e os Resultados Chave de Sua Equipe.”---------------------------------------Presencial no Rio de Janeiro - 28/1 8h30 às 17h30Para melhorar qualidade e aproveitamento,trabalhamos com…",
+   "summary": "”Destrave o potencial de seus líderes e times,rumo à Cultura de Resultados Chave com menos pressão e mais eficácia!----------------------------------Presencial no Rio de Janeiro - 28/1 8h30 às 17h30Para melhorar qualidade e…",
    "geo_precision": "cidade",
    "lat": -22.911,
    "lon": -43.2094
@@ -14022,7 +14022,7 @@
    "id": "fcfba7b73bef",
    "region": "Sul",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14056,7 +14056,7 @@
    "id": "9a4598ff8d2c",
    "region": "Sudeste",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14090,7 +14090,7 @@
    "id": "69bdb31448d2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14124,7 +14124,7 @@
    "id": "299446b6dc26",
    "region": "Sudeste",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14159,7 +14159,7 @@
    "id": "76acf0798bf9",
    "region": "Sul",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "meetup"
    ],
@@ -14193,7 +14193,7 @@
    "id": "b8ba41a580b5",
    "region": "Sudeste",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14227,7 +14227,7 @@
    "id": "caede19f080e",
    "region": "Norte",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14261,7 +14261,7 @@
    "id": "826e28e671d1",
    "region": "Sudeste",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14295,7 +14295,7 @@
    "id": "f8447ae5d10e",
    "region": "Sudeste",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14329,7 +14329,7 @@
    "id": "0c9e1f02b0e7",
    "region": "Sudeste",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14345,7 +14345,7 @@
    "source": "sympla",
    "start_date": "2027-02-02",
    "end_date": "2027-02-03",
-   "description": "Bem-vindo ao Tech Experience, o ponto de encontro onde a estratégia encontra a experiência.Este não é apenas mais um evento corporativo. O Tech Experience foi desenhado para quebrar as barreiras das salas de reunião tradicionais e promover conexões reais entre profissionais de cooperativas, líderes de grandes empresas e fornecedores estratégicos.Acreditamos que os melhores negócios surgem em ambientes onde a escuta é ativa e o relacionamento é genuíno. Por isso, criamos uma jornada que mistura entretenimento e networking de alto nível.O QUE VOCÊ VAI ENCONTRAR: Adrenalina e Integração:Desafie s",
+   "description": "Bem-vindo ao Tech Experience: O ponto de encontro onde a estratégia encontra a experiência.Este não é apenas mais um evento corporativo. O Tech Experience foi desenhado para quebrar as barreiras das salas de reunião tradicionais e promover conexões reais entre profissionais de cooperativas, líderes de grandes empresas e fornecedores estratégicos.Acreditamos que os melhores negócios surgem em ambientes onde a escuta é ativa e o relacionamento é genuíno. Por isso, criamos uma jornada exclusiva que mistura entretenimento, inovação e networking de alto nível.O QUE VOCÊ VAI ENCONTRAR:Descompressão ",
    "city": "Cascavel",
    "state": "PR",
    "venue": "R. Sadi Antônio Zortéa, 107",
@@ -14363,12 +14363,12 @@
    "id": "8315359133e8",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
    "is_new": false,
-   "summary": "Bem-vindo ao Tech Experience, o ponto de encontro onde a estratégia encontra a experiência.Este não é apenas mais um evento corporativo.",
+   "summary": "Bem-vindo ao Tech Experience: O ponto de encontro onde a estratégia encontra a experiência.Este não é apenas mais um evento corporativo.",
    "geo_precision": "cidade",
    "lat": -24.9555,
    "lon": -53.4561
@@ -14397,7 +14397,7 @@
    "id": "0d46a8bbd4be",
    "region": "Sudeste",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14413,7 +14413,7 @@
    "source": "sympla",
    "start_date": "2027-02-13",
    "end_date": "2027-02-13",
-   "description": "Heliópolis recebe evento gratuito que une empreendedorismo, tecnologia e inovação para jovens e empreendedoresIniciativa da Federação Paulista de Esportes & Fitness - FPEFIT em parceria com a CUFA – Central Única das Favelas, promoverá palestras, experiências tecnológicas, qualificação profissional e oportunidades de inclusão produtiva no CEU Heliópolis - Estrada das Lágrimas 2385.O CEU Heliópolis será palco, no dia 12 de dezembro de 2026, das 8h às 18h, do projeto JOVENS EMPREENDEDORES - INOVAÇÃO, TECNOLOGIA E OPORTUNIDADES, iniciativa gratuita que pretende aproximar jovens, estudantes, empre",
+   "description": "Heliópolis recebe evento gratuito que une empreendedorismo, tecnologia e inovação para jovens e empreendedoresIniciativa da Federação Paulista de Esportes & Fitness - FPEFIT em parceria com a CUFA – Central Única das Favelas, promoverá palestras, experiências tecnológicas, qualificação profissional e oportunidades de inclusão produtiva no CEU Heliópolis - Estrada das Lágrimas 2385.O CEU Heliópolis será palco, no dia 13 de fevereiro de 2027, das 8h às 18h, do projeto JOVENS EMPREENDEDORES - INOVAÇÃO, TECNOLOGIA E OPORTUNIDADES, iniciativa gratuita que pretende aproximar jovens, estudantes, empr",
    "city": "São Paulo",
    "state": "SP",
    "venue": "Estr. das Lágrimas, 2385",
@@ -14431,7 +14431,7 @@
    "id": "2cb5cda05abd",
    "region": "Sudeste",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14498,7 +14498,7 @@
    "id": "3ffdcbd4f0de",
    "region": "Sudeste",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14532,7 +14532,7 @@
    "id": "cd9a1a304eac",
    "region": "Sudeste",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14566,7 +14566,7 @@
    "id": "fd7ee874cbfb",
    "region": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14599,7 +14599,7 @@
    "id": "99808f69bbc4",
    "region": "Nordeste",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14633,11 +14633,11 @@
    "id": "a71fa6bda706",
    "region": "Norte",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "O GovTech Amazônia 2027 é um encontro voltado à conexão entre governo, empresas de tecnologia, startups, instituições de ciência e tecnologia e especialistas em inovação pública, com o objetivo de promover a modernização dos serviços…",
    "geo_precision": "cidade",
    "lat": -1.4506,
@@ -14667,7 +14667,7 @@
    "id": "80afa9c23a38",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14701,7 +14701,7 @@
    "id": "799ceef2311c",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14717,7 +14717,7 @@
    "source": "sympla",
    "start_date": "2027-02-25",
    "end_date": "2027-02-26",
-   "description": "PRÊMIO EMPREENDEDOR E INOVADOR DA EDUCAÇÃO FÍSICA 2026Dê visibilidade ao seu trabalho, conquiste o reconhecimento que sua trajetória merece e amplie suas oportunidades profissionais. Mais do que uma premiação, esta é a chance de destacar sua iniciativa e contribuir para transformar o futuro da Educação Física, do esporte e da saúde.O evento reconhecerá profissionais, empreendedores, empresas e projetos que se destacam pela inovação, empreendedorismo e impacto positivo no setor. Data: 17/12/2026 a confirmar Local: a confirmar Horário: 9h às 18h Participação gratuita Inscrição até o dia: a confi",
+   "description": "PRÊMIO EMPREENDEDOR E INOVADOR DA EDUCAÇÃO FÍSICA 2026Dê visibilidade ao seu trabalho, conquiste o reconhecimento que sua trajetória merece e amplie suas oportunidades profissionais. Mais do que uma premiação, esta é a chance de destacar sua iniciativa e contribuir para transformar o futuro da Educação Física, do esporte e da saúde.O evento reconhecerá profissionais, empreendedores, empresas e projetos que se destacam pela inovação, empreendedorismo e impacto positivo no setor. Data: 25/02/2027 e 26/02/2027 Local: a confirmar Horário: 9h às 18h Participação gratuita Inscrição até o dia: 19/02/",
    "city": "São Paulo",
    "state": "SP",
    "venue": "Local a definir",
@@ -14735,11 +14735,11 @@
    "id": "21278609800d",
    "region": "Sudeste",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "PRÊMIO EMPREENDEDOR E INOVADOR DA EDUCAÇÃO FÍSICA 2026Dê visibilidade ao seu trabalho, conquiste o reconhecimento que sua trajetória merece e amplie suas oportunidades profissionais.",
    "geo_precision": "cidade",
    "lat": -23.5507,
@@ -14769,7 +14769,7 @@
    "id": "c650108d39e0",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14803,7 +14803,7 @@
    "id": "048af632fad1",
    "region": "Sudeste",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14837,7 +14837,7 @@
    "id": "d9ba26ec0531",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14871,7 +14871,7 @@
    "id": "db0161e083fb",
    "region": "Sudeste",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14905,7 +14905,7 @@
    "id": "a7f6202d17c4",
    "region": "Sul",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14921,7 +14921,7 @@
    "source": "sympla",
    "start_date": "2027-03-06",
    "end_date": "2027-03-27",
-   "description": "Curso Extensão: Rust AI Forge: Arquitetando Agentes Autônomos de Alta Performance com segurança e desempenho das grandes Big Techs.Este curso tem como objetivo..: Objetivo Central: Capacitar desenvolvedores a construírem Agentes de IA (sistemas que percebem, raciocinam e agem) utilizando Rust como núcleo de processamento, expondo essas funcionalidades para aplicações Python e JavaScript/Node.js.Público-Alvo: Engenheiros de software, desenvolvedores Full-stack e entusiastas de dados que já conhecem o básico de programação e desejam elevar o nível de suas aplicações de IA. Segue o link com a eme",
+   "description": "Curso Extensão: Rust AI Forge: Arquitetando Agentes Autônomos de Alta Performance com segurança e desempenho das grandes Big Techs.Este curso tem como objetivo..: Objetivo Central: Capacitar desenvolvedores a construírem Agentes de IA (sistemas que percebem, raciocinam e agem) utilizando Rust como núcleo de processamento, expondo essas funcionalidades para aplicações Python e JavaScript/Node.js.Público-Alvo: Engenheiros de software, desenvolvedores Full-stack e entusiastas de dados que já conhecem o básico de programação e desejam elevar o nível de suas aplicações de IA. Rust AI Forge: Arquite",
    "city": "João Pessoa",
    "state": "PB",
    "venue": "UNICORP FACULDADES",
@@ -14939,7 +14939,7 @@
    "id": "69e6ff2cc400",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -14973,7 +14973,7 @@
    "id": "cfe637ecec45",
    "region": "Sudeste",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -15041,11 +15041,11 @@
    "id": "bfa7c4ff973e",
    "region": "Sul",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Em apenas 2 dias (20 horas), a Habilitação Profissional Executiva em Gestão e Consultoria de Governança e Cibersegurança em Inteligência Artificial oferece uma formação inédita e exclusiva no Brasil, com rigor acadêmico, abordagem prática…",
    "geo_precision": "cidade",
    "lat": -27.5973,
@@ -15075,7 +15075,7 @@
    "id": "56105c2a7f0f",
    "region": "Sudeste",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "imprensa"
    ],
@@ -15110,7 +15110,7 @@
    "id": "3e39274d8a6d",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -15144,7 +15144,7 @@
    "id": "754e4c7d931e",
    "region": "Sul",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -15178,7 +15178,7 @@
    "id": "b2b3f7da504a",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -15228,7 +15228,7 @@
    "source": "sympla",
    "start_date": "2027-03-27",
    "end_date": "2027-03-27",
-   "description": "O Ideathon é um evento presencial que acontecerá no dia 12 de dezembro de 2026, das 08h00 às 17h00, com foco na cidade de Osasco, e tem a finalidade de promover cultura empreendedora, desenvolvendo neles a capacidade de ideação e validação de inovação, com conteúdo, metodologia e facilitação para que vivam uma experiência imersiva de aprendizado em curto espaço de tempo.O evento terá diversos momentos de interação, com períodos focados em conteúdo, trazendo palestras, dinâmicas, mentorias e momento para conhecer o ecossistema de startups de São Paulo e da região Osasco, além de levantar pautas",
+   "description": "O Ideathon é um evento presencial que acontecerá no dia 03 de abril de 2027, das 08h00 às 18h00, com foco na cidade de Osasco, e tem a finalidade de promover cultura empreendedora, desenvolvendo neles a capacidade de ideação e validação de inovação, com conteúdo, metodologia e facilitação para que vivam uma experiência imersiva de aprendizado em curto espaço de tempo.O evento terá diversos momentos de interação, com períodos focados em conteúdo, trazendo palestras, dinâmicas, mentorias e momento para conhecer o ecossistema de startups de São Paulo e da região Osasco, além de levantar pautas qu",
    "city": "Osasco",
    "state": "SP",
    "venue": "ETEC Doutor Celso Giglio",
@@ -15251,7 +15251,7 @@
     "sympla"
    ],
    "is_new": false,
-   "summary": "O Ideathon é um evento presencial que acontecerá no dia 12 de dezembro de 2026, das 08h00 às 17h00, com foco na cidade de Osasco, e tem a finalidade de promover cultura empreendedora, desenvolvendo neles a capacidade de ideação e validação…",
+   "summary": "O Ideathon é um evento presencial que acontecerá no dia 03 de abril de 2027, das 08h00 às 18h00, com foco na cidade de Osasco, e tem a finalidade de promover cultura empreendedora, desenvolvendo neles a capacidade de ideação e validação de…",
    "geo_precision": "cidade",
    "lat": -23.533,
    "lon": -46.792
@@ -15280,7 +15280,7 @@
    "id": "72c7d3c98705",
    "region": "Sudeste",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -15296,7 +15296,7 @@
    "source": "sympla",
    "start_date": "2027-04-03",
    "end_date": "2027-04-03",
-   "description": "O Ideathon é um evento presencial que acontecerá no dia 12 de dezembro de 2026, das 08h00 às 17h00, com foco na cidade de Osasco, e tem a finalidade de promover cultura empreendedora, desenvolvendo neles a capacidade de ideação e validação de inovação, com conteúdo, metodologia e facilitação para que vivam uma experiência imersiva de aprendizado em curto espaço de tempo.O evento terá diversos momentos de interação, com períodos focados em conteúdo, trazendo palestras, dinâmicas, mentorias e momento para conhecer o ecossistema de startups de São Paulo e da região Osasco, além de levantar pautas",
+   "description": "O Ideathon é um evento presencial que acontecerá no dia 03 de abril de 2027, das 08h00 às 18h00, com foco na cidade de Osasco, e tem a finalidade de promover cultura empreendedora, desenvolvendo neles a capacidade de ideação e validação de inovação, com conteúdo, metodologia e facilitação para que vivam uma experiência imersiva de aprendizado em curto espaço de tempo.O evento terá diversos momentos de interação, com períodos focados em conteúdo, trazendo palestras, dinâmicas, mentorias e momento para conhecer o ecossistema de startups de São Paulo e da região Osasco, além de levantar pautas qu",
    "city": "Osasco",
    "state": "SP",
    "venue": "ETEC Doutor Celso Giglio",
@@ -15314,12 +15314,12 @@
    "id": "c6831ab17e1c",
    "region": "Sudeste",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
    "is_new": false,
-   "summary": "O Ideathon é um evento presencial que acontecerá no dia 12 de dezembro de 2026, das 08h00 às 17h00, com foco na cidade de Osasco, e tem a finalidade de promover cultura empreendedora, desenvolvendo neles a capacidade de ideação e validação…",
+   "summary": "O Ideathon é um evento presencial que acontecerá no dia 03 de abril de 2027, das 08h00 às 18h00, com foco na cidade de Osasco, e tem a finalidade de promover cultura empreendedora, desenvolvendo neles a capacidade de ideação e validação de…",
    "geo_precision": "cidade",
    "lat": -23.533,
    "lon": -46.792
@@ -15348,7 +15348,7 @@
    "id": "cbf10a63c411",
    "region": "Sudeste",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -15382,7 +15382,7 @@
    "id": "7480c9e01061",
    "region": "Sul",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -15398,7 +15398,7 @@
    "source": "sympla",
    "start_date": "2027-04-13",
    "end_date": "2027-04-13",
-   "description": "Conteúdo exclusivo para a Liderança da áreaNetworking estratégico com outros líderes do mercadoFormato dinâmico, interativo e aplicávelOs assuntos mais atuais e relevantes para líderes da áreaAGENDAConfira a programação: https://7the.com.br/eventos/ai/agenda/TOP 50 EXECUTIVOS DE MAIOR DESTAQUE DO ANO EM INTELIGÊNCIA ARTIFICALTemos a honra de conduzir a iniciativa de reconhecimento aos 50 Executivos de Maior Destaque do Ano em Inteligência Artifical: https://7the.com.br/eventos/ai/top50/Abertura das aplicações 2027 em breve! CONFIRA COMO FOI O ÚLTIMO EVENTOCONEXÕES & NETWORKINGHá momentos exclu",
+   "description": "Nos últimos meses, ouvimos mais de 1.500 líderes de tecnologia, dados e IA das maiores operações do país. O que encontramos converge com o que o Gartner aponta entre as dez tendências estratégicas de 2027: a era autônoma chegou à operação. Agentes de código já respondem por um quinto do software produzido, a identidade dos agentes passa a ser a principal porta de violação até 2028 e três em cada quatro organizações fora dos Estados Unidos tratam soberania tecnológica como estratégia até 2030.Nenhuma dessas mudanças cabe em um indicador de retorno. E nenhuma está na pauta das reuniões de direto",
    "city": "São Paulo",
    "state": "SP",
    "venue": "WTC Events Center",
@@ -15416,12 +15416,12 @@
    "id": "3638cf49f5ac",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
    "is_new": false,
-   "summary": "Conteúdo exclusivo para a Liderança da áreaNetworking estratégico com outros líderes do mercadoFormato dinâmico, interativo e aplicávelOs assuntos mais atuais e relevantes para líderes da áreaAGENDAConfira a programação…",
+   "summary": "Nos últimos meses, ouvimos mais de 1.500 líderes de tecnologia, dados e IA das maiores operações do país. O que encontramos converge com o que o Gartner aponta entre as dez tendências estratégicas de 2027: a era autônoma chegou à operação.",
    "geo_precision": "cidade",
    "lat": -23.5507,
    "lon": -46.6334
@@ -15452,7 +15452,7 @@
    "id": "e8bdcb702973",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria",
     "imprensa"
@@ -15487,7 +15487,7 @@
    "id": "0d9935761308",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -15522,7 +15522,7 @@
    "id": "0d32651311f1",
    "region": "Sudeste",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -15591,7 +15591,7 @@
    "id": "b91168ceb321",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -15626,7 +15626,7 @@
    "id": "d3c4e1ad101b",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria",
     "imprensa"
@@ -15661,7 +15661,7 @@
    "id": "68284a88ba24",
    "region": "Sudeste",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -15695,7 +15695,7 @@
    "id": "f79c3f3d0c84",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -15729,7 +15729,7 @@
    "id": "9f5d14384679",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -15763,7 +15763,7 @@
    "id": "f0683dfb77bd",
    "region": "Sul",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -15779,7 +15779,7 @@
    "source": "curadoria",
    "start_date": "2027-05-31",
    "end_date": "2027-06-01",
-   "description": "Join VTEX DAY 2027: Protagonists of a New Era. 25,000+ attendees, 350+ speakers, and 8,000 brands in São Paulo. The future of digital commerce starts here.",
+   "description": "Join VTEX DAY 2027: Protagonists of a New Era. Connect with leaders, brands, and innovators shaping the future of digital commerce in São Paulo.",
    "city": "São Paulo",
    "state": "SP",
    "venue": "São Paulo Expo",
@@ -15798,12 +15798,12 @@
    "id": "43f0cc0debb2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
    "is_new": false,
-   "summary": "Join VTEX DAY 2027: Protagonists of a New Era. 25,000+ attendees, 350+ speakers, and 8,000 brands in São Paulo. The future of digital commerce starts here.",
+   "summary": "Join VTEX DAY 2027: Protagonists of a New Era. Connect with leaders, brands, and innovators shaping the future of digital commerce in São Paulo.",
    "geo_precision": "cidade",
    "lat": -23.5507,
    "lon": -46.6334
@@ -15866,7 +15866,7 @@
    "id": "c7bde5f0962e",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -15935,7 +15935,7 @@
    "id": "d3e25fbeb4e0",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria",
     "imprensa"
@@ -15952,7 +15952,7 @@
    "source": "curadoria",
    "start_date": "2027-06-22",
    "end_date": "2027-06-25",
-   "description": "Feira de tecnologia para a indústria de alimentos e bebidas: processamento, embalagem e automação.",
+   "description": "De 22 a 25 de junho de 2027, no São Paulo Expo, a Fispal Tecnologia acontece simultaneamente à TecnoCarne, conectando profissionais, indústrias e empresas fornecedoras em um ambiente estratégico de negócios, conhecimento e inovação.",
    "city": "São Paulo",
    "state": "SP",
    "venue": "São Paulo Expo",
@@ -15970,12 +15970,12 @@
    "id": "f421eee799fb",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
    "is_new": false,
-   "summary": "Feira de tecnologia para a indústria de alimentos e bebidas: processamento, embalagem e automação.",
+   "summary": "De 22 a 25 de junho de 2027, no São Paulo Expo, a Fispal Tecnologia acontece simultaneamente à TecnoCarne, conectando profissionais, indústrias e empresas fornecedoras em um ambiente estratégico de negócios, conhecimento e inovação.",
    "geo_precision": "cidade",
    "lat": -23.5507,
    "lon": -46.6334
@@ -16004,7 +16004,7 @@
    "id": "19fa680eab48",
    "region": "Sudeste",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -16038,7 +16038,7 @@
    "id": "8edea95fb0d3",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -16074,7 +16074,7 @@
    "id": "359181f67060",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16110,7 +16110,7 @@
    "id": "80b15a7b756a",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16145,7 +16145,7 @@
    "id": "20b4ac508718",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16179,7 +16179,7 @@
    "id": "769dd7ee9a89",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "sympla"
    ],
@@ -16214,11 +16214,11 @@
    "id": "b7d8b311026c",
    "region": "Sul",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "imprensa"
    ],
-   "is_new": true,
+   "is_new": false,
    "summary": "Um programa de 10 semanas que conecta startups e o governo no Brasil. Aprenda a validar e vender soluções inovadoras para o setor público utilizando a metodologia do Founder Institute e o Marco Legal para Startups do Brasil.",
    "geo_precision": "estado",
    "lat": -25.429,
@@ -16318,7 +16318,7 @@
    "id": "44741d0a1ee0",
    "region": "Sudeste",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "imprensa"
    ],
@@ -16342,7 +16342,7 @@
    "type": "conferencia",
    "organizer": null,
    "image": null,
-   "price": "Gratuito",
+   "price": null,
    "themes": [
     "ia"
    ],
@@ -16352,7 +16352,7 @@
    "id": "127bcd9e6aa8",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16386,7 +16386,7 @@
    "id": "cbbc7784f498",
    "region": null,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "imprensa"
    ],
@@ -16420,7 +16420,7 @@
    "id": "6259601533c8",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16455,7 +16455,7 @@
    "id": "81e4b1e9db51",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16489,7 +16489,7 @@
    "id": "918de5c1c57c",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16523,7 +16523,7 @@
    "id": "f15f45b0f1a4",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16557,7 +16557,7 @@
    "id": "cdea682c6c78",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16591,7 +16591,7 @@
    "id": "8a6614891a88",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16625,7 +16625,7 @@
    "id": "4e41c7fdc2b4",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16659,7 +16659,7 @@
    "id": "997e3a77d2c9",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16693,7 +16693,7 @@
    "id": "9e01641154a5",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16729,7 +16729,7 @@
    "id": "ad3d7151ebfc",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16745,7 +16745,7 @@
    "source": "curadoria",
    "start_date": null,
    "end_date": null,
-   "description": "Blockchain.RIO convenes regulators, financial institutions, infrastructure providers, policymakers and global market leaders driving the evolution of tokenization, stablecoins and digital finance across LATAM.",
+   "description": "Uma plataforma de encontro para reguladores, instituições financeiras, governos e líderes de infraestrutura de ativos digitais.",
    "city": "Rio de Janeiro",
    "state": "RJ",
    "venue": "ExpoRio",
@@ -16765,12 +16765,12 @@
    "id": "93b822395560",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
    "is_new": false,
-   "summary": "Blockchain.RIO convenes regulators, financial institutions, infrastructure providers, policymakers and global market leaders driving the evolution of tokenization, stablecoins and digital finance across LATAM.",
+   "summary": "Uma plataforma de encontro para reguladores, instituições financeiras, governos e líderes de infraestrutura de ativos digitais.",
    "geo_precision": "cidade",
    "lat": -22.911,
    "lon": -43.2094
@@ -16799,7 +16799,7 @@
    "id": "96c319db0e3f",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16815,7 +16815,7 @@
    "source": "curadoria",
    "start_date": null,
    "end_date": null,
-   "description": "http://youtube.com/watch?si=kUN7tztnXCfZdYXm&v=Klp5ZZrItVU&feature=youtu.be Próximas edições CPNordeste2 Maio, 2026 São Lourenço da Mata | PE CPBSB7 Junho, 2026 Brasília | DF CPGoiás5 Novembro, 2026 Goiânia / GO skip render: ucaddon_ue_hexagon_image_gallery A Campus Party é um ambiente imersivo onde tecnologia, criatividade e conhecimento se unem para impulsionar a inovação. Com palestras, workshops, desafios e competições, conectamos estudantes, profissionais, startups e grandes empresas a novas ideias e oportunidades. Aqui pensamos tecnologia, empreendedorismo, games, ciência, e vivemos tudo",
+   "description": "http://youtube.com/watch?si=kUN7tztnXCfZdYXm&v=Klp5ZZrItVU&feature=youtu.be Próximas edições CPNordeste2 Maio, 2026 São Lourenço da Mata | PE CPBSB7 Junho, 2026 Brasília | DF CPGoiás5 Novembro, 2026 Goiânia / GO skip render: ucaddon_ue_hexagon_image_gallery A Campus Party é um ambiente imersivo onde tecnologia, criatividade e conhecimento se unem para impulsionar a inovação. Com palestras, workshops, desafios e competições, conectamos estudantes, profissionais, startups […]",
    "city": "Brasília",
    "state": "DF",
    "venue": "Arena BRB Mané Garrincha",
@@ -16834,7 +16834,7 @@
    "id": "bea20472466c",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16869,7 +16869,7 @@
    "id": "c900b32d424b",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16903,7 +16903,7 @@
    "id": "1b44c79cf36d",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16938,7 +16938,7 @@
    "id": "c86b22e3a5d3",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -16973,7 +16973,7 @@
    "id": "a65e06a97758",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17007,7 +17007,7 @@
    "id": "bfd65412d2fc",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17043,7 +17043,7 @@
    "id": "1b538bcbc787",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17077,7 +17077,7 @@
    "id": "6c9d49086968",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17111,7 +17111,7 @@
    "id": "4996224b767b",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17145,7 +17145,7 @@
    "id": "4124384d8e9b",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17179,7 +17179,7 @@
    "id": "e39d7f2cc771",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17215,7 +17215,7 @@
    "id": "c749c28539f6",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17249,7 +17249,7 @@
    "id": "85d1536f25df",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17283,7 +17283,7 @@
    "id": "0b9dddef0abd",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17319,7 +17319,7 @@
    "id": "7985dfdd5f52",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17353,7 +17353,7 @@
    "id": "3119fdc0fd01",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17387,7 +17387,7 @@
    "id": "6df5c60c7a51",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17423,7 +17423,7 @@
    "id": "f90fec156584",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17457,7 +17457,7 @@
    "id": "6c70289acdda",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17494,7 +17494,7 @@
    "id": "fefb711f0959",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17529,7 +17529,7 @@
    "id": "30e99c087058",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17564,7 +17564,7 @@
    "id": "d25230420016",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17598,7 +17598,7 @@
    "id": "c29219edf5c2",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17634,7 +17634,7 @@
    "id": "7214de4c4aa9",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17668,7 +17668,7 @@
    "id": "e2c8ac6c0ac2",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17703,7 +17703,7 @@
    "id": "445cfcb9456a",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17738,7 +17738,7 @@
    "id": "3943cf9e54c9",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17774,7 +17774,7 @@
    "id": "4d7040da79c6",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17810,7 +17810,7 @@
    "id": "ed9bc740f0d3",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17845,7 +17845,7 @@
    "id": "79f0ed0a0f1c",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17880,7 +17880,7 @@
    "id": "0ad5e4c6f260",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17914,7 +17914,7 @@
    "id": "f817c69774bf",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17949,7 +17949,7 @@
    "id": "ecde2d1d8ebf",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -17984,7 +17984,7 @@
    "id": "50b18ff6cfd4",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -18019,7 +18019,7 @@
    "id": "e1c2398f4903",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -18054,7 +18054,7 @@
    "id": "a7f9e3444301",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -18089,7 +18089,7 @@
    "id": "388c91043f6a",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -18124,7 +18124,7 @@
    "id": "c97c086aea55",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -18158,7 +18158,7 @@
    "id": "a04ac460ac35",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -18193,7 +18193,7 @@
    "id": "a01117a671d6",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -18228,7 +18228,7 @@
    "id": "0dae93b6a890",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -18263,7 +18263,7 @@
    "id": "bc157509ced0",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -18297,7 +18297,7 @@
    "id": "515ca25dee60",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -18331,7 +18331,7 @@
    "id": "fb3db41e1e16",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -18367,7 +18367,7 @@
    "id": "dbe495f5e0d5",
    "region": "Sul",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -18401,7 +18401,7 @@
    "id": "11d4eef38a0f",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -18436,7 +18436,7 @@
    "id": "d3e146e73ffd",
    "region": "Norte",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -18471,7 +18471,7 @@
    "id": "9cbe847e46ef",
    "region": "Nordeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -18505,7 +18505,7 @@
    "id": "5b6e4dcf15af",
    "region": "Sudeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
@@ -18540,7 +18540,7 @@
    "id": "517474ae93e8",
    "region": "Centro-Oeste",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "sources": [
     "curadoria"
    ],
