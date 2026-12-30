@@ -778,6 +778,12 @@
 "price": "Gratuito",
 "v": 4
 },
+"https://www.meetup.com/founders-sao-paulo/events/318005173/": {
+"date": "2026-12-30",
+"description": "***Founders for Founders* brings you Real conversations for Entrepreneurs building Startups around the world. Every Wednesday.** *Talk it out, build it be",
+"price": "Gratuito",
+"v": 4
+},
 "https://www.meetup.com/grafana-and-friends-sao-paulo/events/317174867/": {
 "date": "2026-11-25",
 "description": "Evento PRESENCIAL e GRATUITO na FIAP Campus Avenida Paulista! *Grafana Weekend 2a edição: novidades em Observabilidade, DevOps, IA...* Você quer saber ma",
@@ -796,6 +802,12 @@
 "price": "Gratuito",
 "v": 4
 },
+"https://www.meetup.com/kong-belo-horizonte/events/317835366/": {
+"date": "2026-12-30",
+"description": "As enterprises move from AI experimentation to production, governance is struggling to keep pace. The rise of autonomous agents, multi-model architectures,",
+"price": "Gratuito",
+"v": 4
+},
 "https://www.meetup.com/kong-rio-de-janeiro/events/317834958/": {
 "date": "2026-12-19",
 "description": "Every AI agent your team ships needs credentials to reach models, tools, and other agents. When each team handles that alone, secrets get hard-coded into a",
@@ -805,6 +817,12 @@
 "https://www.meetup.com/kong-sao-paulo/events/317834929/": {
 "date": "2026-12-28",
 "description": "Every AI agent your team ships needs credentials to reach models, tools, and other agents. When each team handles that alone, secrets get hard-coded into a",
+"price": "Gratuito",
+"v": 4
+},
+"https://www.meetup.com/lfdt-curitiba/events/317752342/": {
+"date": "2026-12-30",
+"description": "This is a presentation from the maintainer of the new Neutral Trust Infrastructure lab. AI agents now take actions — calling tools, moving money, filing f",
 "price": "Gratuito",
 "v": 4
 },
@@ -1535,6 +1553,12 @@
 "date": "2026-11-26",
 "description": "API ENERGIAS | Conheça projetos de inovação e transforme seus tributos em oportunidades para FlorianópolisParticipe conosco do encontro com apresentação dos projetos aprovados no ciclo 2026 do API EnergiasComo sua empresa pode contribuir para o desenvolvimento de novas soluções em energia e, ao mesmo tempo, destinar parte dos tributos municipais a projetos de inovação?O API Energias, liderado pelo InPETU hub, promove um encontro para apresentar os projetos aprovados no ciclo 2026 do Arranjo Promotor de Inovação (API), que estão aptos a captar recursos por meio do incentivo fiscal previsto na Lei Municipal de Inovação de Florianópolis.Será uma oportunidade para conhecer as propostas, conversar diretamente com seus responsáveis e avaliar a possibilidade de apoiar iniciativas inovadoras por meio da destinação de parte do IPTU e ISSQN devidos em 2027.Representantes da Secretaria Municipal de Desenvolvimento e Inovação de Florianópolis também estarão presentes para esclarecer dúvidas sobre ",
 "price": "Gratuito",
+"v": 4
+},
+"https://www.sympla.com.br/evento/aprenda-a-usar-ia-para-atrair-clientes-e-vender-todos-os-dias-olinda/3692496": {
+"date": "2026-12-30",
+"description": "Descubra como usar a IA para criar conteúdo, campanhas e estratégias que vendem todos os dias, mesmo sem se você não domina tecnologia.Você sente que o Instagram não traz os resultados que deveria?Talvez você:A verdade é: você não precisa ser expert em tecnologia.O que falta é aprender como usar a Inteligência Artificial de forma prática para vender mais.Imagine um mês inteiro de conteúdo para o Instagram pronto em minutosEssa é a nossa proposta!Nesse Curso Expresso você vai aprender, na prática, como usar as ferramentas que estão revolucionando o marketing digital, e aplicá-las no seu negócio no mesmo dia.Durante o curso, você vai descobrir:Resultado: mais produtividade, mais clientes e mais vendas com menos esforço.Este curso é para:Perfeito para quem quer vender mais gastando menos tempo produzindo conteúdo.Aplicando as ferramentas e estratégias você vai sair com:FELIPE PEREIRA, DR.Felipe Pereira é um dos principais nomes do marketing digital no Brasil. Empresário, mentor, palestran",
+"price": "Pago (valor no site)",
 "v": 4
 },
 "https://www.sympla.com.br/evento/aprenda-a-usar-ia-para-atrair-clientes-e-vender-todos-os-dias-recife/3666188": {
@@ -2491,6 +2515,12 @@
 "price": "Pago (valor no site)",
 "v": 4
 },
+"https://www.sympla.com.br/evento/ia-na-pratica-para-empresarios-inteligencia-artificial-na-rotina-do-seu-negocio/3692182": {
+"date": "2026-12-30",
+"description": "Um dia inteiro para colocar a inteligência artificial na rotina da sua empresa.Muita gente já usa IA para fazer perguntas. Pouca gente passou trabalho de verdade para ela: a proposta, a planilha, o relatório, a resposta ao cliente. Neste treinamento você aprende a fazer isso com exemplos de empresa, e pratica no seu próprio notebook.Não precisa saber programar nem ter usado IA antes.Quando: 26 de janeiro de 2027 (terça-feira), das 9h às 19h, com intervalo para almoço.Onde: presencial, em Goiânia/GO. O local será informado aos inscritos.Com: Rodrigo Valadão, da Dinastia Contábil, e convidado.Investimento: R$ 197,00 por pessoa, mais a taxa de serviço do Sympla.Vagas limitadas.Programa1. IA sem complicaçãoO que a IA já faz bem numa empresa e onde ela erraAs principais ferramentas e como escolher a sua2. Como pedir para receber algo útilComo montar um bom pedido (prompt)Modelos prontos para adaptar ao seu negócio3. A IA que conhece a sua empresaComo organizar informações, serviços e padrõe",
+"price": "R$ 197",
+"v": 4
+},
 "https://www.sympla.com.br/evento/ia-na-pratica-para-negocios/3672991": {
 "date": "2026-12-02",
 "description": "IA na Prática para NegóciosComo agilizar o atendimento e organizar a rotina com inteligência artificialUm cliente pede um orçamento pelo WhatsApp. Você precisa entender o pedido, preparar uma resposta e lembrar de retomar a conversa alguns dias depois. Em quais dessas etapas a inteligência artificial pode ajudar?No dia 20 de janeiro, a estrategista de marketing e IA Scheila Naberesney, em parceria com a Estácio – Unidade Lourdes, conduz uma palestra presencial e gratuita em Belo Horizonte. Durante uma demonstração ao vivo, você vai acompanhar esse atendimento do início ao fim e ver como usar a IA para organizar as informações do pedido, redigir uma resposta com o tom do seu negócio e planejar o próximo contato.Depois, é a sua vez. Pelo celular, você vai escolher uma tarefa da sua rotina e montar um comando de IA para levar e testar no trabalho. Scheila vai orientar o exercício, mostrando como explicar o que você precisa, dar contexto à ferramenta e avaliar se a resposta atende ao seu o",
@@ -2739,6 +2769,12 @@
 "price": "Gratuito",
 "v": 4
 },
+"https://www.sympla.com.br/evento/inteligencia-artificial-para-gestores-de-oficina/3692286": {
+"date": "2026-12-30",
+"description": "IA na oficina: o que funciona e o que não funciona.A inteligência artificial já entrou na sua oficina. Segundo o Sebrae, 52% dos donos de pequenos negócios no Brasil usaram IA no trabalho nas duas semanas anteriores à pesquisa de 2026. Em um estudo com 48 mil pessoas em 47 países, mais da metade dos trabalhadores admitiu esconder que usa IA no trabalho.Falta decidir com qual critério, com quais dados e sob a responsabilidade de quem.Esta é uma formação presencial de 4 horas para quem dirige uma oficina e quer entender a tecnologia antes de investir nela. Sem mistério, sem palavra difícil e sem promessa milagrosa.POR QUE ESTE CURSO EXISTE“Passei mais de 16 anos construindo sistemas e implantei processos de IA em grandes empresas. Depois criei a VRUM, o primeiro ecossistema inteligente para manutenção veicular da América Latina. Lá a IA trabalha de verdade: ajuda o motorista a entender o carro e a conferir o orçamento. Para colocar isso no ar, tive de decidir o que a IA pode fazer sozinh",
+"price": "Pago (valor no site)",
+"v": 4
+},
 "https://www.sympla.com.br/evento/isa-rio-de-janeiro-section-tech-meeting-2026/3653294": {
 "date": "2026-12-25",
 "description": "A ISA Rio de Janeiro Section tem o prazer de anunciar a edição 2026 do ISA Tech Meeting, evento presencial que se consolidou como um dos mais emblemáticos da comunidade de automação no estado. Tradicionalmente realizado em dezembro, o encontro combina networking qualificado com um ambiente de confraternização de fim de ano entre empresas, profissionais e clientes.Com o tema “Indústria Inteligente: Transformando Dados em Valor”, o encontro abordará aplicações e tendências em inteligência artificial, automação avançada, dados industriais, interoperabilidade, transformação digital e cibersegurança, entre outros assuntos relevantes para o setor.Data e local:03 de dezembro de 2026, das 8h às 17hEdifício Lubrax (Vibra Energia) - Rua Correia Vasques, 250 - Cidade Nova - Rio de Janeiro/RJO evento é direcionado a profissionais, estudantes e representantes do meio técnico e acadêmico, em um espaço pensado para integração, aprendizado e inovação.Temas em destaque:- Dados industriais e interoperab",
@@ -2811,6 +2847,12 @@
 "price": "Gratuito",
 "v": 4
 },
+"https://www.sympla.com.br/evento/letramento-em-inteligencia-artificial-presencial/3692404": {
+"date": "2026-12-30",
+"description": "1 - OBJETIVO Promover o letramento em Inteligência Artificial, criando uma linguagem comum e colocando todos os participantes na mesma página sobre conceitos, possibilidades, limitações e aplicações da IA no contexto corporativo. Ao longo do treinamento, os participantes desenvolverão uma visão prática de como utilizar a Inteligência Artificial para:Estruturar problemas;Interpretar dados;Apoiar a tomada de decisão;Aumentar a produtividade.Tudo isso conectando tecnologia aos desafios reais do negócio.2 – CONTEÚDO PROGRAMÁTICOO curso é estruturado em cinco módulos, do letramento à identificação de oportunidades com IA.Modulo 1 - Letramento em Inteligência ArtificialModulo 2 - IA para RaciocínioModulo 3 - Dados para DecisãoModulo 4 - IA para execuçãoModulo 5 - Identificação de oportunidades.3 - PUBLICO ALVODirigentes, gestores, executivos e demais profissionais interessados em desenvolver competências para o uso e gestão da Inteligência Artificial.4 - METODOLOGIAO programa será estruturad",
+"price": "Pago (valor no site)",
+"v": 4
+},
 "https://www.sympla.com.br/evento/lider-builder-lideres-que-nao-programam-mas-querem-construir-com-ia-workshop-lider-builder/3638186": {
 "date": "2026-11-25",
 "description": "Você e a IA fazem a tarefa inteira a quatro mãos. Você acompanha o trabalho acontecendo, corrige no meio do caminho, e a autoria continua sua. Nessa imersão, você tem tempo de qualidade para aprender com a mão na massa. Desenvolve as suas ideias, vê as soluções das outras pessoas tomarem forma e conversa com um grupo diverso de participantes e facilitadores, cada um puxando o problema de um ângulo diferente.VOCÊ USA IA TODO DIA. E AINDA USA COMO ASSISTENTE.Copia, cola, pergunta, espera. Sente que tem algo maior ali e não consegue nomear. Sobra uma angústia difusa de que o mundo se move numa velocidade que você acompanha de fora.Este workshop é sobre cruzar essa ponte.Dois dias interagindo com a IA, com o seu material real. Você entra usando IA como caixa de respostas e sai sabendo em qual degrau cada tarefa da sua semana vive, com um caso seu resolvido na frente da turma.——————————A NOVIDADE DESTA EDIÇÃO: CASA NOVAO Líder Builder passa a acontecer no Learning Village, na Vila Madalena.",
@@ -2851,6 +2893,12 @@
 "date": "2026-11-25",
 "description": "O Instituto Cruzeiro do Sul, em parceria com a Universidade Positivo e apoio da Fundação Araucária, convida estudantes, egressos, professores, pesquisadores, profissionais e comunidade externa para uma noite de palestras e discussões com duas profissionais de destaque do mercado. Palestrantes Ana Richarde: Uso Estratégico de MarcasAna Paula Druszcz: Reputação das MarcasQuem pode participarO evento é aberto a estudantes da Universidade Positivo, egressos e público externo. Certificado Os participantes receberão certificado de participação por e-mail, via Sympla, válido como 4 horas complementares. Para recebê-lo, é necessário registrar presença no evento. Acesso ao campusO CPF solicitado na inscrição é utilizado exclusivamente para liberar o acesso ao campus. Leve um documento com foto. Local: Universidade Positivo campus Praça Osório",
 "price": "Gratuito",
+"v": 4
+},
+"https://www.sympla.com.br/evento/marketing-talks-2027-tendencias-de-marketing-ia-comportamento-e-negocios/3683524": {
+"date": "2026-12-30",
+"description": "Acabou a época em que o marketing das empresas se resumia a posts isolados e fórmulas prontas. Para celebrar os 10 anos da Conectar Marketing e inaugurar oficialmente a nova fase do nosso hub de conteúdo, educação corporativa e comunidades, preparamos um encontro executivo presencial de alto nível no coração histórico de São Paulo.No dia 13 de janeiro, vamos ocupar o auditório da Associação Comercial de São Paulo (ACSP) para reunir CEOs, fundadores, diretores e grandes líderes de mercado em um dia inteiro de imersão sobre o que realmente decide o jogo na próxima década: Inteligência Artificial, reputação de marca, cultura organizacional, vendas previsíveis e o futuro da economia.Sem fórmulas mágicas ou teorias distantes da realidade. É uma mesa de decisão com executivos e especialistas que estão na linha de frente de grandes marcas e negócios reais.PARA QUEM É ESTE EVENTO?Empresários, Fundadores e CEOs que buscam clareza estratégica para escalar seus negócios em 2027 com margens saudáv",
+"price": "Pago (valor no site)",
 "v": 4
 },
 "https://www.sympla.com.br/evento/masterclass-ia-para-negocios-da-teoria-a-pratica/3683813": {

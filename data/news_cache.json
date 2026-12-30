@@ -31,8 +31,16 @@
 "date": "2026-12-11",
 "events": []
 },
+"https://agenciasebrae.com.br/economia-e-politica/atencao-mei-novo-teto-de-faturamento-comeca-sexta-feira/": {
+"date": "2026-12-30",
+"events": []
+},
 "https://agenciasebrae.com.br/economia-e-politica/congresso-aprova-pl-dos-mercados-digitais-marco-trara-mais-transparencia-e-equilibrio-para-pequenos-negocios/": {
 "date": "2026-12-04",
+"events": []
+},
+"https://agenciasebrae.com.br/economia-e-politica/feira-do-empreendedor-2027-abre-pre-inscricoes-para-mais-de-mil-reunioes-de-negocios/": {
+"date": "2026-12-30",
 "events": []
 },
 "https://agenciasebrae.com.br/inovacao-e-tecnologia/da-rocinha-a-amazonia-ecossistemas-mostram-caminhos-para-a-inovacao-e-o-desenvolvimento-no-eli-summit/": {
@@ -237,6 +245,10 @@
 "date": "2026-12-22",
 "events": []
 },
+"https://exame.com/negocios/shoppings-vendem-quase-r-1-bilhao-por-dia-na-semana-do-natal-e-batem-recorde/": {
+"date": "2026-12-30",
+"events": []
+},
 "https://exame.com/pop/5-eventos-gratuitos-em-sao-paulo-para-curtir-neste-fim-de-semana/": {
 "date": "2026-11-27",
 "events": []
@@ -383,6 +395,10 @@
 },
 "https://neofeed.com.br/brand-stories/apresentado-por-movimento-brasil-competitivo/carta-aberta-ao-congresso-nacional-pelo-amplo-debate-e-construcao-conjunta-do-marco-legal-da-inteligencia-artificial-pl-2338-2023/": {
 "date": "2026-12-16",
+"events": []
+},
+"https://neofeed.com.br/negocios/gpa-fecha-acordo-bilionario-com-o-fisco-e-muda-a-agenda-para-2027/": {
+"date": "2026-12-30",
 "events": []
 },
 "https://neofeed.com.br/poder/congresso-escancara-ainda-mais-as-portas-da-corrupcao/": {
@@ -707,7 +723,7 @@
 "events": []
 },
 "https://startups.com.br/eventos/nem-prender-nem-soltar-como-usar-agentes-de-ia-nas-empresas-com-seguranca/": {
-"date": "2026-12-10",
+"date": "2026-12-30",
 "events": []
 },
 "https://startups.com.br/eventos/os-30-eventos-de-inovacao-mais-aguardados-de-2024/": {
@@ -786,6 +802,10 @@
 },
 "https://startups.com.br/negocios/30-eventos-tech-para-acompanhar-no-2o-semestre-de-2025/": {
 "date": "2026-12-17",
+"events": []
+},
+"https://startups.com.br/negocios/conheca-os-tres-vencedores-do-startup-sprint-o-hackathon-de-startups-com-ia/": {
+"date": "2026-12-30",
 "events": []
 },
 "https://startups.com.br/negocios/fintech/revolut-anuncia-board-no-brasil-e-traz-paulo-guedes-para-ele/": {
