@@ -781,7 +781,7 @@
   "run_url": "https://github.com/gabiublos-ai/event-system/actions/runs/52600698275"
  },
  {
-  "at": "2026-12-30T20:32-03:00",
+  "at": "2026-12-30T20:34-03:00",
   "trigger": "automatica",
   "mode": "coleta",
   "total": 460,
@@ -797,6 +797,6 @@
    "imprensa": 15,
    "busca_web": 0
   },
-  "run_url": "https://github.com/gabiublos-ai/event-system/actions/runs/52822923992"
+  "run_url": "https://github.com/gabiublos-ai/event-system/actions/runs/52849486621"
  }
 ]
