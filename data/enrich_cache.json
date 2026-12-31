@@ -393,19 +393,19 @@
 "v": 4
 },
 "https://www.eventbrite.com/e/brazil-tech-summit-tickets-65499469677": {
-"date": "2026-11-27",
+"date": "2026-12-31",
 "description": "Brazil Tech Summit is an international program featuring 100 global speakers and partners passionate about the future of Brazil. The centr",
 "price": "Gratuito a R$ 99,99",
 "v": 4
 },
 "https://www.eventbrite.com/e/florianopolis-2027-venture-capital-world-summit-tickets-1999757548660": {
-"date": "2026-11-27",
+"date": "2026-12-31",
 "description": "Florianópolis Santa Catarina Brazil Venture Capital World Summit, World Series Season of Investment Conferences",
 "price": "A partir de R$ 159,50",
 "v": 4
 },
 "https://www.eventbrite.com/e/gitex-ai-latam-tickets-1981552715514": {
-"date": "2026-11-27",
+"date": "2026-12-31",
 "description": "GITEX AI LATAM 16-17 March 2027 | Anhembi Convention Center | Sao Paulo, Brazil",
 "price": "Gratuito",
 "v": 4
@@ -417,19 +417,31 @@
 "v": 4
 },
 "https://www.eventbrite.com/e/hackerx-sao-paulo-ai-employer-ticket-325-tickets-2004785197493": {
-"date": "2026-11-27",
+"date": "2026-12-31",
+"description": "Meet AI, full-stack and forward deployed engineers in São Paulo.",
+"price": "R$ 595 a R$ 1.295",
+"v": 4
+},
+"https://www.eventbrite.com/e/hackerx-sao-paulo-ai-employer-ticket-527-tickets-2004507915134": {
+"date": "2026-12-31",
 "description": "Meet AI, full-stack and forward deployed engineers in São Paulo.",
 "price": "R$ 595 a R$ 1.295",
 "v": 4
 },
 "https://www.eventbrite.com/e/rio-de-janeiro-2027-venture-capital-world-summit-tickets-1999735711344": {
-"date": "2026-11-27",
+"date": "2026-12-31",
 "description": "Rio de Janeiro Brazil Venture Capital World Summit, World Series Season of Investment Conferences",
 "price": "A partir de R$ 159,50",
 "v": 4
 },
+"https://www.eventbrite.com/e/sao-paulo-2027-venture-capital-world-summit-tickets-2008256967651": {
+"date": "2026-12-31",
+"description": "São Paulo Brazil Venture Capital World Summit, World Series Season of Investment Conferences",
+"price": "A partir de R$ 159,50",
+"v": 4
+},
 "https://www.eventbrite.com/e/women-in-tech-sao-paulo-outgeekwomen-tickets-1049887390447": {
-"date": "2026-11-27",
+"date": "2026-12-31",
 "description": "You won't be the only woman in the room. Guys, you're welcome too, and relax: you won't be the only woman in the room either. #outgeek",
 "price": "Gratuito a R$ 25",
 "v": 4
@@ -1262,7 +1274,7 @@
 "v": 4
 },
 "https://www.sympla.com.br/evento/1a-edicao-bora-crescer-imersao-de-inteligencia-artificial/3645261": {
-"date": "2026-12-01",
+"date": "2026-12-31",
 "description": "BORA CRESCER · 1ª EDIÇÃOWorkshop presencial de Inteligência ArtificialA IA já escreve, resume, organiza e pesquisa. O que falta é saber onde ela entra no seu trabalho, e é exatamente aí que a maioria trava.O Bora Crescer é uma noite para entender, na prática, como a inteligência artificial impacta o seu negócio e sair com ela trabalhando a seu favor: mais eficiência, mais resultado e um plano pronto para 2027.Não é uma palestra sobre tecnologia. É uma noite para descobrir quanto tempo e dinheiro você ainda está deixando na mesa.ONDE A IA ENTRAVamos passar por cinco áreas do dia a dia, sempre com demonstração ao vivo e um momento para você testar no seu próprio caso. Em vendas, você vai ver como criar respostas-base no seu tom, montar orçamentos em minutos e fazer o follow-up de quem sumiu. Em conteúdo, como gerar um mês de ideias de posts e legendas prontas para revisar. Em números, como organizar dados e ter um resumo claro do que está dando resultado. Na carreira, como produzir e-mai",
 "price": "Pago (valor no site)",
 "v": 4
@@ -1393,6 +1405,12 @@
 "price": "Pago (valor no site)",
 "v": 4
 },
+"https://www.sympla.com.br/evento/academia-de-inteligencia-artificial/3692667": {
+"date": "2026-12-31",
+"description": "Aprenda como construir renda a partir de uma inteligência Artificial que faz tudo pra você. Chega de ter que usar varias IAs para executar um trabalho que pode ser feito com apenas uma.",
+"price": "Gratuito",
+"v": 4
+},
 "https://www.sympla.com.br/evento/acelera-startup/3641785": {
 "date": "2026-11-25",
 "description": "ACELERA STARTUPEstratégia, inteligência artificial e vendas para quem decide o futuro da sua startup.No dia 25 de novembro, a Moliner Law abre as portas da sua sede para reunir fundadores, CEOs e líderes de startups de Uberlândia em uma noite de conteúdo prático e conexões que fazem diferença.Em um único encontro, três perspectivas que todo decisor precisa dominar para crescer com segurança: a visão jurídica estratégica, o uso inteligente da IA no negócio e a construção de uma máquina de vendas que funciona. PALESTRANTESJuliana Moliner – Sócia e CEO da Moliner Law- Design Thinking no processo regulatório - do jurídico ao contábil.Fred Parreira- Na era da IA, qualquer um constrói. Quem resolve o problema certo?Marco Túlio- Como estruturar e escalar as vendas da sua startup.PARA QUEM É?Fundadores, sócios, CEOs e gestores de startups de Uberlândia e região que querem tomar decisões mais estratégicas sobre o crescimento do seu negócio.INFORMAÇÕESData: 25 de novembro de 2026 (quarta-feira) ",
@@ -1496,7 +1514,7 @@
 "v": 4
 },
 "https://www.sympla.com.br/evento/ai-para-negocios/3670988": {
-"date": "2026-12-01",
+"date": "2026-12-31",
 "description": "Workshop presencial de Inteligência Artificial e Vibe Coding com Rodrigo Moreira e Guilherme Bloise.Enquanto o mercado empilha lives sobre o que é IA, você terá um dia inteiro para executar de verdade, desenvolver soluções e transformar a maneira como trabalha.No dia 21 de janeiro de 2027, você participará de uma imersão presencial de 9 horas, com foco na aplicação prática da Inteligência Artificial e na construção de um projeto próprio, direcionado à sua realidade profissional ou empresarial.Mais do que aprender a utilizar ferramentas, você aprenderá a construir soluções capazes de automatizar processos, executar tarefas e gerar novas oportunidades de negócio.Por que este workshop é diferente?9 horas de imersão com execução assistida;Inteligência Artificial aplicada ao seu contexto real;Vibe Coding na prática;Desenvolvimento de um projeto próprio;Acompanhamento direto dos ministrantes;Direcionamento para continuar evoluindo após o evento.O foco não é acumular conhecimento teórico, mas",
 "price": "Pago (valor no site)",
 "v": 4
@@ -2276,7 +2294,7 @@
 "v": 4
 },
 "https://www.sympla.com.br/evento/fase-2-startup-genome/3671411": {
-"date": "2026-12-01",
+"date": "2026-12-31",
 "description": "Evento Fechado - Startup Genome",
 "price": "Gratuito",
 "v": 4
@@ -2432,7 +2450,7 @@
 "v": 4
 },
 "https://www.sympla.com.br/evento/i-love-tech-edicao-pool-party-open-cooler/3670296": {
-"date": "2026-12-01",
+"date": "2026-12-31",
 "description": "VEM AÍ: I TECH – POOL PARTY + OPEN COOLER! São Paulo vai viver uma experiência diferente!Prepare-se para um dia de muita música, piscina, energia positiva e aquela atmosfera de verão que todo mundo gosta. Um encontro pensado para reunir pessoas, celebrar a música e proporcionar momentos inesquecíveis.Uma estrutura com clima de Pool Party, muita diversão e a liberdade de curtir do seu jeito, evento limitado para 100 pessoas, bora garantir seu Ingresso antecipado! 21 DE FEVEREIRO DE 2027 Das 10h às 22h São Paulo – SP LINE UP EM BREVE Chame os amigos, prepare o cooler e entre no clima, porque essa edição promete! AS VENDAS DE INGRESSOS ANTECIPADOS JÁ COMEÇARAM, CORRA E GARANTA JÁ O SEU! Fique ligado nas nossas redes sociais. Em breve, mais novidades!I TECH – POOL PARTY + OPEN COOLERO verão tem encontro marcado!",
 "price": "Pago (valor no site)",
 "v": 4
@@ -2606,9 +2624,21 @@
 "v": 4
 },
 "https://www.sympla.com.br/evento/iii-congresso-do-idas-sergipe-profissionalizacao-da-gestao-publica-e-uso-da-inteligencia-artificial/3667964": {
-"date": "2026-12-01",
+"date": "2026-12-31",
 "description": "O III Congresso do Instituto de Direito Administrativo de Sergipe constitui um importante espaço de reflexão, atualização e intercâmbio de conhecimentos sobre os desafios contemporâneos da Administração Pública e do Direito Administrativo.A iniciativa busca reunir especialistas, autoridades, pesquisadores, profissionais e estudantes, promovendo o diálogo entre a academia e as instituições públicas, com vistas ao aperfeiçoamento da gestão estatal, ao fortalecimento das instituições e à disseminação de práticas inovadoras, eficientes e comprometidas com o interesse público.Além de contribuir diretamente para a qualificação dos agentes públicos e dos profissionais do Direito, o evento fortalece o protagonismo de Sergipe no cenário jurídico nacional, posicionando o Estado como ambiente de referência para o debate, a produção de conhecimento e a construção de soluções voltadas ao aprimoramento da Administração Pública brasileira.CONFIRA A PROGRAMAÇÃO 07:00H: Credenciamento 08:00H: Abertura ",
 "price": "Pago (valor no site)",
+"v": 4
+},
+"https://www.sympla.com.br/evento/imersao-contabil-5-0-ia-e-reforma-tributaria-arapiraca/3692748": {
+"date": "2026-12-31",
+"description": "Um dia presencial para aprender a usar inteligência artificial na rotina do escritório, entender o que muda com a Reforma Tributária e sair com ideias de novos serviços para oferecer aos seus clientes.Não é uma palestra só para assistir. Você vê, pratica e volta com um plano para aplicar no escritório.PROGRAMAÇÃOClaude para ContadoresPrimeiros passos: prompts, Projetos, Skills e ArtefatosContábil: contabilização de empresas com IAFiscal: análise tributária com IAPessoal: conferência de férias e rescisõesLaboratório: criação de um painel de pendências por clienteReforma TributáriaAtualização: IBS, CBS, Imposto Seletivo e split payment na rotinaFerramentas para facilitar a transição no escritório e nos clientesSimulação do impacto da Reforma em uma empresaMercado ContábilPrecificação de honorários com IAMarketing do escritório com as Skills do ClaudeNovos serviços: o que oferecer, como definir escopo e preçoPlano de implantação para o seu escritórioPARA QUEM ÉDonos e sócios de escritório",
+"price": "R$ 200",
+"v": 4
+},
+"https://www.sympla.com.br/evento/imersao-contabil-5-0-ia-e-reforma-tributaria-maceio/3692757": {
+"date": "2026-12-31",
+"description": "Um dia presencial para aprender a usar inteligência artificial na rotina do escritório, entender o que muda com a Reforma Tributária e sair com ideias de novos serviços para oferecer aos seus clientes.Não é uma palestra só para assistir. Você vê, pratica e volta com um plano para aplicar no escritório.PROGRAMAÇÃOClaude para ContadoresPrimeiros passos: prompts, Projetos, Skills e ArtefatosContábil: contabilização de empresas com IAFiscal: análise tributária com IAPessoal: conferência de férias e rescisõesLaboratório: criação de um painel de pendências por clienteReforma TributáriaAtualização: IBS, CBS, Imposto Seletivo e split payment na rotinaFerramentas para facilitar a transição no escritório e nos clientesSimulação do impacto da Reforma em uma empresaMercado ContábilPrecificação de honorários com IAMarketing do escritório com as Skills do ClaudeNovos serviços: o que oferecer, como definir escopo e preçoPlano de implantação para o seu escritórioPARA QUEM ÉDonos e sócios de escritório",
+"price": "R$ 200",
 "v": 4
 },
 "https://www.sympla.com.br/evento/imersao-de-ia-para-negocios/3646562": {
@@ -2950,7 +2980,7 @@
 "v": 4
 },
 "https://www.sympla.com.br/evento/murari-co-founder-led-growth/3665910": {
-"date": "2026-12-01",
+"date": "2026-12-31",
 "description": "Founder-Led Growth: transforme sua imagem em um motor de crescimento Como utilizar a autoridade do fundador para atrair clientes, fortalecer sua marca e gerar novos negócios em 2027.Todo ano a história se repete: o custo de aquisição de clientes sobe, os anúncios ficam mais caros e os concorrentes se tornam cada vez mais parecidos com você.Enquanto isso, muitas empresas deixam de explorar um dos seus ativos mais valiosos: *a imagem do próprio fundador.*Empresas como G4 Educação e Cimed transformaram a imagem de seus fundadores em poderosos canais de crescimento. Mas como aplicar essa estratégia à realidade do seu negócio?Founder-Led Growth não é sobre virar influenciador, postar todos os dias ou acumular seguidores. É sobre construir autoridade, gerar identificação e conquistar a confiança do mercado, transformando tudo isso em oportunidades de negócio. O que você vai aprender?No dia 8 de dezembro, João Murari vai apresentar o método que utiliza na própria Murari & Co. e na estratégia ",
 "price": "Pago (valor no site)",
 "v": 4
@@ -2968,7 +2998,7 @@
 "v": 4
 },
 "https://www.sympla.com.br/evento/o-poder-dos-prompts-na-pratica-como-usar-a-ia-para-obter-melhores-resultados/3670837": {
-"date": "2026-12-01",
+"date": "2026-12-31",
 "description": "Você já utiliza ferramentas de Inteligência Artificial, mas sente que poderia aproveitar muito mais o potencial delas?Saber fazer as perguntas certas faz toda a diferença! Nesta oficina, você vai aprender como construir e aprimorar prompts — os comandos que orientam as ferramentas de IA — para obter respostas mais relevantes, criativas e alinhadas aos seus objetivos.Com uma abordagem prática, vamos explorar diferentes ferramentas de Inteligência Artificial generativa, conhecer técnicas de elaboração de prompts e experimentar formas de direcionar a IA para atender a diferentes necessidades do dia a dia profissional e dos negócios.O que você vai aprender?Conhecer diferentes ferramentas de Inteligência Artificial generativa e suas possibilidades;Entender como os prompts influenciam a qualidade das respostas;Aprender a estruturar comandos mais claros, completos e eficientes;Explorar técnicas para criar, testar e aprimorar prompts;Aplicar a IA em diferentes situações, demandas e objetivos.P",
 "price": "Gratuito",
 "v": 4
@@ -3196,7 +3226,7 @@
 "v": 4
 },
 "https://www.sympla.com.br/evento/protocolo-claude-imersao-para-advogar-com-ia/3671610": {
-"date": "2026-12-01",
+"date": "2026-12-31",
 "description": "Um sábado inteiro para advogados públicos e privados aprenderem a construir as próprias ferramentas com inteligência artificial, mesmo sem nunca ter escrito uma linha de código. O ponto de partida é a rotina de quem advoga: prazos, planilhas, pastas de documentos e tarefas que se repetem todos os dias. Ao longo da imersão, você vai aprender a identificar o que pode ser automatizado no seu trabalho e a transformar essas tarefas em pequenos sistemas usando o Claude e o Claude Code. Para quem éAdvogados públicos e privados que querem usar a IA além do chat. ProgramaçãoManhã – Diagnóstico da turma, mapeamento da rotina e projetos com IA na prática.Tarde – Construção guiada de um robô no Claude Code e projetos livres. O evento acontece das 8h às 18h, com intervalo para almoço (não incluso). Quem conduzTamires Brito – Procuradora do Município de Manaus. Coordenadora de Desenvolvimento de Projetos e Suporte da PGM Manaus. Diretora do Vértice (Laboratório de Inovação). Representante da PGM na ",
 "price": "Pago (valor no site)",
 "v": 4
@@ -3579,6 +3609,12 @@
 "https://www.sympla.com.br/evento/workshop-ia-para-o-textil-05-12/3654018": {
 "date": "2026-12-25",
 "description": "Workshop prático voltado para profissionais da moda e criativos que desejam utilizar a inteligência artificial de forma profissional. Você vai aprender a gerar imagens com qualidade, criar estampas exclusivas, vestir modelos com suas criações e transformar croquis em peças realistas.Com conteúdo técnico, objetivo e aplicável ao dia a dia do setor têxtil, este workshop oferece uma imersão prática e direcionada para resultados reais.Para mais informações acesse: https://www.paulonevescursos.com.br/workshopia-presencial",
+"price": "Pago (valor no site)",
+"v": 4
+},
+"https://www.sympla.com.br/evento/workshop-ia-para-o-textil-30-01/3692558": {
+"date": "2026-12-31",
+"description": "Workshop presencial de inteligência artificial voltado a profissionais da moda, estamparia, design, desenvolvimento de produtos e comunicação visual.Durante 7 horas de aprendizado, demonstrações e exercícios práticos, você poderá explorar diferentes possibilidades de aplicação da inteligência artificial, como geração e manipulação de imagens, construção de prompts, transformação de croquis em imagens realistas, simulação de vestuário, criação de estampas, fotografia de produtos, simulação de técnicas têxteis e geração de vídeos.Com uma abordagem técnica, objetiva e direcionada às necessidades do mercado, o workshop proporciona uma experiência de aprendizado e experimentação, tanto para quem está iniciando quanto para quem já utiliza inteligência artificial profissionalmente.Turma reduzida, permitindo maior proximidade com o professor e troca de experiências entre os participantes.Para mais informações e conteúdo programático completo, acesse:https://paulonevescursos.com/cursos/workshop",
 "price": "Pago (valor no site)",
 "v": 4
 },
