@@ -1198,6 +1198,12 @@
 "price": "Gratuito",
 "v": 4
 },
+"https://www.meetup.com/totvsdevelopers/events/317608231/": {
+"date": "2027-01-01",
+"description": "Como utilizar a inteligência artificial para simplificar e automatizar deployments no Kubernetes? Neste Live Code, vamos explorar na prática como a IA pode",
+"price": "Gratuito",
+"v": 4
+},
 "https://www.meetup.com/totvsdevelopers/events/317734610/": {
 "date": "2026-12-08",
 "description": "**LIVE CODE \\| Código Seguro: OWASP\\, CVEs e os desafios da engenharia com IA** A inteligência artificial está transformando a engenharia de software, mas",
@@ -1718,7 +1724,7 @@
 "v": 4
 },
 "https://www.sympla.com.br/evento/certificacao-defense-ia-linhares/3672169": {
-"date": "2026-12-02",
+"date": "2027-01-01",
 "description": "A Certificação Defense IA é uma imersão técnica de 3 dias desenvolvida pela Intelbras, em parceria com a Linhavix, voltada para profissionais que desejam se especializar em soluções de monitoramento inteligente com inteligência artificial. Durante o treinamento, você vai aprender na prática como configurar, integrar e aplicar recursos de IA nos sistemas de CFTV Intelbras, dominando o uso das tecnologias que estão transformando o mercado de segurança eletrônica. Conteúdo programático Fundamentos da linha Defense IA Detecção inteligente e análise de eventos Aplicações de IA para segurança corporativa e residencial Integração com soluções de alarme e controle de acesso Configuração e ajustes avançados Prática em laboratório com equipamentos Intelbras Objetivos de aprendizagem Ao final da certificação, o participante será capaz de: Entender os conceitos e funcionalidades da linha Defense IA Realizar configurações e integrações completas dos equipamentos Aplicar as soluções de IA em diferen",
 "price": "Pago (valor no site)",
 "v": 4
@@ -2540,7 +2546,7 @@
 "v": 4
 },
 "https://www.sympla.com.br/evento/ia-na-pratica-para-negocios/3672991": {
-"date": "2026-12-02",
+"date": "2027-01-01",
 "description": "IA na Prática para NegóciosComo agilizar o atendimento e organizar a rotina com inteligência artificialUm cliente pede um orçamento pelo WhatsApp. Você precisa entender o pedido, preparar uma resposta e lembrar de retomar a conversa alguns dias depois. Em quais dessas etapas a inteligência artificial pode ajudar?No dia 20 de janeiro, a estrategista de marketing e IA Scheila Naberesney, em parceria com a Estácio – Unidade Lourdes, conduz uma palestra presencial e gratuita em Belo Horizonte. Durante uma demonstração ao vivo, você vai acompanhar esse atendimento do início ao fim e ver como usar a IA para organizar as informações do pedido, redigir uma resposta com o tom do seu negócio e planejar o próximo contato.Depois, é a sua vez. Pelo celular, você vai escolher uma tarefa da sua rotina e montar um comando de IA para levar e testar no trabalho. Scheila vai orientar o exercício, mostrando como explicar o que você precisa, dar contexto à ferramenta e avaliar se a resposta atende ao seu o",
 "price": "Gratuito",
 "v": 4
@@ -2955,6 +2961,12 @@
 "price": "R$ 97",
 "v": 4
 },
+"https://www.sympla.com.br/evento/mentalidade-empreendedora-para-decidir-com-clareza-coragem-e-estrategia-negocios-e-networking/3640917": {
+"date": "2027-01-01",
+"description": "O cerco nem sempre chega fazendo barulho. Às vezes ele aparece em uma decisão que vem sendo adiada, em um cliente que passa do limite, em um preço que não se cobra, em uma parceria que não anda ou no medo do julgamento que faz a pessoa diminuir o próprio passo. Quando isso acontece, trabalhar mais não resolve. É preciso enxergar qual movimento fazer.Ninguém está sem esforço. O que muitas vezes falta não é coragem para trabalhar: é mentalidade empreendedora para olhar o negócio de cima, reconhecer o cerco e decidir com clareza, coragem e estratégia.O Cova dos Leões é uma imersão presencial autoral, criada e conduzida por Adriani Bottino. O pilar principal é a mentalidade empreendedora. A partir dela vêm a essência, a clareza, a coragem, o posicionamento e a estratégia, porque nenhuma técnica sustenta uma decisão quando quem está no comando é apenas a parte operacional, aquela que apaga incêndio o dia inteiro e não consegue enxergar o topo.Durante a tarde, você vai olhar para as três per",
+"price": "A partir de R$ 67",
+"v": 4
+},
 "https://www.sympla.com.br/evento/meu-chatzinho-o-que-ou-quem-e-a-ia-para-uma-crianca/3673561": {
 "date": "2026-12-03",
 "description": "O que uma criança quer dizer quando chama uma inteligência artificial de “meu chatzinho”? Como ela compreende essa tecnologia e que sentidos constrói para sua relação com ela?A Casa Fundamental abre ao público sua formação de professores, em parceria com o Clube Cutia, com a primeira apresentação, no Brasil, de pesquisa sobre como as crianças compreendem a IA. O corpus da pesquisa foi produzido na Casa Fundamental.A investigação parte de textos produzidos por crianças entre 8 e 11 anos e propõe uma discussão ontológica e pedagógica a partir da análise semiótica social multimodal dessas produções. Um convite para olhar com atenção para o que as crianças dizem, desenham e imaginam sobre a inteligência artificial — e pensar nas questões que essas perspectivas trazem para a educação.O artigo foi aprovado na Next-Gen Learning: Multimodality, AI & Multilingualism, da rede MERLIN, na Universidade de Atenas.Neste encontro, compartilharemos a pesquisa e abriremos espaço para conversar sobre sua",
@@ -3208,7 +3220,7 @@
 "v": 4
 },
 "https://www.sympla.com.br/evento/produtividade-com-ia-no-fim-da-escala-6x1/3672168": {
-"date": "2026-12-02",
+"date": "2027-01-01",
 "description": "Produtividade com IA no fim da escala 6x1O fim da escala 6x1 está mudando a rotina das empresas. Menos dias de trabalho não precisam significar menos resultado. Com a inteligência artificial, sua equipe pode produzir mais em menos tempo.Neste encontro, a Agência Axis mostra na prática como empresários podem usar a IA no dia a dia para ganhar eficiência e se adaptar à nova jornada sem perder ritmo.O que você vai ver- Como o fim da escala 6x1 impacta a operação da sua empresa- Onde a IA economiza horas de trabalho repetitivo- Ferramentas e processos para produzir mais com a mesma equipe- Primeiros passos para aplicar a IA no seu negócioPara quem éEmpresários, gestores e donos de pequenas e médias empresas que querem manter e acelerar os resultados com a nova jornada de trabalho.Quando: 12 de dezembro de 2026, às 10hOnde: Rua Dr. Luiz Migliano, 1986, cj. 1117, São Paulo, SPO futuro não espera. Garanta seu ingresso e suba com a gente.",
 "price": "Pago (valor no site)",
 "v": 4
@@ -3400,7 +3412,7 @@
 "v": 4
 },
 "https://www.sympla.com.br/evento/tech-noise-pool-party-20-12-ultima-do-ano/3666508": {
-"date": "2026-12-02",
+"date": "2027-01-01",
 "description": "TECH NOISE POOL PARTY Tech house e house do nascer ao pôr do sol, com os pés na água. Prepare o biquíni, a sunga e o melhor humor. No dia 20/12, a Tech Noise Pool Party transforma uma casa com piscina em uma pista de dança a céu aberto, com 12 horas de festa, som de qualidade e aquela vibe leve de quem quer curtir sem pressa. O QUE ESPERAR Tech house o dia inteiro Line-up em breve: fique de olho no nosso Instagram @Tech.Noise26 Som e iluminação profissionais Teto retrátil: sol quando der, sombra e luzes quando precisar Piscina liberada para mergulhar entre uma música e outra Bar no local com bebidas à venda Opção Open Cooler para curtir do seu jeito Segurança e bombeiro no local para sua tranquilidade SEGURANÇA EM PRIMEIRO LUGAR Equipe de segurança durante todo o evento Bombeiro civil/brigadista de plantão na área da piscina Entrada com conferência de documento e revista Curta a água com tranquilidade: a gente cuida da estrutura, você cuida da diversão DATA E HORÁRIO 20 de dezembro, da",
 "price": "Pago (valor no site)",
 "v": 4
@@ -3472,7 +3484,7 @@
 "v": 4
 },
 "https://www.sympla.com.br/evento/utilizacao-criativa-da-ia-para-empresas/3672963": {
-"date": "2026-12-02",
+"date": "2027-01-01",
 "description": "A INTELIGÊNCIA PODE SER ARTIFICIAL. A CRIATIVIDADE NUNCA!A Utilização Criativa da IA nas EmpresasUm encontro para quem deseja pensar diferente, explorar novas possibilidades e transformar ideias em soluções para os negócios. Data: 22 de janeiro de 2027 Local: Casa da Cultura — Concórdia, SC Realização: Modo GênioSOBRE O EVENTOA inteligência artificial está transformando a maneira como trabalhamos, criamos e fazemos negócios. Mas, em meio a tantas novas tecnologias, uma capacidade continua sendo essencial: a inteligência humana.O Modo Gênio convida empresários, empreendedores, gestores, profissionais e pessoas interessadas em inovação para uma experiência sobre a utilização criativa da inteligência artificial nas empresas.Mais do que apresentar ferramentas, queremos provocar novas ideias, estimular o pensamento crítico e demonstrar como a combinação entre criatividade humana e tecnologia pode gerar oportunidades, melhorar processos, desenvolver soluções e transformar negócios.Será uma e",
 "price": "Pago (valor no site)",
 "v": 4
